@@ -1,0 +1,12 @@
+canonical_smiles,duplicate_count,target_mean,target_min,target_max
+Brc1ccc2ccccc2c1,2,-4.4,-4.4,-4.4
+CC12CCC(CC1)C(C)(C)O2,2,-1.69,-1.74,-1.64
+CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,2,-4.281000000000001,-4.402,-4.16
+CCC1(C(C)C)C(=O)NC(=O)NC1=O,2,-2.1790000000000003,-2.21,-2.148
+CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,2,-2.5629999999999997,-2.658,-2.468
+CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,2,-2.322,-2.322,-2.322
+CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,2,-6.34,-6.34,-6.34
+COc1ccccc1O,2,-1.96,-1.96,-1.96
+Cc1ncc([N+](=O)[O-])n1CCO,2,-1.24,-1.26,-1.22
+Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,2,-7.2,-7.2,-7.2
+OCC(O)C(O)C(O)C(O)CO,2,0.5750000000000001,0.06,1.09

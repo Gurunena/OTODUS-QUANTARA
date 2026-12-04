@@ -1,0 +1,12 @@
+canonical_smiles,compound_ids,number_of_records,measured_values,minimum_log_solubility,maximum_log_solubility,mean_log_solubility,label_difference,approximate_solubility_ratio,labels_exactly_match,label_status
+OCC(O)C(O)C(O)C(O)CO,mannitol | Sorbitol,2,0.06 | 1.09,0.06,1.09,0.5750000000000001,1.03,10.715193052376065,False,CONFLICTING_LABELS
+CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,Epiandrosterone | Androsterone,2,-4.16 | -4.402,-4.402,-4.16,-4.281000000000001,0.242,1.7458221529205038,False,CONFLICTING_LABELS
+CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,Amobarbital | 5-Ethyl-5-(3-methylbutyl)barbital,2,-2.468 | -2.658,-2.658,-2.468,-2.5629999999999997,0.18999999999999995,1.5488166189124812,False,CONFLICTING_LABELS
+CC12CCC(CC1)C(C)(C)O2,"eucalyptol | 1,8-Cineole",2,-1.64 | -1.74,-1.74,-1.64,-1.69,0.10000000000000009,1.2589254117941675,False,CONFLICTING_LABELS
+CCC1(C(C)C)C(=O)NC(=O)NC1=O,probarbital | 5-Ethyl-5-isopropylbarbituric acid,2,-2.21 | -2.148,-2.21,-2.148,-2.1790000000000003,0.06199999999999983,1.1534532578210919,False,CONFLICTING_LABELS
+Cc1ncc([N+](=O)[O-])n1CCO,Metronidazole | Metranidazole,2,-1.22 | -1.26,-1.26,-1.22,-1.24,0.040000000000000036,1.096478196143185,False,CONFLICTING_LABELS
+Brc1ccc2ccccc2c1,2-bromonaphthalene | 2-Bromonapthalene,2,-4.4 | -4.4,-4.4,-4.4,-4.4,0.0,1.0,True,EXACT_MATCH
+CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,Dialifor | Dialifos,2,-6.34 | -6.34,-6.34,-6.34,-6.34,0.0,1.0,True,EXACT_MATCH
+CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,phenobarbital | 5-Ethyl-5-phenylbarbital,2,-2.322 | -2.322,-2.322,-2.322,-2.322,0.0,1.0,True,EXACT_MATCH
+COc1ccccc1O,Guaiacol | o-Methoxyphenol,2,-1.96 | -1.96,-1.96,-1.96,-1.96,0.0,1.0,True,EXACT_MATCH
+Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,"DDD | P,P'-DDD",2,-7.2 | -7.2,-7.2,-7.2,-7.2,0.0,1.0,True,EXACT_MATCH

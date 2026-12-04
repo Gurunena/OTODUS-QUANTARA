@@ -1,0 +1,12 @@
+canonical_isomeric,compound_ids,number_of_records,number_of_distinct_nonisomeric_smiles,stereo_markers_present,maximum_chiral_centres,inchi_keys
+Brc1ccc2ccccc2c1,2-bromonaphthalene | 2-Bromonapthalene,2,1,False,0,APSMUYYLXZULMS-UHFFFAOYSA-N | APSMUYYLXZULMS-UHFFFAOYSA-N
+CC12CCC(CC1)C(C)(C)O2,"eucalyptol | 1,8-Cineole",2,1,False,0,WEEGYLXZBRQIMU-UHFFFAOYSA-N | WEEGYLXZBRQIMU-UHFFFAOYSA-N
+CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,Epiandrosterone | Androsterone,2,1,False,7,QGXBDMJGAMFCBF-UHFFFAOYSA-N | QGXBDMJGAMFCBF-UHFFFAOYSA-N
+CCC1(C(C)C)C(=O)NC(=O)NC1=O,5-Ethyl-5-isopropylbarbituric acid | probarbital,2,1,False,0,HHLXJTDUHFBYAU-UHFFFAOYSA-N | HHLXJTDUHFBYAU-UHFFFAOYSA-N
+CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,Amobarbital | 5-Ethyl-5-(3-methylbutyl)barbital,2,1,False,0,VIROVYVQCGLCII-UHFFFAOYSA-N | VIROVYVQCGLCII-UHFFFAOYSA-N
+CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,phenobarbital | 5-Ethyl-5-phenylbarbital,2,1,False,0,DDBREPKUVSBGFI-UHFFFAOYSA-N | DDBREPKUVSBGFI-UHFFFAOYSA-N
+CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,Dialifos | Dialifor,2,1,False,1,MUMQYXACQUZOFP-UHFFFAOYSA-N | MUMQYXACQUZOFP-UHFFFAOYSA-N
+COc1ccccc1O,Guaiacol | o-Methoxyphenol,2,1,False,0,LHGVFZTZFXWLCP-UHFFFAOYSA-N | LHGVFZTZFXWLCP-UHFFFAOYSA-N
+Cc1ncc([N+](=O)[O-])n1CCO,Metronidazole | Metranidazole,2,1,False,0,VAOCPAMSLUNLGC-UHFFFAOYSA-N | VAOCPAMSLUNLGC-UHFFFAOYSA-N
+Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,"DDD | P,P'-DDD",2,1,False,0,AHJKRLASYNVKDZ-UHFFFAOYSA-N | AHJKRLASYNVKDZ-UHFFFAOYSA-N
+OCC(O)C(O)C(O)C(O)CO,Sorbitol | mannitol,2,1,False,4,FBPFZTCFMRRESA-UHFFFAOYSA-N | FBPFZTCFMRRESA-UHFFFAOYSA-N

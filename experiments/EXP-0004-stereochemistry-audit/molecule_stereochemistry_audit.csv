@@ -1,0 +1,1129 @@
+compound_id,original_smiles,canonical_isomeric,canonical_non_isomeric,chiral_center_count,chiral_centers,has_stereo_marker,has_assigned_chirality,inchi_key
+Amigdalin,OCC3OC(OCC2OC(OC(C#N)c1ccccc1)C(O)C(O)C2O)C(O)C(O)C3O ,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,11,"[(2, '?'), (4, '?'), (7, '?'), (9, '?'), (11, '?'), (20, '?'), (22, '?'), (24, '?'), (26, '?'), (28, '?'), (30, '?')]",False,False,XUCIJNAGGSZNQT-UHFFFAOYSA-N
+Fenfuram,Cc1occc1C(=O)Nc2ccccc2,Cc1occc1C(=O)Nc1ccccc1,Cc1occc1C(=O)Nc1ccccc1,0,[],False,False,JFSPBVWPKOEZCB-UHFFFAOYSA-N
+citral,CC(C)=CCCC(C)=CC(=O),CC(C)=CCCC(C)=CC=O,CC(C)=CCCC(C)=CC=O,0,[],False,False,WTEVQBCEXWBHNA-UHFFFAOYSA-N
+Picene,c1ccc2c(c1)ccc3c2ccc4c5ccccc5ccc43,c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,0,[],False,False,GBROPGWFBFCKAG-UHFFFAOYSA-N
+Thiophene,c1ccsc1,c1ccsc1,c1ccsc1,0,[],False,False,YTPLMLYBLZKORZ-UHFFFAOYSA-N
+benzothiazole,c2ccc1scnc1c2 ,c1ccc2scnc2c1,c1ccc2scnc2c1,0,[],False,False,IOJUPLGTWVMSFF-UHFFFAOYSA-N
+"2,2,4,6,6'-PCB",Clc1cc(Cl)c(c(Cl)c1)c2c(Cl)cccc2Cl,Clc1cc(Cl)c(-c2c(Cl)cccc2Cl)c(Cl)c1,Clc1cc(Cl)c(-c2c(Cl)cccc2Cl)c(Cl)c1,0,[],False,False,MTCPZNVSDFCBBE-UHFFFAOYSA-N
+Estradiol,CC12CCC3C(CCc4cc(O)ccc34)C2CCC1O,CC12CCC3c4ccc(O)cc4CCC3C1CCC2O,CC12CCC3c4ccc(O)cc4CCC3C1CCC2O,5,"[(1, '?'), (4, '?'), (5, '?'), (15, '?'), (18, '?')]",False,False,VOXZDWNPVJITMN-UHFFFAOYSA-N
+Dieldrin,ClC4=C(Cl)C5(Cl)C3C1CC(C2OC12)C3C4(Cl)C5(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,8,"[(4, '?'), (6, '?'), (7, '?'), (9, '?'), (10, '?'), (12, '?'), (13, '?'), (14, '?')]",False,False,DFBKLUNHFCTMDC-UHFFFAOYSA-N
+Rotenone,COc5cc4OCC3Oc2c1CC(Oc1ccc2C(=O)C3c4cc5OC)C(C)=C ,C=C(C)C1Cc2c(ccc3c2OC2COc4cc(OC)c(OC)cc4C2C3=O)O1,C=C(C)C1Cc2c(ccc3c2OC2COc4cc(OC)c(OC)cc4C2C3=O)O1,3,"[(7, '?'), (12, '?'), (20, '?')]",False,False,JUVIOZPCNVVQFO-UHFFFAOYSA-N
+2-pyrrolidone,O=C1CCCN1,O=C1CCCN1,O=C1CCCN1,0,[],False,False,HNJBEVLQSNELDL-UHFFFAOYSA-N
+2-Chloronapthalene,Clc1ccc2ccccc2c1,Clc1ccc2ccccc2c1,Clc1ccc2ccccc2c1,0,[],False,False,CGYGETOMCSJHJU-UHFFFAOYSA-N
+1-Pentene ,CCCC=C,C=CCCC,C=CCCC,0,[],False,False,YWAKXRMUMFPDSH-UHFFFAOYSA-N
+Primidone,CCC1(C(=O)NCNC1=O)c2ccccc2,CCC1(c2ccccc2)C(=O)NCNC1=O,CCC1(c2ccccc2)C(=O)NCNC1=O,0,[],False,False,DQMZLTXERSFNPB-UHFFFAOYSA-N
+Tetradecane,CCCCCCCCCCCCCC,CCCCCCCCCCCCCC,CCCCCCCCCCCCCC,0,[],False,False,BGHCVCJVXZWKCC-UHFFFAOYSA-N
+2-Chloropropane,CC(C)Cl,CC(C)Cl,CC(C)Cl,0,[],False,False,ULYZAYCEDJDHCC-UHFFFAOYSA-N
+2-Methylbutanol,CCC(C)CO,CCC(C)CO,CCC(C)CO,1,"[(2, '?')]",False,False,QPRQEDXDYOZYLA-UHFFFAOYSA-N
+Benzonitrile,N#Cc1ccccc1,N#Cc1ccccc1,N#Cc1ccccc1,0,[],False,False,JFDZBHWFFUWGJE-UHFFFAOYSA-N
+Diazinon,CCOP(=S)(OCC)Oc1cc(C)nc(n1)C(C)C,CCOP(=S)(OCC)Oc1cc(C)nc(C(C)C)n1,CCOP(=S)(OCC)Oc1cc(C)nc(C(C)C)n1,0,[],False,False,FHIVAFMUCKRCQO-UHFFFAOYSA-N
+2-Undecanol,CCCCCCCCCC(C)O,CCCCCCCCCC(C)O,CCCCCCCCCC(C)O,1,"[(9, '?')]",False,False,XMUJIPOFTAHSOK-UHFFFAOYSA-N
+"2,2',3,4,6-PCB",Clc1ccc(c(Cl)c1)c2c(Cl)ccc(Cl)c2Cl ,Clc1ccc(-c2c(Cl)ccc(Cl)c2Cl)c(Cl)c1,Clc1ccc(-c2c(Cl)ccc(Cl)c2Cl)c(Cl)c1,0,[],False,False,CXKIGWXPPVZSQK-UHFFFAOYSA-N
+Lenacil,O=c2[nH]c1CCCc1c(=O)n2C3CCCCC3,O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,0,[],False,False,ZTMKADLOSYKWCA-UHFFFAOYSA-N
+Phorate,CCOP(=S)(OCC)SCSCC,CCOP(=S)(OCC)SCSCC,CCOP(=S)(OCC)SCSCC,0,[],False,False,BULVZWIRKLYCBC-UHFFFAOYSA-N
+Phenacetin,CCOc1ccc(NC(=O)C)cc1,CCOc1ccc(NC(C)=O)cc1,CCOc1ccc(NC(C)=O)cc1,0,[],False,False,CPJSUEIXXCENMM-UHFFFAOYSA-N
+Dinitramine,CCN(CC)c1c(cc(c(N)c1N(=O)=O)C(F)(F)F)N(=O)=O,CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],0,[],False,False,OFDYMSKSGFSLLM-UHFFFAOYSA-N
+1-Heptanol,CCCCCCCO,CCCCCCCO,CCCCCCCO,0,[],False,False,BBMCTIGTTCKYKF-UHFFFAOYSA-N
+Theophylline,Cn1c(=O)n(C)c2nc[nH]c2c1=O,Cn1c(=O)c2[nH]cnc2n(C)c1=O,Cn1c(=O)c2[nH]cnc2n(C)c1=O,0,[],False,False,ZFXYFBGIUFBOJW-UHFFFAOYSA-N
+Butethal,CCCCC1(CC)C(=O)NC(=O)NC1=O,CCCCC1(CC)C(=O)NC(=O)NC1=O,CCCCC1(CC)C(=O)NC(=O)NC1=O,0,[],False,False,STDBAQMTJLUMFW-UHFFFAOYSA-N
+"P,P'-DDE",ClC(Cl)=C(c1ccc(Cl)cc1)c2ccc(Cl)cc2,ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1,ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1,0,[],False,False,UCNVFOCBFJOQAL-UHFFFAOYSA-N
+Methyl octanoate,CCCCCCCC(=O)OC,CCCCCCCC(=O)OC,CCCCCCCC(=O)OC,0,[],False,False,JGHZJRVDZXSNKQ-UHFFFAOYSA-N
+"1,4-Diethylbenzene ",CCc1ccc(CC)cc1,CCc1ccc(CC)cc1,CCc1ccc(CC)cc1,0,[],False,False,DSNHSQKRULAAEI-UHFFFAOYSA-N
+Terbufos,CCOP(=S)(OCC)SCSC(C)(C)C,CCOP(=S)(OCC)SCSC(C)(C)C,CCOP(=S)(OCC)SCSC(C)(C)C,0,[],False,False,XLNZEKHULJKQBA-UHFFFAOYSA-N
+Phenmedipham,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,0,[],False,False,IDOWTHOLJBTAFI-UHFFFAOYSA-N
+"1,1-Dichloroethylene",ClC(=C)Cl,C=C(Cl)Cl,C=C(Cl)Cl,0,[],False,False,LGXVIGDEPROXKC-UHFFFAOYSA-N
+1-Methylfluorene,Cc1cccc2c1Cc3ccccc32,Cc1cccc2c1Cc1ccccc1-2,Cc1cccc2c1Cc1ccccc1-2,0,[],False,False,GKEUODMJRFDLJY-UHFFFAOYSA-N
+Valeraldehyde,CCCCC=O,CCCCC=O,CCCCC=O,0,[],False,False,HGBOYTHUEUWSSQ-UHFFFAOYSA-N
+Diphenylamine,N(c1ccccc1)c2ccccc2,c1ccc(Nc2ccccc2)cc1,c1ccc(Nc2ccccc2)cc1,0,[],False,False,DMBHHRLKUKUOEG-UHFFFAOYSA-N
+Fenothiocarb,CN(C)C(=O)SCCCCOc1ccccc1,CN(C)C(=O)SCCCCOc1ccccc1,CN(C)C(=O)SCCCCOc1ccccc1,0,[],False,False,HMIBKHHNXANVHR-UHFFFAOYSA-N
+Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,1,"[(19, '?')]",False,False,UNLYSVIDNRIVFJ-UHFFFAOYSA-N
+1-Iodoheptane,CCCCCCCI,CCCCCCCI,CCCCCCCI,0,[],False,False,LMHCYRULPLGEEZ-UHFFFAOYSA-N
+3-Chlorobiphenyl,c1c(Cl)cccc1c2ccccc2,Clc1cccc(-c2ccccc2)c1,Clc1cccc(-c2ccccc2)c1,0,[],False,False,NMWSKOLWZZWHPL-UHFFFAOYSA-N
+4-Pentene-1-ol,OCCCC=C,C=CCCCO,C=CCCCO,0,[],False,False,LQAVWYMTUMSFBE-UHFFFAOYSA-N
+Cyclobutyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCC1)C(=O)N2,O=C1NC(=O)C2(CCC2)C(=O)N1,O=C1NC(=O)C2(CCC2)C(=O)N1,0,[],False,False,VQDXQNNYGSEHPU-UHFFFAOYSA-N
+menthol,CC(C)C1CCC(C)CC1O ,CC1CCC(C(C)C)C(O)C1,CC1CCC(C(C)C)C(O)C1,3,"[(3, '?'), (6, '?'), (9, '?')]",False,False,NOOLISFMXDJSKH-UHFFFAOYSA-N
+Isopropyl formate,CC(C)OC=O,CC(C)OC=O,CC(C)OC=O,0,[],False,False,RMOUBSOVHSONPZ-UHFFFAOYSA-N
+2-Heptanol ,CCCCCC(C)O,CCCCCC(C)O,CCCCCC(C)O,1,"[(5, '?')]",False,False,CETWDUZRCINIHU-UHFFFAOYSA-N
+p-Bromoacetanilide,CC(=O)Nc1ccc(Br)cc1,CC(=O)Nc1ccc(Br)cc1,CC(=O)Nc1ccc(Br)cc1,0,[],False,False,MSLICLMCQYQNPK-UHFFFAOYSA-N
+brompyrazone,c1ccccc1n2ncc(N)c(Br)c2(=O),Nc1cnn(-c2ccccc2)c(=O)c1Br,Nc1cnn(-c2ccccc2)c(=O)c1Br,0,[],False,False,ODNZLRLWXRXPOH-UHFFFAOYSA-N
+nifedipine,COC(=O)C1=C(C)NC(=C(C1c2ccccc2N(=O)=O)C(=O)OC)C ,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],0,[],False,False,HYIMSNHJOBLJNT-UHFFFAOYSA-N
+"2,7-dimethylquinoline",c2c(C)cc1nc(C)ccc1c2 ,Cc1ccc2ccc(C)nc2c1,Cc1ccc2ccc(C)nc2c1,0,[],False,False,QXKPLNCZSFACPU-UHFFFAOYSA-N
+1-Octyne ,CCCCCCC#C,C#CCCCCCC,C#CCCCCCC,0,[],False,False,UMIPWJGWASORKV-UHFFFAOYSA-N
+cyclobarbital,CCC1(C(=O)NC(=O)NC1=O)C2=CCCCC2 ,CCC1(C2=CCCCC2)C(=O)NC(=O)NC1=O,CCC1(C2=CCCCC2)C(=O)NC(=O)NC1=O,0,[],False,False,WTYGAUXICFETTC-UHFFFAOYSA-N
+Chrysene,c1ccc2c(c1)ccc3c4ccccc4ccc23,c1ccc2c(c1)ccc1c3ccccc3ccc21,c1ccc2c(c1)ccc1c3ccccc3ccc21,0,[],False,False,WDECIBYCCFPHNR-UHFFFAOYSA-N
+Bromacil,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O ,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O,1,"[(2, '?')]",False,False,CTSLUCNDVMMDHG-UHFFFAOYSA-N
+"2,2',3,3',5,6-PCB",Clc1cccc(c1Cl)c2c(Cl)c(Cl)cc(Cl)c2Cl ,Clc1cccc(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,Clc1cccc(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,0,[],False,False,RVWLHPJFOKUPNM-UHFFFAOYSA-N
+2-Methylphenol,Cc1ccccc1O,Cc1ccccc1O,Cc1ccccc1O,0,[],False,False,QWVGKYWNOKOFNN-UHFFFAOYSA-N
+"2,2,5-Trimethylhexane",CC(C)CCC(C)(C)C,CC(C)CCC(C)(C)C,CC(C)CCC(C)(C)C,0,[],False,False,HHOSMYBYIHNXNO-UHFFFAOYSA-N
+"1,4-Dimethylnaphthalene ",Cc1ccc(C)c2ccccc12,Cc1ccc(C)c2ccccc12,Cc1ccc(C)c2ccccc12,0,[],False,False,APQSQLNWAIULLK-UHFFFAOYSA-N
+6-Methylchrysene,Cc1cc2c3ccccc3ccc2c4ccccc14,Cc1cc2c3ccccc3ccc2c2ccccc12,Cc1cc2c3ccccc3ccc2c2ccccc12,0,[],False,False,ASVDRLYVNFOSCI-UHFFFAOYSA-N
+2-Pentanone,CCCC(=O)C,CCCC(C)=O,CCCC(C)=O,0,[],False,False,XNLICIUVMPYHGG-UHFFFAOYSA-N
+"2,2',3,3',5,5',6,6'-PCB",Clc1cc(Cl)c(Cl)c(c1Cl)c2c(Cl)c(Cl)cc(Cl)c2Cl ,Clc1cc(Cl)c(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,Clc1cc(Cl)c(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,0,[],False,False,JPOPEORRMSDUIP-UHFFFAOYSA-N
+Methyl butyrate,CCCOC(=O)CC,CCCOC(=O)CC,CCCOC(=O)CC,0,[],False,False,MCSINKKTEDDPNK-UHFFFAOYSA-N
+Triamcinolone,CC34CC(O)C1(F)C(CCC2=CC(=O)C=CC12C)C3CC(O)C4(O)C(=O)CO,CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C12F,CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C12F,8,"[(1, '?'), (3, '?'), (5, '?'), (7, '?'), (16, '?'), (18, '?'), (20, '?'), (22, '?')]",False,False,GFNANZIMVAIWHM-UHFFFAOYSA-N
+p-Aminophenol,Nc1ccc(O)cc1,Nc1ccc(O)cc1,Nc1ccc(O)cc1,0,[],False,False,PLIKAWJENQZMHA-UHFFFAOYSA-N
+Benznidazole,O=C(Cn1ccnc1N(=O)=O)NCc2ccccc2,O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,0,[],False,False,CULUWZNBISUWAS-UHFFFAOYSA-N
+"Atovaquone(0,430mg/ml) - neutral",OC4=C(C1CCC(CC1)c2ccc(Cl)cc2)C(=O)c3ccccc3C4=O,O=C1C(O)=C(C2CCC(c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21,O=C1C(O)=C(C2CCC(c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21,0,[],False,False,KUCQYCKVKVOKAY-UHFFFAOYSA-N
+Trietazine,CCNc1nc(Cl)nc(n1)N(CC)CC,CCNc1nc(Cl)nc(N(CC)CC)n1,CCNc1nc(Cl)nc(N(CC)CC)n1,0,[],False,False,HFBWPRKWDIRYNX-UHFFFAOYSA-N
+Pyrazinamide,NC(=O)c1cnccn1,NC(=O)c1cnccn1,NC(=O)c1cnccn1,0,[],False,False,IPEHBUMCGVEMRF-UHFFFAOYSA-N
+Carbromal,CCC(Br)(CC)C(=O)NC(N)=O,CCC(Br)(CC)C(=O)NC(N)=O,CCC(Br)(CC)C(=O)NC(N)=O,0,[],False,False,OPNPQXLQERQBBV-UHFFFAOYSA-N
+"2,2'-PCB",Clc1ccccc1c2ccccc2Cl ,Clc1ccccc1-c1ccccc1Cl,Clc1ccccc1-c1ccccc1Cl,0,[],False,False,JAYCNKDKIKZTAF-UHFFFAOYSA-N
+nitrofurantoin,O=C2CN(N=Cc1ccc(o1)N(=O)=O)C(=O)N2 ,O=C1CN(N=Cc2ccc([N+](=O)[O-])o2)C(=O)N1,O=C1CN(N=Cc2ccc([N+](=O)[O-])o2)C(=O)N1,0,[],False,False,NXFQHRVNIOXGAQ-UHFFFAOYSA-N
+Nitrofen,Clc2ccc(Oc1ccc(cc1)N(=O)=O)c(Cl)c2,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,0,[],False,False,XITQUSLLOSKDTB-UHFFFAOYSA-N
+Camphor,CC1(C)C2CCC1(C)C(=O)C2,CC12CCC(CC1=O)C2(C)C,CC12CCC(CC1=O)C2(C)C,2,"[(3, '?'), (6, '?')]",False,False,DSSYKIVIOFKYAU-UHFFFAOYSA-N
+5-Allyl-5-phenylbarbital,O=C1NC(=O)NC(=O)C1(CC=C)c1ccccc1,C=CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,C=CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,0,[],False,False,WOIGZSBYKGQJGL-UHFFFAOYSA-N
+Pentyl propanoate,CCCCC(=O)OCC,CCCCC(=O)OCC,CCCCC(=O)OCC,0,[],False,False,ICMAFTSLXCXHRK-UHFFFAOYSA-N
+Isopentyl acetate,CC(C)CCOC(=O)C,CC(=O)OCCC(C)C,CC(=O)OCCC(C)C,0,[],False,False,MLFHJEHSLIIPHL-UHFFFAOYSA-N
+3-Hexanoyloxymethylphenyltoin,O=C1N(COC(=O)CCCCC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,OLWXRKNZPGNRLT-UHFFFAOYSA-N
+"2,3',5-PCB",Clc1cccc(c1)c2cc(Cl)ccc2Cl ,Clc1cccc(-c2cc(Cl)ccc2Cl)c1,Clc1cccc(-c2cc(Cl)ccc2Cl)c1,0,[],False,False,ONNCPBRWFSKDMQ-UHFFFAOYSA-N
+1-Bromopropane,CCCBr,CCCBr,CCCBr,0,[],False,False,CYNYIHKIEHGYOZ-UHFFFAOYSA-N
+Propiconazole,CCCC1COC(Cn2cncn2)(O1)c3ccc(Cl)cc3Cl,CCCC1COC(Cn2cncn2)(c2ccc(Cl)cc2Cl)O1,CCCC1COC(Cn2cncn2)(c2ccc(Cl)cc2Cl)O1,2,"[(3, '?'), (6, '?')]",False,False,STJLVHWMYQXCPB-UHFFFAOYSA-N
+Formothion,COP(=S)(OC)SCC(=O)N(C)C=O,COP(=S)(OC)SCC(=O)N(C)C=O,COP(=S)(OC)SCC(=O)N(C)C=O,0,[],False,False,AIKKULXCBHRFOS-UHFFFAOYSA-N
+4-methylpteridine,Cc1ncnc2nccnc12,Cc1ncnc2nccnc12,Cc1ncnc2nccnc12,0,[],False,False,WESDBLALURHRDL-UHFFFAOYSA-N
+Thiourea,NC(=S)N,NC(N)=S,NC(N)=S,0,[],False,False,UMGDCJDMYOKAJW-UHFFFAOYSA-N
+p-Xylene ,Cc1ccc(C)cc1,Cc1ccc(C)cc1,Cc1ccc(C)cc1,0,[],False,False,URLKBWYHVLBVBO-UHFFFAOYSA-N
+"1,2-Diethylbenzene",CCc1ccccc1CC,CCc1ccccc1CC,CCc1ccccc1CC,0,[],False,False,KVNYFPKFSJIPBJ-UHFFFAOYSA-N
+Hexachloroethane,ClC(Cl)(Cl)C(Cl)(Cl)Cl,ClC(Cl)(Cl)C(Cl)(Cl)Cl,ClC(Cl)(Cl)C(Cl)(Cl)Cl,0,[],False,False,VHHHONWQHHHLTI-UHFFFAOYSA-N
+Flucythrinate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c3ccc(OC(F)F)cc3,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(OC(F)F)cc1,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(OC(F)F)cc1,2,"[(3, '?'), (7, '?')]",False,False,GBIHOLCMZGAKNG-UHFFFAOYSA-N
+1-Nitropropane,CCCN(=O)=O,CCC[N+](=O)[O-],CCC[N+](=O)[O-],0,[],False,False,JSZOAYXJRCEYSX-UHFFFAOYSA-N
+Menthone,CC(C)C1CCC(C)CC1=O,CC1CCC(C(C)C)C(=O)C1,CC1CCC(C(C)C)C(=O)C1,2,"[(3, '?'), (6, '?')]",False,False,NFLGAXVYCFJBMK-UHFFFAOYSA-N
+RTI 24,CCN2c1cc(Cl)ccc1NC(=O)c3cccnc23 ,CCN1c2cc(Cl)ccc2NC(=O)c2cccnc21,CCN1c2cc(Cl)ccc2NC(=O)c2cccnc21,0,[],False,False,ZSFUDSWIVAQKEN-UHFFFAOYSA-N
+"2,3-Dichloronitrobenzene",O=N(=O)c1c(Cl)c(Cl)ccc1,O=[N+]([O-])c1cccc(Cl)c1Cl,O=[N+]([O-])c1cccc(Cl)c1Cl,0,[],False,False,CMVQZRLQEOAYSW-UHFFFAOYSA-N
+thiamylal,CCCC(C)C1(CC=C)C(=O)NC(=S)NC1=O ,C=CCC1(C(C)CCC)C(=O)NC(=S)NC1=O,C=CCC1(C(C)CCC)C(=O)NC(=S)NC1=O,1,"[(3, '?')]",False,False,XLOMZPUITCYLMJ-UHFFFAOYSA-N
+Fluoranthene,c1ccc2c(c1)c3cccc4cccc2c34,c1ccc2c(c1)-c1cccc3cccc-2c13,c1ccc2c(c1)-c1cccc3cccc-2c13,0,[],False,False,GVEPBJHOBDJJJI-UHFFFAOYSA-N
+Propylisopropylether,CCCOC(C)C,CCCOC(C)C,CCCOC(C)C,0,[],False,False,JIEJJGMNDWIGBJ-UHFFFAOYSA-N
+"1,3-Dimethylnaphthalene",Cc1cc(C)c2ccccc2c1,Cc1cc(C)c2ccccc2c1,Cc1cc(C)c2ccccc2c1,0,[],False,False,QHJMFSMPSZREIF-UHFFFAOYSA-N
+diethylstilbestrol,CCC(=C(CC)c1ccc(O)cc1)c2ccc(O)cc2 ,CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1,CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1,0,[],False,False,RGLYKWWBQGJZGM-UHFFFAOYSA-N
+Chlorothalonil,c1(C#N)c(Cl)c(C#N)c(Cl)c(Cl)c(Cl)1,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,0,[],False,False,CRQQGFGUEAVUIL-UHFFFAOYSA-N
+"2,3',4',5-PCB",Clc1ccc(Cl)c(c1)c2ccc(Cl)c(Cl)c2,Clc1ccc(Cl)c(-c2ccc(Cl)c(Cl)c2)c1,Clc1ccc(Cl)c(-c2ccc(Cl)c(Cl)c2)c1,0,[],False,False,KENZYIHFBRWMOD-UHFFFAOYSA-N
+styrene oxide,C1OC1c2ccccc2 ,c1ccc(C2CO2)cc1,c1ccc(C2CO2)cc1,1,"[(2, '?')]",False,False,AWMVMTVKBNGEAK-UHFFFAOYSA-N
+Isopropylbenzene ,CC(C)c1ccccc1,CC(C)c1ccccc1,CC(C)c1ccccc1,0,[],False,False,RWGFKTVRMDUZSP-UHFFFAOYSA-N
+Deoxycorticosterone,CC12CCC3C(CCC4=CC(=O)CCC34C)C2CCC1C(=O)CO,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C(=O)CO)CCC12,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C(=O)CO)CCC12,6,"[(1, '?'), (4, '?'), (5, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,ZESRJSPZRDMNHY-UHFFFAOYSA-N
+chlorquinox,c2(Cl)c(Cl)c(Cl)c1nccnc1c2(Cl) ,Clc1c(Cl)c(Cl)c2nccnc2c1Cl,Clc1c(Cl)c(Cl)c2nccnc2c1Cl,0,[],False,False,NHTGQOXRZFUGJX-UHFFFAOYSA-N
+L-arabinose,C1OC(O)C(O)C(O)C1O,OC1COC(O)C(O)C1O,OC1COC(O)C(O)C1O,4,"[(2, '?'), (4, '?'), (6, '?'), (8, '?')]",False,False,SRBFZHDQGSBBOR-UHFFFAOYSA-N
+Dichloromethane,ClCCl,ClCCl,ClCCl,0,[],False,False,YMWUJEATGCHHMB-UHFFFAOYSA-N
+1-Ethylnaphthalene ,CCc1cccc2ccccc12,CCc1cccc2ccccc12,CCc1cccc2ccccc12,0,[],False,False,ZMXIYERNXPIYFR-UHFFFAOYSA-N
+Methyl formate,COC=O,COC=O,COC=O,0,[],False,False,TZIHFWKZFHZASV-UHFFFAOYSA-N
+o-Nitrophenol,Oc1ccccc1N(=O)=O,O=[N+]([O-])c1ccccc1O,O=[N+]([O-])c1ccccc1O,0,[],False,False,IQUPABOKLQSFBK-UHFFFAOYSA-N
+thymine,Cc1c[nH]c(=O)[nH]c1=O ,Cc1c[nH]c(=O)[nH]c1=O,Cc1c[nH]c(=O)[nH]c1=O,0,[],False,False,RWQNBRDOKXIBIV-UHFFFAOYSA-N
+2-Methylpropane,CC(C)C,CC(C)C,CC(C)C,0,[],False,False,NNPPMTNAJDCUHE-UHFFFAOYSA-N
+Inosine,OCC1OC(C(O)C1O)n2cnc3c(O)ncnc23,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,4,"[(2, '?'), (4, '?'), (5, '?'), (7, '?')]",False,False,UGQMRVRMYYASKQ-UHFFFAOYSA-N
+Ioxynil,Oc1c(I)cc(C#N)cc1I,N#Cc1cc(I)c(O)c(I)c1,N#Cc1cc(I)c(O)c(I)c1,0,[],False,False,NRXQIUSYPAHGNM-UHFFFAOYSA-N
+Niclosamide,Oc1ccc(Cl)cc1C(=O)Nc2ccc(cc2Cl)N(=O)=O,O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,0,[],False,False,RJMUSRYZPJIFPJ-UHFFFAOYSA-N
+Pentane,CCCCC,CCCCC,CCCCC,0,[],False,False,OFBQJSOFQDEBGM-UHFFFAOYSA-N
+Phenol,c1ccccc1O,Oc1ccccc1,Oc1ccccc1,0,[],False,False,ISWSIDIOOBJBQZ-UHFFFAOYSA-N
+2-aminoanthracene,Nc3ccc2cc1ccccc1cc2c3 ,Nc1ccc2cc3ccccc3cc2c1,Nc1ccc2cc3ccccc3cc2c1,0,[],False,False,YCSBALJAGZKWFF-UHFFFAOYSA-N
+theobromine,Cn1cnc2n(C)c(=O)[nH]c(=O)c12 ,Cn1cnc2c1c(=O)[nH]c(=O)n2C,Cn1cnc2c1c(=O)[nH]c(=O)n2C,0,[],False,False,YAPQBXQYLJRXSA-UHFFFAOYSA-N
+Isoquinoline,c1ccc2cnccc2c1,c1ccc2cnccc2c1,c1ccc2cnccc2c1,0,[],False,False,AWJUIBRHMBBTKR-UHFFFAOYSA-N
+Anilofos,COP(=S)(OC)SCC(=O)N(C(C)C)c1ccc(Cl)cc1,COP(=S)(OC)SCC(=O)N(c1ccc(Cl)cc1)C(C)C,COP(=S)(OC)SCC(=O)N(c1ccc(Cl)cc1)C(C)C,0,[],False,False,NXQDBZGWYSEGFL-UHFFFAOYSA-N
+Hexylbenzene ,CCCCCCc1ccccc1,CCCCCCc1ccccc1,CCCCCCc1ccccc1,0,[],False,False,LTEQMZWBSYACLV-UHFFFAOYSA-N
+2-Chlorobiphenyl,Clc1ccccc1c2ccccc2,Clc1ccccc1-c1ccccc1,Clc1ccccc1-c1ccccc1,0,[],False,False,LAXBNTIAOJWAOP-UHFFFAOYSA-N
+2-Methyl-1-Pentene,CCCC(=C)C,C=C(C)CCC,C=C(C)CCC,0,[],False,False,WWUVJRULCWHUSA-UHFFFAOYSA-N
+"2,3,4-Trimethylpentane",CC(C)C(C)C(C)C,CC(C)C(C)C(C)C,CC(C)C(C)C(C)C,0,[],False,False,RLPGDEORIPLBNF-UHFFFAOYSA-N
+Pentachlorobenzene,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,CEOCDNVZRAIOQZ-UHFFFAOYSA-N
+m-Nitrophenol,Oc1cccc(c1)N(=O)=O,O=[N+]([O-])c1cccc(O)c1,O=[N+]([O-])c1cccc(O)c1,0,[],False,False,RTZZCYNQPHTPPL-UHFFFAOYSA-N
+1-Decene,CCCCCCCCC=C,C=CCCCCCCCC,C=CCCCCCCCC,0,[],False,False,AFFLGGQVNFXPEV-UHFFFAOYSA-N
+Glyceryl triacetate,CC(=O)OCC(COC(=O)C)OC(=O)C,CC(=O)OCC(COC(C)=O)OC(C)=O,CC(=O)OCC(COC(C)=O)OC(C)=O,0,[],False,False,URAYPUMNDPQOKB-UHFFFAOYSA-N
+dimethirimol,CCCCc1c(C)nc(nc1O)N(C)C ,CCCCc1c(C)nc(N(C)C)nc1O,CCCCc1c(C)nc(N(C)C)nc1O,0,[],False,False,CJHXCRMKMMBYJQ-UHFFFAOYSA-N
+Cyfluthrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c2ccc(F)c(Oc3ccccc3)c2,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1ccc(F)c(Oc2ccccc2)c1,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1ccc(F)c(Oc2ccccc2)c1,3,"[(3, '?'), (8, '?'), (12, '?')]",False,False,QQODLKZGRKWIFG-UHFFFAOYSA-N
+Pyridine,c1ccncc1,c1ccncc1,c1ccncc1,0,[],False,False,JUJWROOIHBZHMG-UHFFFAOYSA-N
+1-Bromoheptane,CCCCCCCBr,CCCCCCCBr,CCCCCCCBr,0,[],False,False,LSXKDWGTSHCFPP-UHFFFAOYSA-N
+"3,4-Dimethylpyridine",Cc1ccncc1C,Cc1ccncc1C,Cc1ccncc1C,0,[],False,False,NURQLCJSMXZBPC-UHFFFAOYSA-N
+Fludrocortisone,CC34CC(O)C1(F)C(CCC2=CC(=O)CCC12C)C3CCC4(O)C(=O)CO ,CC12CCC(=O)C=C1CCC1C3CCC(O)(C(=O)CO)C3(C)CC(O)C12F,CC12CCC(=O)C=C1CCC1C3CCC(O)(C(=O)CO)C3(C)CC(O)C12F,7,"[(1, '?'), (3, '?'), (5, '?'), (7, '?'), (16, '?'), (18, '?'), (21, '?')]",False,False,AAXVEMMRQDVLJB-UHFFFAOYSA-N
+ethiofencarb,CCSCc1ccccc1OC(=O)NC ,CCSCc1ccccc1OC(=O)NC,CCSCc1ccccc1OC(=O)NC,0,[],False,False,HEZNVIYQEUHLNI-UHFFFAOYSA-N
+Malonic acid diethylester,CCOC(=O)CC(=O)OCC,CCOC(=O)CC(=O)OCC,CCOC(=O)CC(=O)OCC,0,[],False,False,IYXGSMUGOJNHAZ-UHFFFAOYSA-N
+d-Limonene,CC1=CCC(CC1)C(C)=C,C=C(C)C1CC=C(C)CC1,C=C(C)C1CC=C(C)CC1,1,"[(4, '?')]",False,False,XMGQYMWWDOXHJM-UHFFFAOYSA-N
+Indan,C1Cc2ccccc2C1,c1ccc2c(c1)CCC2,c1ccc2c(c1)CCC2,0,[],False,False,PQNFLJBBNBOBRQ-UHFFFAOYSA-N
+p-t-Butylphenol,CC(C)(C)c1ccc(O)cc1,CC(C)(C)c1ccc(O)cc1,CC(C)(C)c1ccc(O)cc1,0,[],False,False,QHPQWRBYOIRBIT-UHFFFAOYSA-N
+Cyclopropyl-5-spirobarbituric acid,O=C2NC(=O)C1(CC1)C(=O)N2 ,O=C1NC(=O)C2(CC2)C(=O)N1,O=C1NC(=O)C2(CC2)C(=O)N1,0,[],False,False,PQVZDTWRGIHYCU-UHFFFAOYSA-N
+m-Chloroiodobenzene,Clc1cccc(I)c1,Clc1cccc(I)c1,Clc1cccc(I)c1,0,[],False,False,JMLWXCJXOYDXRN-UHFFFAOYSA-N
+1-Bromonapthalene,Brc1cccc2ccccc12,Brc1cccc2ccccc12,Brc1cccc2ccccc12,0,[],False,False,DLKQHBOKULLWDQ-UHFFFAOYSA-N
+trans-2-Pentene ,CC/C=C/C,C/C=C/CC,CC=CCC,0,[],True,False,QMMOXUPEWRXHJS-HWKANZROSA-N
+"2,6-Dimethylpyridine",Cc1cccc(C)n1,Cc1cccc(C)n1,Cc1cccc(C)n1,0,[],False,False,OISVCGZHLKNMSJ-UHFFFAOYSA-N
+Trichloroethylene,ClC=C(Cl)Cl,ClC=C(Cl)Cl,ClC=C(Cl)Cl,0,[],False,False,XSTXAVWGXDQKEL-UHFFFAOYSA-N
+1-Napthylamine,Nc1cccc2ccccc12,Nc1cccc2ccccc12,Nc1cccc2ccccc12,0,[],False,False,RUFPHBVGCFYCNW-UHFFFAOYSA-N
+m-Xylene ,Cc1cccc(C)c1,Cc1cccc(C)c1,Cc1cccc(C)c1,0,[],False,False,IVSZLXZYQVIEFR-UHFFFAOYSA-N
+2-hydroxypteridine,Oc2ncc1nccnc1n2,Oc1ncc2nccnc2n1,Oc1ncc2nccnc2n1,0,[],False,False,VWXIHLCLIOQWRA-UHFFFAOYSA-N
+Methanol,CO,CO,CO,0,[],False,False,OKKJLVBELUTLKV-UHFFFAOYSA-N
+Amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,VIROVYVQCGLCII-UHFFFAOYSA-N
+2-Butanone,CCC(=O)C,CCC(C)=O,CCC(C)=O,0,[],False,False,ZWEHNKRNPOVVGH-UHFFFAOYSA-N
+5-fluorouracil,Fc1c[nH]c(=O)[nH]c1=O ,O=c1[nH]cc(F)c(=O)[nH]1,O=c1[nH]cc(F)c(=O)[nH]1,0,[],False,False,GHASVSINZRGABV-UHFFFAOYSA-N
+tubercidin,Nc1ncnc2n(ccc12)C3OC(CO)C(O)C3O ,Nc1ncnc2c1ccn2C1OC(CO)C(O)C1O,Nc1ncnc2c1ccn2C1OC(CO)C(O)C1O,4,"[(10, '?'), (12, '?'), (15, '?'), (17, '?')]",False,False,HDZZVAMISRMYHH-UHFFFAOYSA-N
+"1,3-Benzenediol",Oc1cccc(O)c1,Oc1cccc(O)c1,Oc1cccc(O)c1,0,[],False,False,GHMLBKRAJCXXBS-UHFFFAOYSA-N
+1-Hexanol,CCCCCCO,CCCCCCO,CCCCCCO,0,[],False,False,ZSIAUFGUXNUGDI-UHFFFAOYSA-N
+1-Chloropentane,CCCCCCl,CCCCCCl,CCCCCCl,0,[],False,False,SQCZQTSHSZLZIQ-UHFFFAOYSA-N
+"1,3-Butadiene",C=CC=C,C=CC=C,C=CC=C,0,[],False,False,KAKZBPTYRLMSJV-UHFFFAOYSA-N
+Propyl acetate,CCCOC(=O)C,CCCOC(C)=O,CCCOC(C)=O,0,[],False,False,YKYONYBAUNKHLG-UHFFFAOYSA-N
+"5,6,7,8-tetrahydro-2-naphthol",Oc2ccc1CCCCc1c2 ,Oc1ccc2c(c1)CCCC2,Oc1ccc2c(c1)CCCC2,0,[],False,False,UMKXSOXZAXIOPJ-UHFFFAOYSA-N
+chloroacetamide,NC(=O)CCl ,NC(=O)CCl,NC(=O)CCl,0,[],False,False,VXIVSQZSERGHQP-UHFFFAOYSA-N
+Iodofenphos,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,0,[],False,False,LFVLUOAHQIVABZ-UHFFFAOYSA-N
+4-Chlorotoluene,Cc1ccc(Cl)cc1,Cc1ccc(Cl)cc1,Cc1ccc(Cl)cc1,0,[],False,False,NPDACUSDTOMAMK-UHFFFAOYSA-N
+Metribuzin,CSc1nnc(c(=O)n1N)C(C)(C)C,CSc1nnc(C(C)(C)C)c(=O)n1N,CSc1nnc(C(C)(C)C)c(=O)n1N,0,[],False,False,FOXFZRUHNHCZPX-UHFFFAOYSA-N
+Tricresyl phosphate,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc3ccccc3C)cc1,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc2ccccc2C)cc1,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc2ccccc2C)cc1,1,"[(6, '?')]",False,False,FSNFYCPCXFQJSI-UHFFFAOYSA-N
+Caproaldehyde,CCCCCC=O,CCCCCC=O,CCCCCC=O,0,[],False,False,JARKCYVAAOWBJS-UHFFFAOYSA-N
+Butamben,CCCCOC(=O)c1ccc(N)cc1,CCCCOC(=O)c1ccc(N)cc1,CCCCOC(=O)c1ccc(N)cc1,0,[],False,False,IUWVALYLNVXWKX-UHFFFAOYSA-N
+RTI 3,O2c1cc(C)ccc1N(C)C(=O)c3cc(N)cnc23 ,Cc1ccc2c(c1)Oc1ncc(N)cc1C(=O)N2C,Cc1ccc2c(c1)Oc1ncc(N)cc1C(=O)N2C,0,[],False,False,MUKSMBAVCDPKRC-UHFFFAOYSA-N
+Nerol,CC(C)=CCC/C(C)=C\CO,CC(C)=CCC/C(C)=C\CO,CC(C)=CCCC(C)=CCO,0,[],True,False,GLZPCOQZEFWAFX-YFHOEESVSA-N
+"2,4'-PCB",Clc1ccc(cc1)c2ccccc2Cl ,Clc1ccc(-c2ccccc2Cl)cc1,Clc1ccc(-c2ccccc2Cl)cc1,0,[],False,False,UFNIBRDIUNVOMX-UHFFFAOYSA-N
+3-Octanoyloxymethylphenytoin,O=C1N(COC(=O)CCCCCCC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,IDZYLIZKJFAXAS-UHFFFAOYSA-N
+Nitroethane,CCN(=O)=O,CC[N+](=O)[O-],CC[N+](=O)[O-],0,[],False,False,MCSAJNNLRCFZED-UHFFFAOYSA-N
+Ethalfluralin,CCN(CC(C)=C)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,C=C(C)CN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],C=C(C)CN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0,[],False,False,PTFJIKYUEPWBMS-UHFFFAOYSA-N
+"1,2,3,4-Tetrachlorobenzene",Clc1ccc(Cl)c(Cl)c1Cl,Clc1ccc(Cl)c(Cl)c1Cl,Clc1ccc(Cl)c(Cl)c1Cl,0,[],False,False,GBDZXPJXOMHESU-UHFFFAOYSA-N
+Meprobamate,CCCC(C)(COC(N)=O)COC(N)=O ,CCCC(C)(COC(N)=O)COC(N)=O,CCCC(C)(COC(N)=O)COC(N)=O,0,[],False,False,NPPQSCRMBWNHMW-UHFFFAOYSA-N
+pregnenolone,CC(=O)C3CCC4C2CC=C1CC(O)CCC1(C)C2CCC34C ,CC(=O)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C,CC(=O)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C,7,"[(3, '?'), (6, '?'), (7, '?'), (12, '?'), (16, '?'), (18, '?'), (21, '?')]",False,False,ORNBQBCIOKFOEO-UHFFFAOYSA-N
+Iodomethane,CI,CI,CI,0,[],False,False,INQOMBQAUSQDDS-UHFFFAOYSA-N
+cycloheximide,CC1CC(C)C(=O)C(C1)C(O)CC2CC(=O)NC(=O)C2 ,CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,4,"[(1, '?'), (3, '?'), (7, '?'), (9, '?')]",False,False,YPHMISFOHDHNIV-UHFFFAOYSA-N
+3-Heptanoyloxymethylphenytoin,O=C1N(COC(=O)CCCCCC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,FFGKFDRZZAJYCH-UHFFFAOYSA-N
+isophorone,CC1=CC(=O)CC(C)(C)C1 ,CC1=CC(=O)CC(C)(C)C1,CC1=CC(=O)CC(C)(C)C1,0,[],False,False,HJOVHMDZYOCNQW-UHFFFAOYSA-N
+Butabarbital,O=C1NC(=O)NC(=O)C1(CC)C(C)CC,CCC(C)C1(CC)C(=O)NC(=O)NC1=O,CCC(C)C1(CC)C(=O)NC(=O)NC1=O,1,"[(11, '?')]",False,False,ZRIHAIZYIMGOAB-UHFFFAOYSA-N
+5-Nonanone,CCCCC(=O)CCCC,CCCCC(=O)CCCC,CCCCC(=O)CCCC,0,[],False,False,WSGCRAOTEDLMFQ-UHFFFAOYSA-N
+Glutethimide,CCC1(CCC(=O)NC1=O)c2ccccc2 ,CCC1(c2ccccc2)CCC(=O)NC1=O,CCC1(c2ccccc2)CCC(=O)NC1=O,1,"[(2, '?')]",False,False,JMBQKKAJIKAWKF-UHFFFAOYSA-N
+3-Methylpentane,CCC(C)CC,CCC(C)CC,CCC(C)CC,0,[],False,False,PFEOZHBOMNWTJB-UHFFFAOYSA-N
+Etofenprox,CCOc1ccc(cc1)C(C)(C)COCc3cccc(Oc2ccccc2)c3,CCOc1ccc(C(C)(C)COCc2cccc(Oc3ccccc3)c2)cc1,CCOc1ccc(C(C)(C)COCc2cccc(Oc3ccccc3)c2)cc1,0,[],False,False,YREQHYQNNWYQCJ-UHFFFAOYSA-N
+Methaqualone,Cc1ccccc1n3c(C)nc2ccccc2c3=O,Cc1ccccc1-n1c(C)nc2ccccc2c1=O,Cc1ccccc1-n1c(C)nc2ccccc2c1=O,0,[],False,False,JEYCTXHKTXCGPB-UHFFFAOYSA-N
+Chloroacetonitrile,ClCC#N,N#CCCl,N#CCCl,0,[],False,False,RENMDAKOXSCIGH-UHFFFAOYSA-N
+Trichloronate,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,1,"[(3, '?')]",False,False,ANIAQSUBRGXWLS-UHFFFAOYSA-N
+Ethisterone,CC12CCC(=O)C=C1CCC3C2CCC4(C)C3CCC4(O)C#C ,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,6,"[(1, '?'), (10, '?'), (11, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,CHNXZKVNWQUJIB-UHFFFAOYSA-N
+Pyridazine,c1ccnnc1,c1ccnnc1,c1ccnnc1,0,[],False,False,PBMFSQRYOILNGV-UHFFFAOYSA-N
+"1,2,3,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)c(Cl)c1,Clc1cc(Cl)c(Cl)c(Cl)c1,Clc1cc(Cl)c(Cl)c(Cl)c1,0,[],False,False,QZYNWJQFTJXIRN-UHFFFAOYSA-N
+Diosgenin,C1C(O)CCC2(C)CC3CCC4(C)C5(C)CC6OCC(C)CC6OC5CC4C3C=C21,CC1COC2CC3(C)C(CC4C5C=C6CC(O)CCC6(C)CC5CCC43C)OC2C1,CC1COC2CC3(C)C(CC4C5C=C6CC(O)CCC6(C)CC5CCC43C)OC2C1,11,"[(1, '?'), (5, '?'), (8, '?'), (11, '?'), (13, '?'), (16, '?'), (19, '?'), (22, '?'), (24, '?'), (26, '?'), (27, '?')]",False,False,CPMZWWWXIWHTMU-UHFFFAOYSA-N
+o-Aminophenol,Nc1ccccc1O,Nc1ccccc1O,Nc1ccccc1O,0,[],False,False,CDAWCLOXVUBKRW-UHFFFAOYSA-N
+Ethyl nonanoate,CCCCCCCCC(=O)OCC,CCCCCCCCC(=O)OCC,CCCCCCCCC(=O)OCC,0,[],False,False,BYEVBITUADOIGY-UHFFFAOYSA-N
+metalaxyl,COCC(=O)N(C(C)C(=O)OC)c1c(C)cccc1C ,COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,1,"[(6, '?')]",False,False,ZQEIXNIJLIKNTD-UHFFFAOYSA-N
+Propoxur,CNC(=O)Oc1ccccc1OC(C)C,CNC(=O)Oc1ccccc1OC(C)C,CNC(=O)Oc1ccccc1OC(C)C,0,[],False,False,ISRUGXGCCGIOQO-UHFFFAOYSA-N
+2-Chlorobutane,CCC(C)Cl,CCC(C)Cl,CCC(C)Cl,1,"[(2, '?')]",False,False,BSPCSKHALVHRSR-UHFFFAOYSA-N
+2-Napthol,Oc1ccc2ccccc2c1,Oc1ccc2ccccc2c1,Oc1ccc2ccccc2c1,0,[],False,False,JWAZRIHNYRIHIV-UHFFFAOYSA-N
+Oxadiazon,CC(C)Oc1cc(c(Cl)cc1Cl)n2nc(oc2=O)C(C)(C)C,CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,0,[],False,False,CHNUNORXWHYHNE-UHFFFAOYSA-N
+1-Hexyne ,CCCCC#C,C#CCCCC,C#CCCCC,0,[],False,False,CGHIBGNXEGJPQZ-UHFFFAOYSA-N
+1-Nonyne ,CCCCCCCC#C,C#CCCCCCCC,C#CCCCCCCC,0,[],False,False,OSSQSXOTMIGBCF-UHFFFAOYSA-N
+2-Chlorotoluene,Cc1ccccc1Cl,Cc1ccccc1Cl,Cc1ccccc1Cl,0,[],False,False,IBSQPLPBRSHTTG-UHFFFAOYSA-N
+Diisopropyl ether ,CC(C)OC(C)C,CC(C)OC(C)C,CC(C)OC(C)C,0,[],False,False,ZAFNJMIOTHYJRJ-UHFFFAOYSA-N
+Dapsone,Nc1ccc(cc1)S(=O)(=O)c2ccc(N)cc2,Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1,Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1,0,[],False,False,MQJKPEGWNLWLTK-UHFFFAOYSA-N
+Methyl hydrazine,CNN,CNN,CNN,0,[],False,False,HDZGCSFEDULWCS-UHFFFAOYSA-N
+Propyne,CC#C,C#CC,C#CC,0,[],False,False,MWWATHDPGQKSAR-UHFFFAOYSA-N
+Phoxim,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,0,[],False,False,ATROHALUCMTWTB-UHFFFAOYSA-N
+Propetamphos,CCNP(=S)(OC)OC(=CC(=O)OC(C)C)C,CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,1,"[(3, '?')]",False,False,BZNDWPRGXNILMS-UHFFFAOYSA-N
+Acrolein,C=CC=O,C=CC=O,C=CC=O,0,[],False,False,HGINCPLSRVDWNT-UHFFFAOYSA-N
+Hypoxanthine,O=c1[nH]cnc2nc[nH]c12 ,O=c1[nH]cnc2nc[nH]c12,O=c1[nH]cnc2nc[nH]c12,0,[],False,False,FDGQSTZJBFJUBT-UHFFFAOYSA-N
+6-hydroxyquinoline,Oc2ccc1ncccc1c2 ,Oc1ccc2ncccc2c1,Oc1ccc2ncccc2c1,0,[],False,False,OVYWMEWYEJLIER-UHFFFAOYSA-N
+Fluorobenzene,Fc1ccccc1,Fc1ccccc1,Fc1ccccc1,0,[],False,False,PYLWMHQQBFSUBP-UHFFFAOYSA-N
+1-Chloropropane,CCCCl,CCCCl,CCCCl,0,[],False,False,SNMVRZFUUCLYTO-UHFFFAOYSA-N
+Ethyl acetate,CCOC(=O)C,CCOC(C)=O,CCOC(C)=O,0,[],False,False,XEKOWRVHYACXOJ-UHFFFAOYSA-N
+"2,2-Dimethylpentane",CCCC(C)(C)C,CCCC(C)(C)C,CCCC(C)(C)C,0,[],False,False,CXOWYJMDMMMMJO-UHFFFAOYSA-N
+Pentamethylbenzene,Cc1cc(C)c(C)c(C)c1C,Cc1cc(C)c(C)c(C)c1C,Cc1cc(C)c(C)c(C)c1C,0,[],False,False,BEZDDPMMPIDMGJ-UHFFFAOYSA-N
+eucalyptol,CC12CCC(CC1)C(C)(C)O2 ,CC12CCC(CC1)C(C)(C)O2,CC12CCC(CC1)C(C)(C)O2,0,[],False,False,WEEGYLXZBRQIMU-UHFFFAOYSA-N
+dibutyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,0,[],False,False,PYGXAGIECVVIOZ-UHFFFAOYSA-N
+"4,4'-PCB",Clc1ccc(cc1)c2ccc(Cl)cc2 ,Clc1ccc(-c2ccc(Cl)cc2)cc1,Clc1ccc(-c2ccc(Cl)cc2)cc1,0,[],False,False,YTBRNEUEFCNVHC-UHFFFAOYSA-N
+"2,3-Dimethylpyridine",Cc1cccnc1C,Cc1cccnc1C,Cc1cccnc1C,0,[],False,False,HPYNZHMRTTWQTB-UHFFFAOYSA-N
+Carvone,CC(=C)C1CC=C(C)C(=O)C1,C=C(C)C1CC=C(C)C(=O)C1,C=C(C)C1CC=C(C)C(=O)C1,1,"[(3, '?')]",False,False,ULDHMXUKGWMISQ-UHFFFAOYSA-N
+Carbophenthion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,0,[],False,False,VEDTXTNSFWUXGQ-UHFFFAOYSA-N
+"Etoposide (148-167,25mg/ml)",COc1cc(cc(OC)c1O)C6C2C(COC2=O)C(OC4OC3COC(C)OC3C(O)C4O)c7cc5OCOc5cc67,COc1cc(C2c3cc4c(cc3C(OC3OC5COC(C)OC5C(O)C3O)C3COC(=O)C23)OCO4)cc(OC)c1O,COc1cc(C2c3cc4c(cc3C(OC3OC5COC(C)OC5C(O)C3O)C3COC(=O)C23)OCO4)cc(OC)c1O,10,"[(11, '?'), (12, '?'), (13, '?'), (18, '?'), (20, '?'), (22, '?'), (25, '?'), (28, '?'), (29, '?'), (31, '?')]",False,False,VJJPUSNTGOMMGY-UHFFFAOYSA-N
+Perylene,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,0,[],False,False,CSHWQDPOILHKBI-UHFFFAOYSA-N
+"2,4-Dinitrotoluene",Cc1ccc(cc1N(=O)=O)N(=O)=O,Cc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],Cc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],0,[],False,False,RMBFBMJGBANMMK-UHFFFAOYSA-N
+2-bromonaphthalene,c1c(Br)ccc2ccccc12 ,Brc1ccc2ccccc2c1,Brc1ccc2ccccc2c1,0,[],False,False,APSMUYYLXZULMS-UHFFFAOYSA-N
+Formetanate,CNC(=O)Oc1cccc(N=CN(C)C)c1,CNC(=O)Oc1cccc(N=CN(C)C)c1,CNC(=O)Oc1cccc(N=CN(C)C)c1,0,[],False,False,RMFNNCGOSPBBAD-UHFFFAOYSA-N
+6-methoxypteridine,COc2cnc1ncncc1n2,COc1cnc2ncncc2n1,COc1cnc2ncncc2n1,0,[],False,False,AWIJPALBOQNRBS-UHFFFAOYSA-N
+nevirapine,Cc3ccnc4N(C1CC1)c2ncccc2C(=O)Nc34 ,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,0,[],False,False,NQDJXKOVJZTUJA-UHFFFAOYSA-N
+Isazofos,CCOP(=S)(OCC)Oc1nc(Cl)n(n1)C(C)C,CCOP(=S)(OCC)Oc1nc(Cl)n(C(C)C)n1,CCOP(=S)(OCC)Oc1nc(Cl)n(C(C)C)n1,0,[],False,False,XRHGWAGWAHHFLF-UHFFFAOYSA-N
+"2-Methyl-1,3-Butadiene ",CC(=C)C=C,C=CC(=C)C,C=CC(=C)C,0,[],False,False,RRHGJUQNOFWUDK-UHFFFAOYSA-N
+linalool,CC(C)=CCCC(O)(C)C=C,C=CC(C)(O)CCC=C(C)C,C=CC(C)(O)CCC=C(C)C,1,"[(6, '?')]",False,False,CDOSHBSSFJOMGT-UHFFFAOYSA-N
+Fenthion,COP(=S)(OC)Oc1ccc(SC)c(C)c1,COP(=S)(OC)Oc1ccc(SC)c(C)c1,COP(=S)(OC)Oc1ccc(SC)c(C)c1,0,[],False,False,PNVJTZOFSHSLTO-UHFFFAOYSA-N
+Cyclohexanol ,OC1CCCCC1,OC1CCCCC1,OC1CCCCC1,0,[],False,False,HPXRVTGHNJAIIH-UHFFFAOYSA-N
+5-Allyl-5-methylbarbital,O=C1NC(=O)NC(=O)C1(C)CC=C,C=CCC1(C)C(=O)NC(=O)NC1=O,C=CCC1(C)C(=O)NC(=O)NC1=O,0,[],False,False,WMSQREUDUHHDDC-UHFFFAOYSA-N
+Epiandrosterone,CC34CCC1C(CCC2CC(O)CCC12C)C3CCC4=O,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,7,"[(1, '?'), (4, '?'), (5, '?'), (8, '?'), (10, '?'), (14, '?'), (16, '?')]",False,False,QGXBDMJGAMFCBF-UHFFFAOYSA-N
+mannitol,OCC(O)C(O)C(O)C(O)CO ,OCC(O)C(O)C(O)C(O)CO,OCC(O)C(O)C(O)C(O)CO,4,"[(2, '?'), (4, '?'), (6, '?'), (8, '?')]",False,False,FBPFZTCFMRRESA-UHFFFAOYSA-N
+4-Methylbiphenyl,Cc1ccc(cc1)c2ccccc2,Cc1ccc(-c2ccccc2)cc1,Cc1ccc(-c2ccccc2)cc1,0,[],False,False,ZZLCFHIKESPLTH-UHFFFAOYSA-N
+Atrazine,CCNc1nc(Cl)nc(NC(C)C)n1,CCNc1nc(Cl)nc(NC(C)C)n1,CCNc1nc(Cl)nc(NC(C)C)n1,0,[],False,False,MXWJVTOOROXGIU-UHFFFAOYSA-N
+Phenylthiourea,NC(=S)Nc1ccccc1,NC(=S)Nc1ccccc1,NC(=S)Nc1ccccc1,0,[],False,False,FULZLIGZKMKICU-UHFFFAOYSA-N
+4-Heptanone,CCCC(=O)CCC,CCCC(=O)CCC,CCCC(=O)CCC,0,[],False,False,HCFAJYNVAYBARA-UHFFFAOYSA-N
+"3,3-Dimethyl-2-butanone",CC(=O)C(C)(C)C,CC(=O)C(C)(C)C,CC(=O)C(C)(C)C,0,[],False,False,PJGSXYOJTGTZAV-UHFFFAOYSA-N
+4-Chlorophenol ,Oc1ccc(Cl)cc1,Oc1ccc(Cl)cc1,Oc1ccc(Cl)cc1,0,[],False,False,WXNZTHHGJRFXKQ-UHFFFAOYSA-N
+Cyclohexanone,O=C1CCCCC1,O=C1CCCCC1,O=C1CCCCC1,0,[],False,False,JHIVVAPYMSGYDF-UHFFFAOYSA-N
+m-Methylaniline,Cc1cccc(N)c1,Cc1cccc(N)c1,Cc1cccc(N)c1,0,[],False,False,JJYPMNFTHPTTDI-UHFFFAOYSA-N
+Trichloroacetonitrile,ClC(Cl)(Cl)C#N,N#CC(Cl)(Cl)Cl,N#CC(Cl)(Cl)Cl,0,[],False,False,DRUIESSIVFYOMK-UHFFFAOYSA-N
+norflurazon,CNc2cnn(c1cccc(c1)C(F)(F)F)c(=O)c2Cl,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl,0,[],False,False,NVGOPFQZYCNLDU-UHFFFAOYSA-N
+2-Decanone,CCCCCCCCC(=O)C,CCCCCCCCC(C)=O,CCCCCCCCC(C)=O,0,[],False,False,ZAJNGDIORYACQU-UHFFFAOYSA-N
+Ipazine,CCN(CC)c1nc(Cl)nc(NC(C)C)n1,CCN(CC)c1nc(Cl)nc(NC(C)C)n1,CCN(CC)c1nc(Cl)nc(NC(C)C)n1,0,[],False,False,OWYWGLHRNBIFJP-UHFFFAOYSA-N
+Benzocaine,CCOC(=O)c1ccc(N)cc1,CCOC(=O)c1ccc(N)cc1,CCOC(=O)c1ccc(N)cc1,0,[],False,False,BLFLLBZGZJTVJG-UHFFFAOYSA-N
+"1,2,4-Trichlorobenzene",Clc1ccc(Cl)c(Cl)c1,Clc1ccc(Cl)c(Cl)c1,Clc1ccc(Cl)c(Cl)c1,0,[],False,False,PBKONEOXTCPAFI-UHFFFAOYSA-N
+Triazolam,Cc3nnc4CN=C(c1ccccc1Cl)c2cc(Cl)ccc2n34,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1Cl)=NC2,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1Cl)=NC2,0,[],False,False,JOFWLTCLBGQGBO-UHFFFAOYSA-N
+"1,2-Benzenediol",Oc1ccccc1O,Oc1ccccc1O,Oc1ccccc1O,0,[],False,False,YCIMNLLNPGFGHC-UHFFFAOYSA-N
+Reverse Transcriptase inhibitor 1,CCN2c1ncccc1N(C)C(=O)c3cccnc23 ,CCN1c2ncccc2C(=O)N(C)c2cccnc21,CCN1c2ncccc2C(=O)N(C)c2cccnc21,0,[],False,False,SVFKQHLOBRUZGV-UHFFFAOYSA-N
+Dimethyl sulfide,CSC,CSC,CSC,0,[],False,False,QMMFVYPAHWMCMS-UHFFFAOYSA-N
+2-Bromotoluene,Cc1ccccc1Br,Cc1ccccc1Br,Cc1ccccc1Br,0,[],False,False,QSSXJPIWXQTSIX-UHFFFAOYSA-N
+O-Ethyl carbamate,CCOC(=O)N,CCOC(N)=O,CCOC(N)=O,0,[],False,False,JOYRKODLDBILNP-UHFFFAOYSA-N
+megestrol acetate,CC(=O)OC3(CCC4C2C=C(C)C1=CC(=O)CCC1(C)C2CCC34C)C(C)=O ,CC(=O)OC1(C(C)=O)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,CC(=O)OC1(C(C)=O)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,6,"[(4, '?'), (7, '?'), (8, '?'), (18, '?'), (20, '?'), (23, '?')]",False,False,RQZAXGRLVPAYTJ-UHFFFAOYSA-N
+"2,4-Dimethyl-3-pentanol",CC(C)C(O)C(C)C,CC(C)C(O)C(C)C,CC(C)C(O)C(C)C,0,[],False,False,BAYAKMPRFGNNFW-UHFFFAOYSA-N
+Napthalene,c1ccc2ccccc2c1,c1ccc2ccccc2c1,c1ccc2ccccc2c1,0,[],False,False,UFWIBTONFRDIAS-UHFFFAOYSA-N
+N-Ethylaniline,CCNc1ccccc1,CCNc1ccccc1,CCNc1ccccc1,0,[],False,False,OJGMBLNIHDZDGS-UHFFFAOYSA-N
+Phenytoin,O=C1NC(=O)C(N1)(c2ccccc2)c3ccccc3,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,0,[],False,False,CXOFVDLJLONNDW-UHFFFAOYSA-N
+"7,12-Dimethylbenz(a)anthracene",Cc1c2ccccc2c(C)c3ccc4ccccc4c13,Cc1c2ccccc2c(C)c2c1ccc1ccccc12,Cc1c2ccccc2c(C)c2c1ccc1ccccc12,0,[],False,False,ARSRBNBHOADGJU-UHFFFAOYSA-N
+Dialifor,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,1,"[(9, '?')]",False,False,MUMQYXACQUZOFP-UHFFFAOYSA-N
+Methoxychlor,COc1ccc(cc1)C(c2ccc(OC)cc2)C(Cl)(Cl)Cl,COc1ccc(C(c2ccc(OC)cc2)C(Cl)(Cl)Cl)cc1,COc1ccc(C(c2ccc(OC)cc2)C(Cl)(Cl)Cl)cc1,0,[],False,False,IAKOZHOLGAGEJT-UHFFFAOYSA-N
+TEFLUBENZURON,Fc1cccc(F)c1C(=O)NC(=O)Nc2cc(Cl)c(F)c(Cl)c2F ,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(F)c(Cl)c1F,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(F)c(Cl)c1F,0,[],False,False,CJDWRQLODFKPEL-UHFFFAOYSA-N
+3-Pentanoyloxymethylphenytoin,O=C1N(COC(=O)CCCC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,XCEYNQCFXXAOBL-UHFFFAOYSA-N
+Monuron,CN(C)C(=O)Nc1ccc(Cl)cc1,CN(C)C(=O)Nc1ccc(Cl)cc1,CN(C)C(=O)Nc1ccc(Cl)cc1,0,[],False,False,BMLIZLVNXIYGCK-UHFFFAOYSA-N
+Flutriafol,OC(Cn1cncn1)(c2ccc(F)cc2)c3ccccc3F,OC(Cn1cncn1)(c1ccc(F)cc1)c1ccccc1F,OC(Cn1cncn1)(c1ccc(F)cc1)c1ccccc1F,1,"[(1, '?')]",False,False,JWUCHKBSVLQQCO-UHFFFAOYSA-N
+triamcinolone diacetate,CC(=O)OCC(=O)C3(O)C(CC4C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC34C)OC(C)=O ,CC(=O)OCC(=O)C1(O)C(OC(C)=O)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,CC(=O)OCC(=O)C1(O)C(OC(C)=O)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,8,"[(7, '?'), (9, '?'), (11, '?'), (12, '?'), (21, '?'), (23, '?'), (25, '?'), (28, '?')]",False,False,XGMPVBXKDAHORN-UHFFFAOYSA-N
+1-Bromobutane,CCCCBr,CCCCBr,CCCCBr,0,[],False,False,MPPPKRYCTPRNTB-UHFFFAOYSA-N
+"1,2,4,5-Tetrabromobenzene",Brc1cc(Br)c(Br)cc1Br,Brc1cc(Br)c(Br)cc1Br,Brc1cc(Br)c(Br)cc1Br,0,[],False,False,QCKHVNQHBOGZER-UHFFFAOYSA-N
+4-Methyl-2-pentanone,CC(C)CC(=O)C,CC(=O)CC(C)C,CC(=O)CC(C)C,0,[],False,False,NTIZESTWPVYFNL-UHFFFAOYSA-N
+cycloate,CCSC(=O)N(CC)C1CCCCC1 ,CCSC(=O)N(CC)C1CCCCC1,CCSC(=O)N(CC)C1CCCCC1,0,[],False,False,DFCAFRGABIXSDS-UHFFFAOYSA-N
+4-Chloroanisole,COc1ccc(Cl)cc1,COc1ccc(Cl)cc1,COc1ccc(Cl)cc1,0,[],False,False,YRGAYAGBVIXNAQ-UHFFFAOYSA-N
+Deltamethrin,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,3,"[(3, '?'), (8, '?'), (12, '?')]",False,False,OWZREIFADZCYQD-UHFFFAOYSA-N
+Talbutal,CCC(C)C1(CC=C)C(=O)NC(=O)NC1=O,C=CCC1(C(C)CC)C(=O)NC(=O)NC1=O,C=CCC1(C(C)CC)C(=O)NC(=O)NC1=O,1,"[(2, '?')]",False,False,BJVVMKUXKQHWJK-UHFFFAOYSA-N
+Fenitrothion,COP(=S)(OC)Oc1ccc(N(=O)=O)c(C)c1,COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(C)c1,COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(C)c1,0,[],False,False,ZNOLGFHPUIJIMJ-UHFFFAOYSA-N
+1-Iodonapthalene,Ic1cccc2ccccc12,Ic1cccc2ccccc12,Ic1cccc2ccccc12,0,[],False,False,NHPPIJMARIVBGU-UHFFFAOYSA-N
+Sorbitol,OCC(O)C(O)C(O)C(O)CO,OCC(O)C(O)C(O)C(O)CO,OCC(O)C(O)C(O)C(O)CO,4,"[(2, '?'), (4, '?'), (6, '?'), (8, '?')]",False,False,FBPFZTCFMRRESA-UHFFFAOYSA-N
+Ethanethiol,CCS,CCS,CCS,0,[],False,False,DNJIEGIFACGWOD-UHFFFAOYSA-N
+"1,1,2-Trichloroethane",ClCC(Cl)Cl,ClCC(Cl)Cl,ClCC(Cl)Cl,0,[],False,False,UBOXGVDOUJQMTN-UHFFFAOYSA-N
+Pyrolan,CN(C)C(=O)Oc1cc(C)nn1c2ccccc2,Cc1cc(OC(=O)N(C)C)n(-c2ccccc2)n1,Cc1cc(OC(=O)N(C)C)n(-c2ccccc2)n1,0,[],False,False,GEDIWDLJKRKBFT-UHFFFAOYSA-N
+o-Hydroxybenzamide,NC(=O)c1ccccc1O,NC(=O)c1ccccc1O,NC(=O)c1ccccc1O,0,[],False,False,SKZKKFZAGNVIMN-UHFFFAOYSA-N
+o-Nitrotoluene,Cc1ccccc1N(=O)=O,Cc1ccccc1[N+](=O)[O-],Cc1ccccc1[N+](=O)[O-],0,[],False,False,PLAZTCDQAHEYBI-UHFFFAOYSA-N
+"5,5-Diisopropylbarbital",O=C1NC(=O)NC(=O)C1(C(C)C)C(C)C,CC(C)C1(C(C)C)C(=O)NC(=O)NC1=O,CC(C)C1(C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,NSQYIEOSFPLTJA-UHFFFAOYSA-N
+2-Ethyltoluene,CCc1ccccc1C,CCc1ccccc1C,CCc1ccccc1C,0,[],False,False,HYFLWBNQFMXCPA-UHFFFAOYSA-N
+1-Chloroheptane,CCCCCCCCl,CCCCCCCCl,CCCCCCCCl,0,[],False,False,DZMDPHNGKBEVRE-UHFFFAOYSA-N
+Barbital,O=C1NC(=O)NC(=O)C1(CC)CC,CCC1(CC)C(=O)NC(=O)NC1=O,CCC1(CC)C(=O)NC(=O)NC1=O,0,[],False,False,FTOAOBMCPZCFFF-UHFFFAOYSA-N
+Bibenzyl ,C(Cc1ccccc1)c2ccccc2,c1ccc(CCc2ccccc2)cc1,c1ccc(CCc2ccccc2)cc1,0,[],False,False,QWUWMCYKGHVNAV-UHFFFAOYSA-N
+"1,1,2,2-Tetrachloroethane",ClC(Cl)C(Cl)Cl,ClC(Cl)C(Cl)Cl,ClC(Cl)C(Cl)Cl,0,[],False,False,QPFMBZIOSGYJDE-UHFFFAOYSA-N
+RTI 23,CCN2c1cc(OC)cc(C)c1NC(=O)c3cccnc23 ,CCN1c2cc(OC)cc(C)c2NC(=O)c2cccnc21,CCN1c2cc(OC)cc(C)c2NC(=O)c2cccnc21,0,[],False,False,PVVKNINYCJVIFZ-UHFFFAOYSA-N
+2-Methylphenanthrene,Cc1ccc2c(ccc3ccccc32)c1,Cc1ccc2c(ccc3ccccc32)c1,Cc1ccc2c(ccc3ccccc32)c1,0,[],False,False,KANLOADZXMMCQA-UHFFFAOYSA-N
+dibutylphthalate,CCCCOC(=O)c1ccccc1C(=O)OCCCC ,CCCCOC(=O)c1ccccc1C(=O)OCCCC,CCCCOC(=O)c1ccccc1C(=O)OCCCC,0,[],False,False,DOIRQSBPFJWKBE-UHFFFAOYSA-N
+tetrachloroguaiacol,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl ,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,YZZVKLJKDFFSFL-UHFFFAOYSA-N
+Dimecron,CCN(CC)C(=O)C(=CCOP(=O)(OC)OC)Cl,CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC,CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC,0,[],False,False,RWXKUYSKUSXRGL-UHFFFAOYSA-N
+Equilin,CC34CCC1C(=CCc2cc(O)ccc12)C3CCC4=O,CC12CCC3C(=CCc4cc(O)ccc43)C1CCC2=O,CC12CCC3C(=CCc4cc(O)ccc43)C1CCC2=O,3,"[(1, '?'), (4, '?'), (15, '?')]",False,False,WKRLQDKEXYKHJB-UHFFFAOYSA-N
+Chlorimuron-ethyl (ph 7),CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c2nc(Cl)cc(OC)n2,CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c1nc(Cl)cc(OC)n1,CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c1nc(Cl)cc(OC)n1,0,[],False,False,MBDMKWJEKDHRRP-UHFFFAOYSA-N
+p-Nitroanisole,COc1ccc(cc1)N(=O)=O,COc1ccc([N+](=O)[O-])cc1,COc1ccc([N+](=O)[O-])cc1,0,[],False,False,BNUHAJGCKIQFGE-UHFFFAOYSA-N
+1-Chlorohexane,CCCCCCCl,CCCCCCCl,CCCCCCCl,0,[],False,False,MLRVZFYXUZQSRU-UHFFFAOYSA-N
+"2,2',3,3',4,4',5,5'-PCB",Clc1cc(c(Cl)c(Cl)c1Cl)c2cc(Cl)c(Cl)c(Cl)c2Cl,Clc1cc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c(Cl)c1Cl,Clc1cc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,DTMRKGRREZAYAP-UHFFFAOYSA-N
+Raffinose,OCC1OC(CO)(OC2OC(COC3OC(CO)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C1O,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,14,"[(2, '?'), (4, '?'), (8, '?'), (10, '?'), (13, '?'), (15, '?'), (18, '?'), (20, '?'), (22, '?'), (24, '?'), (26, '?'), (28, '?'), (30, '?'), (32, '?')]",False,False,MUPFEKGTMRGPLJ-UHFFFAOYSA-N
+hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCCCCCCCC,0,[],False,False,HMSWAIKSFDFLKN-UHFFFAOYSA-N
+RTI 5,CCN2c1ccccc1N(C)C(=O)c3cccnc23 ,CCN1c2ccccc2N(C)C(=O)c2cccnc21,CCN1c2ccccc2N(C)C(=O)c2cccnc21,0,[],False,False,QIBWCUCLHZVYNL-UHFFFAOYSA-N
+"1,1-Dichloroethane",CC(Cl)Cl,CC(Cl)Cl,CC(Cl)Cl,0,[],False,False,SCYULBFZEHDVBN-UHFFFAOYSA-N
+Sulfanilamide,Nc1ccc(cc1)S(N)(=O)=O,Nc1ccc(S(N)(=O)=O)cc1,Nc1ccc(S(N)(=O)=O)cc1,0,[],False,False,FDDDEECHVMSUSB-UHFFFAOYSA-N
+Isopropalin,CCCN(CCC)c1c(cc(cc1N(=O)=O)C(C)C)N(=O)=O,CCCN(CCC)c1c([N+](=O)[O-])cc(C(C)C)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(C)C)cc1[N+](=O)[O-],0,[],False,False,NEKOXWSIMFDGMA-UHFFFAOYSA-N
+Lindane,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,0,[],False,False,JLYXXMFPNIAWKQ-UHFFFAOYSA-N
+Isofenphos,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,1,"[(3, '?')]",False,False,HOQADATXFBOEGG-UHFFFAOYSA-N
+"1,2,3-Trichlorobenzene",Clc1cccc(Cl)c1Cl,Clc1cccc(Cl)c1Cl,Clc1cccc(Cl)c1Cl,0,[],False,False,RELMFMZEBKVZJC-UHFFFAOYSA-N
+Tetrachloromethane,ClC(Cl)(Cl)Cl,ClC(Cl)(Cl)Cl,ClC(Cl)(Cl)Cl,0,[],False,False,VZGDMQKNWNREIO-UHFFFAOYSA-N
+"3,4-Dichloronitrobenzene",O=N(=O)c1cc(Cl)c(Cl)cc1,O=[N+]([O-])c1ccc(Cl)c(Cl)c1,O=[N+]([O-])c1ccc(Cl)c(Cl)c1,0,[],False,False,NTBYINQTYWZXLH-UHFFFAOYSA-N
+Cyclooctanol,OC1CCCCCCC1,OC1CCCCCCC1,OC1CCCCCCC1,0,[],False,False,FHADSMKORVFYOS-UHFFFAOYSA-N
+17a-Methyltestosterone,CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,CC12CCC(=O)C=C1CCC1C2CCC2(C)C1CCC2(C)O,CC12CCC(=O)C=C1CCC1C2CCC2(C)C1CCC2(C)O,6,"[(1, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?'), (20, '?')]",False,False,GCKMFJBGXUYNAG-UHFFFAOYSA-N
+Dulcin,CCOc1ccc(NC(N)=O)cc1,CCOc1ccc(NC(N)=O)cc1,CCOc1ccc(NC(N)=O)cc1,0,[],False,False,GGLIEWRLXDLBBF-UHFFFAOYSA-N
+"trans-1,4-Dimethylcyclohexane",C/C1CCC(\C)CC1,CC1CCC(C)CC1,CC1CCC(C)CC1,0,[],True,False,QRMPKOFEUHIBNM-UHFFFAOYSA-N
+"1,7-phenantroline",c1cnc2c(c1)ccc3ncccc23,c1cnc2c(c1)ccc1ncccc12,c1cnc2c(c1)ccc1ncccc12,0,[],False,False,OZKOMUDCMCEDTM-UHFFFAOYSA-N
+Methyl t-butyl ether ,COC(C)(C)C,COC(C)(C)C,COC(C)(C)C,0,[],False,False,BZLVMXJERCGZMT-UHFFFAOYSA-N
+Anethole,COc1ccc(C=CC)cc1,CC=Cc1ccc(OC)cc1,CC=Cc1ccc(OC)cc1,0,[],False,False,RUVINXPYWBROJD-UHFFFAOYSA-N
+1-Hexadecanol,CCCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCCO,0,[],False,False,BXWNKGSJHAJOGX-UHFFFAOYSA-N
+uracil,O=c1cc[nH]c(=O)[nH]1 ,O=c1cc[nH]c(=O)[nH]1,O=c1cc[nH]c(=O)[nH]1,0,[],False,False,ISAKRJDGNUQOIC-UHFFFAOYSA-N
+adenine,Nc1ncnc2nc[nH]c12 ,Nc1ncnc2nc[nH]c12,Nc1ncnc2nc[nH]c12,0,[],False,False,GFFGJBXGBJISGV-UHFFFAOYSA-N
+"2,2',3,4,5-PCB",Clc1cc(Cl)c(cc1Cl)c2cccc(Cl)c2Cl ,Clc1cc(Cl)c(-c2cccc(Cl)c2Cl)cc1Cl,Clc1cc(Cl)c(-c2cccc(Cl)c2Cl)cc1Cl,0,[],False,False,JTUSORDQZVOEAZ-UHFFFAOYSA-N
+Ancymidol,COc1ccc(cc1)C(O)(C2CC2)c3cncnc3 ,COc1ccc(C(O)(c2cncnc2)C2CC2)cc1,COc1ccc(C(O)(c2cncnc2)C2CC2)cc1,1,"[(8, '?')]",False,False,HUTDUHSNJYTCAR-UHFFFAOYSA-N
+Benzo(b)fluoranthene,c1ccc2c(c1)c3cccc4c3c2cc5ccccc54,c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,0,[],False,False,FTOVXSOBNPWTSH-UHFFFAOYSA-N
+Carbanilide,O=C(Nc1ccccc1)Nc2ccccc2,O=C(Nc1ccccc1)Nc1ccccc1,O=C(Nc1ccccc1)Nc1ccccc1,0,[],False,False,GWEHVDNNLFDJLR-UHFFFAOYSA-N
+phenobarbital,CCC1(C(=O)NC(=O)NC1=O)c2ccccc2 ,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,0,[],False,False,DDBREPKUVSBGFI-UHFFFAOYSA-N
+"2',3,4-PCB",Clc1ccc(cc1)c2cccc(Cl)c2Cl ,Clc1ccc(-c2cccc(Cl)c2Cl)cc1,Clc1ccc(-c2cccc(Cl)c2Cl)cc1,0,[],False,False,ZMHWQAHZKUPENF-UHFFFAOYSA-N
+Isoproturon,CC(C)c1ccc(NC(=O)N(C)C)cc1,CC(C)c1ccc(NC(=O)N(C)C)cc1,CC(C)c1ccc(NC(=O)N(C)C)cc1,0,[],False,False,PUIYMUZLKQOUOZ-UHFFFAOYSA-N
+Azintamide,CCN(CC)C(=O)CSc1ccc(Cl)nn1,CCN(CC)C(=O)CSc1ccc(Cl)nn1,CCN(CC)C(=O)CSc1ccc(Cl)nn1,0,[],False,False,SSLKKMZJCJBOML-UHFFFAOYSA-N
+"2,2-Dimethyl-1-butanol",CCC(C)(C)CO,CCC(C)(C)CO,CCC(C)(C)CO,0,[],False,False,XRMVWAKMXZNZIL-UHFFFAOYSA-N
+Ethyl pentanoate,CCCOC(=O)CCC,CCCOC(=O)CCC,CCCOC(=O)CCC,0,[],False,False,HUAZGNHGCJGYNP-UHFFFAOYSA-N
+"2,4,6-Trinitrotoluene",Cc1c(cc(cc1N(=O)=O)N(=O)=O)N(=O)=O,Cc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],0,[],False,False,SPSSULHKWOKEEL-UHFFFAOYSA-N
+Bensulide,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,0,[],False,False,RRNIZKPFKNDSRS-UHFFFAOYSA-N
+Cycloheptane,C1CCCCCC1,C1CCCCCC1,C1CCCCCC1,0,[],False,False,DMEGYFMYUHOHGS-UHFFFAOYSA-N
+Propyl formate,CCCOC=O,CCCOC=O,CCCOC=O,0,[],False,False,KFNNIILCVOLYIR-UHFFFAOYSA-N
+2-Isopropyltoluene,CC(C)c1ccccc1C,Cc1ccccc1C(C)C,Cc1ccccc1C(C)C,0,[],False,False,WWRCMNKATXZARA-UHFFFAOYSA-N
+m-Chloroaniline,Nc1cccc(Cl)c1,Nc1cccc(Cl)c1,Nc1cccc(Cl)c1,0,[],False,False,PNPCRKVUWYDDST-UHFFFAOYSA-N
+"2,4-Dimethylpentane",CC(C)CC(C)C,CC(C)CC(C)C,CC(C)CC(C)C,0,[],False,False,BZHMBWZPUJHVEE-UHFFFAOYSA-N
+Dibenzofurane,o1c2ccccc2c3ccccc13,c1ccc2c(c1)oc1ccccc12,c1ccc2c(c1)oc1ccccc12,0,[],False,False,TXCDCPKCNAJMEE-UHFFFAOYSA-N
+ethofumesate,CCOC2Oc1ccc(OS(C)(=O)=O)cc1C2(C)C,CCOC1Oc2ccc(OS(C)(=O)=O)cc2C1(C)C,CCOC1Oc2ccc(OS(C)(=O)=O)cc2C1(C)C,1,"[(3, '?')]",False,False,IRCMYGHHKLLGHV-UHFFFAOYSA-N
+Fluometuron,CN(C)C(=O)Nc1cccc(c1)C(F)(F)F,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1,0,[],False,False,RZILCCPWPBTYDO-UHFFFAOYSA-N
+Acridine,c3ccc2nc1ccccc1cc2c3,c1ccc2nc3ccccc3cc2c1,c1ccc2nc3ccccc3cc2c1,0,[],False,False,DZBUGLKDJFMEHC-UHFFFAOYSA-N
+Cortisone,CC12CC(=O)C3C(CCC4=CC(=O)CCC34C)C2CCC1(O)C(=O)CO,CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO,CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO,6,"[(1, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?'), (20, '?')]",False,False,MFYSYFVPBJMHGN-UHFFFAOYSA-N
+glucose,OCC1OC(O)C(O)C(O)C1O,OCC1OC(O)C(O)C(O)C1O,OCC1OC(O)C(O)C(O)C1O,5,"[(2, '?'), (4, '?'), (6, '?'), (8, '?'), (10, '?')]",False,False,WQZGKKKJIJFFOK-UHFFFAOYSA-N
+3-Methylphenol,Cc1cccc(O)c1,Cc1cccc(O)c1,Cc1cccc(O)c1,0,[],False,False,RLSSMJSEOOYNOY-UHFFFAOYSA-N
+Indapamide,CC2Cc1ccccc1N2NC(=O)c3ccc(Cl)c(c3)S(N)(=O)=O ,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,1,"[(1, '?')]",False,False,NDDAHWYSQHTHNT-UHFFFAOYSA-N
+Lovastatin,CCC(C)C(=O)OC2CC(C)C=C3C=CC(C)C(CCC1CC(O)CC(=O)O1)C23 ,CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21,CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21,8,"[(2, '?'), (7, '?'), (9, '?'), (15, '?'), (17, '?'), (20, '?'), (22, '?'), (28, '?')]",False,False,PCZOHLXUXFIOCF-UHFFFAOYSA-N
+"1,4-Dinitrobenzene",O=N(=O)c1ccc(cc1)N(=O)=O,O=[N+]([O-])c1ccc([N+](=O)[O-])cc1,O=[N+]([O-])c1ccc([N+](=O)[O-])cc1,0,[],False,False,FYFDQJRXFWGIBS-UHFFFAOYSA-N
+Reposal,CCC1(C(=O)NC(=O)NC1=O)C2=CCC3CCC2C3,CCC1(C2=CCC3CCC2C3)C(=O)NC(=O)NC1=O,CCC1(C2=CCC3CCC2C3)C(=O)NC(=O)NC1=O,2,"[(14, '?'), (17, '?')]",False,False,YGOGAACPYALXRT-UHFFFAOYSA-N
+Ethyl decanoate,CCCCCCCCCC(=O)OCC,CCCCCCCCCC(=O)OCC,CCCCCCCCCC(=O)OCC,0,[],False,False,RGXWDWUGBIJHDO-UHFFFAOYSA-N
+Fenuron,CN(C)C(=O)Nc1ccccc1,CN(C)C(=O)Nc1ccccc1,CN(C)C(=O)Nc1ccccc1,0,[],False,False,XXOYNJXVWVNOOJ-UHFFFAOYSA-N
+Ethyl propyl ether,CCCOCC,CCCOCC,CCCOCC,0,[],False,False,NVJUHMXYKCUMQA-UHFFFAOYSA-N
+2-Propanol,CC(C)O,CC(C)O,CC(C)O,0,[],False,False,KFZMGEQAYNKOFK-UHFFFAOYSA-N
+2-Methylnapthalene,Cc1ccc2ccccc2c1,Cc1ccc2ccccc2c1,Cc1ccc2ccccc2c1,0,[],False,False,QIMMUPPBPVKWKM-UHFFFAOYSA-N
+Chlorodibromethane,ClC(Br)Br,ClC(Br)Br,ClC(Br)Br,0,[],False,False,GATVIKZLVQHOMN-UHFFFAOYSA-N
+Hexestrol,CCC(C(CC)c1ccc(O)cc1)c2ccc(O)cc2,CCC(c1ccc(O)cc1)C(CC)c1ccc(O)cc1,CCC(c1ccc(O)cc1)C(CC)c1ccc(O)cc1,2,"[(2, '?'), (3, '?')]",False,False,PBBGSZCBWVPOOL-UHFFFAOYSA-N
+Malathion,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,1,"[(6, '?')]",False,False,JXSJBGJIGXNWCI-UHFFFAOYSA-N
+Benzylchloride,ClCc1ccccc1,ClCc1ccccc1,ClCc1ccccc1,0,[],False,False,KCXMKQUNVWSEMD-UHFFFAOYSA-N
+t-Crotonaldehyde,C/C=C/C=O,C/C=C/C=O,CC=CC=O,0,[],True,False,MLUCVPSAIODCQM-NSCUHMNNSA-N
+Chlorbromuron,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,0,[],False,False,NLYNUTMZTCLNOO-UHFFFAOYSA-N
+"9,10-Dimethylanthracene",Cc1c2ccccc2c(C)c3ccccc13,Cc1c2ccccc2c(C)c2ccccc12,Cc1c2ccccc2c(C)c2ccccc12,0,[],False,False,JTGMTYWYUZDRBK-UHFFFAOYSA-N
+Methyl hexanoate,CCCCCC(=O)OC,CCCCCC(=O)OC,CCCCCC(=O)OC,0,[],False,False,NUKZAGXMHTUAFE-UHFFFAOYSA-N
+Dimefuron,CN(C)C(=O)Nc1ccc(c(Cl)c1)n2nc(oc2=O)C(C)(C)C,CN(C)C(=O)Nc1ccc(-n2nc(C(C)(C)C)oc2=O)c(Cl)c1,CN(C)C(=O)Nc1ccc(-n2nc(C(C)(C)C)oc2=O)c(Cl)c1,0,[],False,False,DHWRNDJOGMTCPB-UHFFFAOYSA-N
+p-Fluoroacetanilide,CC(=O)Nc1ccc(F)cc1,CC(=O)Nc1ccc(F)cc1,CC(=O)Nc1ccc(F)cc1,0,[],False,False,JHEFOJNPLXSWNZ-UHFFFAOYSA-N
+alachlor,CCc1cccc(CC)c1N(COC)C(=O)CCl ,CCc1cccc(CC)c1N(COC)C(=O)CCl,CCc1cccc(CC)c1N(COC)C(=O)CCl,0,[],False,False,XCSGPAVHZFQHGE-UHFFFAOYSA-N
+Cyclohexene,C1CCC=CC1,C1=CCCCC1,C1=CCCCC1,0,[],False,False,HGCIXCUEYOPUTN-UHFFFAOYSA-N
+Hydrocortisone ,CC12CC(O)C3C(CCC4=CC(=O)CCC34C)C2CCC1(O)C(=O)CO,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,7,"[(1, '?'), (3, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?'), (20, '?')]",False,False,JYGXADMDTFJGBT-UHFFFAOYSA-N
+Pyrimidine,c1cncnc1,c1cncnc1,c1cncnc1,0,[],False,False,CZPWVGJYEJSRLH-UHFFFAOYSA-N
+p-Chloronitrobenzene,Clc1ccc(cc1)N(=O)=O,O=[N+]([O-])c1ccc(Cl)cc1,O=[N+]([O-])c1ccc(Cl)cc1,0,[],False,False,CZGCEKJOLUNIFY-UHFFFAOYSA-N
+Methyl propionate,CCC(=O)OC,CCC(=O)OC,CCC(=O)OC,0,[],False,False,RJUFJBKOKNCXHH-UHFFFAOYSA-N
+o-Chloronitrobenzene,Clc1ccccc1N(=O)=O,O=[N+]([O-])c1ccccc1Cl,O=[N+]([O-])c1ccccc1Cl,0,[],False,False,BFCFYVKQTRLZHA-UHFFFAOYSA-N
+Neburon,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,0,[],False,False,CCGPUGMWYLICGL-UHFFFAOYSA-N
+Buthidazole,CN1CC(O)N(C1=O)c2nnc(s2)C(C)(C)C,CN1CC(O)N(c2nnc(C(C)(C)C)s2)C1=O,CN1CC(O)N(c2nnc(C(C)(C)C)s2)C1=O,1,"[(3, '?')]",False,False,SWMGXKSQWDSBKV-UHFFFAOYSA-N
+Nitrobenzene,O=N(=O)c1ccccc1,O=[N+]([O-])c1ccccc1,O=[N+]([O-])c1ccccc1,0,[],False,False,LQNUZADURLCDLV-UHFFFAOYSA-N
+Iodobenzene,Ic1ccccc1,Ic1ccccc1,Ic1ccccc1,0,[],False,False,SNHMUERNLJLMHN-UHFFFAOYSA-N
+Metolazone,CC2Nc1cc(Cl)c(cc1C(=O)N2c3ccccc3C)S(N)(=O)=O ,Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C,Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C,1,"[(1, '?')]",False,False,AQCHWTWZEMGIFD-UHFFFAOYSA-N
+Methocarbamol,COc1ccccc1OCC(O)COC(N)=O,COc1ccccc1OCC(O)COC(N)=O,COc1ccccc1OCC(O)COC(N)=O,1,"[(10, '?')]",False,False,GNXFOGHNGIVQEH-UHFFFAOYSA-N
+butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC ,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,0,[],False,False,HKPHPIREJKHECO-UHFFFAOYSA-N
+"2,3-Dichlorophenol",Oc1cccc(Cl)c1Cl,Oc1cccc(Cl)c1Cl,Oc1cccc(Cl)c1Cl,0,[],False,False,UMPSXRYVXUPCOS-UHFFFAOYSA-N
+Propyl butyrate,CCCC(=O)OC,CCCC(=O)OC,CCCC(=O)OC,0,[],False,False,UUIQMZJEGPQKFD-UHFFFAOYSA-N
+Propanil,CCC(=O)Nc1ccc(Cl)c(Cl)c1,CCC(=O)Nc1ccc(Cl)c(Cl)c1,CCC(=O)Nc1ccc(Cl)c(Cl)c1,0,[],False,False,LFULEKSKNZEWOE-UHFFFAOYSA-N
+Triamterene,Nc3nc(N)c2nc(c1ccccc1)c(N)nc2n3,Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1,Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1,0,[],False,False,FNYLWPVRPXGIIP-UHFFFAOYSA-N
+Ethyl hexanoate,CCCCCC(=O)OCC,CCCCCC(=O)OCC,CCCCCC(=O)OCC,0,[],False,False,SHZIWNPUGXLXDT-UHFFFAOYSA-N
+chloralose,OCC(O)C2OC1OC(OC1C2O)C(Cl)(Cl)Cl ,OCC(O)C1OC2OC(C(Cl)(Cl)Cl)OC2C1O,OCC(O)C1OC2OC(C(Cl)(Cl)Cl)OC2C1O,6,"[(2, '?'), (4, '?'), (6, '?'), (8, '?'), (10, '?'), (11, '?')]",False,False,OJYGBLRPYBAHRT-UHFFFAOYSA-N
+Amitraz,CN(C=Nc1ccc(C)cc1C)C=Nc2ccc(C)cc2C,Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1,Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1,0,[],False,False,QXAITBQSYVNQDR-UHFFFAOYSA-N
+Prometon,COc1nc(NC(C)C)nc(NC(C)C)n1,COc1nc(NC(C)C)nc(NC(C)C)n1,COc1nc(NC(C)C)nc(NC(C)C)n1,0,[],False,False,ISEUFVQQFVOBCY-UHFFFAOYSA-N
+1-Octene ,CCCCCCC=C,C=CCCCCCC,C=CCCCCCC,0,[],False,False,KWKAKUADMBZCLK-UHFFFAOYSA-N
+p-Methylaniline ,Cc1ccc(N)cc1,Cc1ccc(N)cc1,Cc1ccc(N)cc1,0,[],False,False,RZXMPPFPUUCRFN-UHFFFAOYSA-N
+aminothiazole,Nc1nccs1 ,Nc1nccs1,Nc1nccs1,0,[],False,False,RAIPHJJURHTUIC-UHFFFAOYSA-N
+Metolcarb,c1ccccc1(OC(=O)NC),CNC(=O)Oc1ccccc1,CNC(=O)Oc1ccccc1,0,[],False,False,SCWKRWCUMCMVPW-UHFFFAOYSA-N
+3-Hexanol,CCCC(O)CC,CCCC(O)CC,CCCC(O)CC,1,"[(3, '?')]",False,False,ZOCHHNOQQHDWHG-UHFFFAOYSA-N
+9-anthrol,c3ccc2c(O)c1ccccc1cc2c3 ,Oc1c2ccccc2cc2ccccc12,Oc1c2ccccc2cc2ccccc12,0,[],False,False,AUKRYONWZHRJRE-UHFFFAOYSA-N
+2-Methylanthracene,Cc1ccc2cc3ccccc3cc2c1,Cc1ccc2cc3ccccc3cc2c1,Cc1ccc2cc3ccccc3cc2c1,0,[],False,False,GYMFBYTZOGMSQJ-UHFFFAOYSA-N
+"1,2,3-Trimethylbenzene ",Cc1cccc(C)c1C,Cc1cccc(C)c1C,Cc1cccc(C)c1C,0,[],False,False,FYGHSUNMUKGBRK-UHFFFAOYSA-N
+Aminocarb,CNC(=O)Oc1ccc(N(C)C)c(C)c1,CNC(=O)Oc1ccc(N(C)C)c(C)c1,CNC(=O)Oc1ccc(N(C)C)c(C)c1,0,[],False,False,IMIDOCRTMDIQIJ-UHFFFAOYSA-N
+2-Nonanol,CCCCCCCC(C)O,CCCCCCCC(C)O,CCCCCCCC(C)O,1,"[(7, '?')]",False,False,NGDNVOAEIVQRFH-UHFFFAOYSA-N
+Methyldymron,CN(C(=O)NC(C)(C)c1ccccc1)c2ccccc2,CN(C(=O)NC(C)(C)c1ccccc1)c1ccccc1,CN(C(=O)NC(C)(C)c1ccccc1)c1ccccc1,0,[],False,False,FMINYZXVCTYSNY-UHFFFAOYSA-N
+3-Hexanone,CCCC(=O)CC,CCCC(=O)CC,CCCC(=O)CC,0,[],False,False,PFCHFHIRKBAQGU-UHFFFAOYSA-N
+bromoxynil,Oc1c(Br)cc(C#N)cc1Br ,N#Cc1cc(Br)c(O)c(Br)c1,N#Cc1cc(Br)c(O)c(Br)c1,0,[],False,False,UPMXNNIRAGDFEH-UHFFFAOYSA-N
+"3,4-PCB",Clc1ccc(cc1Cl)c2ccccc2 ,Clc1ccc(-c2ccccc2)cc1Cl,Clc1ccc(-c2ccccc2)cc1Cl,0,[],False,False,ZGHQUYZPMWMLBM-UHFFFAOYSA-N
+Mefenacet,CN(C(=O)COc1nc2ccccc2s1)c3ccccc3,CN(C(=O)COc1nc2ccccc2s1)c1ccccc1,CN(C(=O)COc1nc2ccccc2s1)c1ccccc1,0,[],False,False,XIGAUIHYSDTJHW-UHFFFAOYSA-N
+5-hydroxyquinoline,Oc1cccc2ncccc12 ,Oc1cccc2ncccc12,Oc1cccc2ncccc12,0,[],False,False,GYESAYHWISMZOK-UHFFFAOYSA-N
+Carboxin,CC1=C(SCCO1)C(=O)Nc2ccccc2,CC1=C(C(=O)Nc2ccccc2)SCCO1,CC1=C(C(=O)Nc2ccccc2)SCCO1,0,[],False,False,GYSSRZJIHXQEHQ-UHFFFAOYSA-N
+Ethoxyzolamide,CCOc2ccc1nc(sc1c2)S(N)(=O)=O ,CCOc1ccc2nc(S(N)(=O)=O)sc2c1,CCOc1ccc2nc(S(N)(=O)=O)sc2c1,0,[],False,False,OUZWUKMCLIBBOG-UHFFFAOYSA-N
+Pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,IZUPBVBPLAPZRR-UHFFFAOYSA-N
+Bromochloromethane,ClCBr,ClCBr,ClCBr,0,[],False,False,JPOXNPPZZKNXOV-UHFFFAOYSA-N
+metharbital,CCC1(CC)C(=O)NC(=O)N(C)C1=O ,CCC1(CC)C(=O)NC(=O)N(C)C1=O,CCC1(CC)C(=O)NC(=O)N(C)C1=O,0,[],False,False,FWJKNZONDWOGMI-UHFFFAOYSA-N
+deoxycorticosterone acetate,CC(=O)OCC(=O)C3CCC4C2CCC1=CC(=O)CCC1(C)C2CCC34C ,CC(=O)OCC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,CC(=O)OCC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,6,"[(7, '?'), (10, '?'), (11, '?'), (20, '?'), (22, '?'), (25, '?')]",False,False,VPGRYOFKCNULNK-UHFFFAOYSA-N
+benzylurea,NC(=O)NCc1ccccc1 ,NC(=O)NCc1ccccc1,NC(=O)NCc1ccccc1,0,[],False,False,RJNJWHFSKNJCTB-UHFFFAOYSA-N
+Chlortoluron,CN(C)C(=O)Nc1ccc(C)c(Cl)c1,Cc1ccc(NC(=O)N(C)C)cc1Cl,Cc1ccc(NC(=O)N(C)C)cc1Cl,0,[],False,False,JXCGFZXSOMJFOA-UHFFFAOYSA-N
+Linuron,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,0,[],False,False,XKJMBINCVNINCA-UHFFFAOYSA-N
+Cycloheptanol,OC1CCCCCC1,OC1CCCCCC1,OC1CCCCCC1,0,[],False,False,QCRFMSUKWRQZEM-UHFFFAOYSA-N
+Thiamphenicol,CS(=O)(=O)c1ccc(cc1)C(O)C(CO)NC(=O)C(Cl)Cl ,CS(=O)(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,CS(=O)(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,2,"[(10, '?'), (12, '?')]",False,False,OTVAEFIXJLOWRX-UHFFFAOYSA-N
+thiopental,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O ,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,1,"[(3, '?')]",False,False,IUJDSEJGGMCXSG-UHFFFAOYSA-N
+acetazolamide,CC(=O)Nc1nnc(s1)S(N)(=O)=O ,CC(=O)Nc1nnc(S(N)(=O)=O)s1,CC(=O)Nc1nnc(S(N)(=O)=O)s1,0,[],False,False,BZKPWHYZMXOIDC-UHFFFAOYSA-N
+p-Nitrophenol,Oc1ccc(cc1)N(=O)=O,O=[N+]([O-])c1ccc(O)cc1,O=[N+]([O-])c1ccc(O)cc1,0,[],False,False,BTJIUGUIPKRLHP-UHFFFAOYSA-N
+Aldrin,ClC1=C(Cl)C2(Cl)C3C4CC(C=C4)C3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,6,"[(4, '?'), (6, '?'), (7, '?'), (9, '?'), (12, '?'), (13, '?')]",False,False,QBYJBZPUGVGKQQ-UHFFFAOYSA-N
+Tetrahydrofurane ,C1CCOC1,C1CCOC1,C1CCOC1,0,[],False,False,WYURNTSHIVDZCO-UHFFFAOYSA-N
+o-Nitroaniline,Nc1ccccc1N(=O)=O,Nc1ccccc1[N+](=O)[O-],Nc1ccccc1[N+](=O)[O-],0,[],False,False,DPJCXCZTLWNFOH-UHFFFAOYSA-N
+"2,2',3,3'-PCB",Clc1cccc(c1Cl)c2cccc(Cl)c2Cl,Clc1cccc(-c2cccc(Cl)c2Cl)c1Cl,Clc1cccc(-c2cccc(Cl)c2Cl)c1Cl,0,[],False,False,VTLYHLREPCPDKX-UHFFFAOYSA-N
+phenylbutazone,CCCCC1C(=O)N(N(C1=O)c2ccccc2)c3ccccc3 ,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,0,[],False,False,VYMDGNCVAMGZFE-UHFFFAOYSA-N
+"2,6-Dinitrotoluene",Cc1c(cccc1N(=O)=O)N(=O)=O,Cc1c([N+](=O)[O-])cccc1[N+](=O)[O-],Cc1c([N+](=O)[O-])cccc1[N+](=O)[O-],0,[],False,False,XTRDKALNCIHHNI-UHFFFAOYSA-N
+Progesterone,CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,6,"[(3, '?'), (6, '?'), (7, '?'), (16, '?'), (18, '?'), (21, '?')]",False,False,RJKFOVLPORLFTN-UHFFFAOYSA-N
+Chlorazine,CCN(CC)c1nc(Cl)nc(n1)N(CC)CC,CCN(CC)c1nc(Cl)nc(N(CC)CC)n1,CCN(CC)c1nc(Cl)nc(N(CC)CC)n1,0,[],False,False,QHXDTLYEHWXDSO-UHFFFAOYSA-N
+captafol,ClC(Cl)C(Cl)(Cl)SN2C(=O)C1CC=CCC1C2=O ,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,2,"[(10, '?'), (15, '?')]",False,False,JHRWWRDRBPCWTF-UHFFFAOYSA-N
+"1,2,4-tribromobenzene",c1(Br)c(Br)cc(Br)cc1,Brc1ccc(Br)c(Br)c1,Brc1ccc(Br)c(Br)c1,0,[],False,False,FWAJPSIPOULHHH-UHFFFAOYSA-N
+Oxazepam,OC3N=C(c1ccccc1)c2cc(Cl)ccc2NC3=O ,O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O,O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O,1,"[(1, '?')]",False,False,ADIMAYPTOBDMTL-UHFFFAOYSA-N
+Secobarbital,O=C1NC(=O)NC(=O)C1(C(C)CCC)CC=C,C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O,C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O,1,"[(9, '?')]",False,False,KQPKPCNLIDLUMF-UHFFFAOYSA-N
+Carvacrol,c1(O)c(C)ccc(C(C)C)c1,Cc1ccc(C(C)C)cc1O,Cc1ccc(C(C)C)cc1O,0,[],False,False,RECUKUPTGUEGMW-UHFFFAOYSA-N
+rhodanine,C1SC(=S)NC1(=O),O=C1CSC(=S)N1,O=C1CSC(=S)N1,0,[],False,False,KIWUVOGUEXMXSV-UHFFFAOYSA-N
+Morin,Oc1ccc(c(O)c1)c3oc2cc(O)cc(O)c2c(=O)c3O ,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,0,[],False,False,YXOLAZRVSSWPPT-UHFFFAOYSA-N
+Kepone,ClC1(C(=O)C2(Cl)C3(Cl)C14Cl)C5(Cl)C2(Cl)C3(Cl)C(Cl)(Cl)C45Cl,O=C1C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,O=C1C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,4,"[(6, '?'), (8, '?'), (10, '?'), (12, '?')]",False,False,LHHGDZSESBACKH-UHFFFAOYSA-N
+Disulfiram,CCN(CC)C(=S)SSC(=S)N(CC)CC,CCN(CC)C(=S)SSC(=S)N(CC)CC,CCN(CC)C(=S)SSC(=S)N(CC)CC,0,[],False,False,AUZONCFQVSMFAP-UHFFFAOYSA-N
+Cyclohexane,C1CCCCC1,C1CCCCC1,C1CCCCC1,0,[],False,False,XDTMQSROBMDMFD-UHFFFAOYSA-N
+Dienochlor,ClC1=C(Cl)C(Cl)(C(=C1Cl)Cl)C2(Cl)C(=C(Cl)C(=C2Cl)Cl)Cl,ClC1=C(Cl)C(Cl)(C2(Cl)C(Cl)=C(Cl)C(Cl)=C2Cl)C(Cl)=C1Cl,ClC1=C(Cl)C(Cl)(C2(Cl)C(Cl)=C(Cl)C(Cl)=C2Cl)C(Cl)=C1Cl,0,[],False,False,LWLJUMBEZJHXHV-UHFFFAOYSA-N
+chlordimeform,CN(C)C=Nc1ccc(Cl)cc1C,Cc1cc(Cl)ccc1N=CN(C)C,Cc1cc(Cl)ccc1N=CN(C)C,0,[],False,False,STUSTWKEFDQFFZ-UHFFFAOYSA-N
+Equilenin,CC34CCc1c(ccc2cc(O)ccc12)C3CCC4=O,CC12CCc3c(ccc4cc(O)ccc34)C1CCC2=O,CC12CCc3c(ccc4cc(O)ccc34)C1CCC2=O,2,"[(1, '?'), (15, '?')]",False,False,PDRGHUMCVRDZLQ-UHFFFAOYSA-N
+1-Octanol,CCCCCCCCO,CCCCCCCCO,CCCCCCCCO,0,[],False,False,KBPLFHHGFOOTCA-UHFFFAOYSA-N
+Diethyl sulfide,CCSCC,CCSCC,CCSCC,0,[],False,False,LJSQFQKUNVCTIA-UHFFFAOYSA-N
+"1,2-Dichloroethane",ClCCCl,ClCCCl,ClCCCl,0,[],False,False,WSLDOOZREJYCGB-UHFFFAOYSA-N
+2-Chloro-2-methylbutane,CCC(C)(C)Cl,CCC(C)(C)Cl,CCC(C)(C)Cl,0,[],False,False,CRNIHJHMEQZAAS-UHFFFAOYSA-N
+1-Chloro-2-bromoethane,ClCCBr,ClCCBr,ClCCBr,0,[],False,False,IBYHHJPAARCAIE-UHFFFAOYSA-N
+p-Nitroaniline,Nc1ccc(cc1)N(=O)=O,Nc1ccc([N+](=O)[O-])cc1,Nc1ccc([N+](=O)[O-])cc1,0,[],False,False,TYMLOMAKGOJONV-UHFFFAOYSA-N
+Lactose,OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(O)C(O)C1O,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,10,"[(2, '?'), (4, '?'), (6, '?'), (7, '?'), (9, '?'), (11, '?'), (14, '?'), (17, '?'), (19, '?'), (21, '?')]",False,False,GUBGYTABKSRVRQ-UHFFFAOYSA-N
+RTI 2,CCN2c1ncccc1N(CC)C(=O)c3cccnc23 ,CCN1C(=O)c2cccnc2N(CC)c2ncccc21,CCN1C(=O)c2cccnc2N(CC)c2ncccc21,0,[],False,False,ISMYLNZMKJLINI-UHFFFAOYSA-N
+Chlorobenzene,Clc1ccccc1,Clc1ccccc1,Clc1ccccc1,0,[],False,False,MVPPADPHJFYWMZ-UHFFFAOYSA-N
+1-Nonene ,CCCCCCCC=C,C=CCCCCCCC,C=CCCCCCCC,0,[],False,False,JRZJOMJEPLMPRA-UHFFFAOYSA-N
+p-Bromoiodobenzene,Brc1ccc(I)cc1,Brc1ccc(I)cc1,Brc1ccc(I)cc1,0,[],False,False,UCCUXODGPMAHRL-UHFFFAOYSA-N
+3-Methyl-3-pentanol,CCC(C)(O)CC,CCC(C)(O)CC,CCC(C)(O)CC,0,[],False,False,FRDAATYAJDYRNW-UHFFFAOYSA-N
+Pentylbenzene,CCCCCc1ccccc1,CCCCCc1ccccc1,CCCCCc1ccccc1,0,[],False,False,PWATWSYOIIXYMA-UHFFFAOYSA-N
+allantoin,NC(=O)NC1NC(=O)NC1=O ,NC(=O)NC1NC(=O)NC1=O,NC(=O)NC1NC(=O)NC1=O,1,"[(4, '?')]",False,False,POJWUDADGALRAB-UHFFFAOYSA-N
+Glafenine,OCC(O)COC(=O)c1ccccc1Nc2ccnc3cc(Cl)ccc23,O=C(OCC(O)CO)c1ccccc1Nc1ccnc2cc(Cl)ccc12,O=C(OCC(O)CO)c1ccccc1Nc1ccnc2cc(Cl)ccc12,1,"[(2, '?')]",False,False,GWOFUCIGLDBNKM-UHFFFAOYSA-N
+DDD,ClC(Cl)C(c1ccc(Cl)cc1)c2ccc(Cl)cc2,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,0,[],False,False,AHJKRLASYNVKDZ-UHFFFAOYSA-N
+testosterone acetate,CC(=O)OC3CCC4C2CCC1=CC(=O)CCC1(C)C2CCC34C ,CC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,CC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,6,"[(4, '?'), (7, '?'), (8, '?'), (17, '?'), (19, '?'), (22, '?')]",False,False,DJPZSBANTAQNFN-UHFFFAOYSA-N
+1-Chloronapthalene,Clc1cccc2ccccc12,Clc1cccc2ccccc12,Clc1cccc2ccccc12,0,[],False,False,JTPNRXUCIXHOKM-UHFFFAOYSA-N
+RTI 19,CCN2c1ccccc1N(C)C(=O)c3ccccc23 ,CCN1c2ccccc2C(=O)N(C)c2ccccc21,CCN1c2ccccc2C(=O)N(C)c2ccccc21,0,[],False,False,IUMRYNUBZSCOQG-UHFFFAOYSA-N
+2-Hexanol,CCCCC(C)O,CCCCC(C)O,CCCCC(C)O,1,"[(4, '?')]",False,False,QNVRIHYSUZMSGM-UHFFFAOYSA-N
+Propylcyclopentane,CCCC1CCCC1,CCCC1CCCC1,CCCC1CCCC1,0,[],False,False,KDIAMAVWIJYWHN-UHFFFAOYSA-N
+Etomidate,CCOC(=O)c1cncn1C(C)c2ccccc2,CCOC(=O)c1cncn1C(C)c1ccccc1,CCOC(=O)c1cncn1C(C)c1ccccc1,1,"[(10, '?')]",False,False,NPUKDXXFDDZOKR-UHFFFAOYSA-N
+"3,4-Dichlorophenol",Oc1ccc(Cl)c(Cl)c1,Oc1ccc(Cl)c(Cl)c1,Oc1ccc(Cl)c(Cl)c1,0,[],False,False,WDNBURPWRNALGP-UHFFFAOYSA-N
+Cypermethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,3,"[(3, '?'), (8, '?'), (12, '?')]",False,False,KAATUXNTWXVJKI-UHFFFAOYSA-N
+Benzoxazole,c2ccc1ocnc1c2,c1ccc2ocnc2c1,c1ccc2ocnc2c1,0,[],False,False,BCMCBBGGLRIHSE-UHFFFAOYSA-N
+1-Pentanol,CCCCCO,CCCCCO,CCCCCO,0,[],False,False,AMQJEAYHLZJPGS-UHFFFAOYSA-N
+"N,N-Diethylaniline",CCN(CC)c1ccccc1,CCN(CC)c1ccccc1,CCN(CC)c1ccccc1,0,[],False,False,GGSUCNLOZRCGPQ-UHFFFAOYSA-N
+"1,3-Difluorobenzene",Fc1cccc(F)c1,Fc1cccc(F)c1,Fc1cccc(F)c1,0,[],False,False,UEMGWPRHOOEKTA-UHFFFAOYSA-N
+3-chloropropionitrile,ClCCC#N ,N#CCCCl,N#CCCCl,0,[],False,False,GNHMRTZZNHZDDM-UHFFFAOYSA-N
+t-Pentylbenzene,CC(C)(C)Cc1ccccc1,CC(C)(C)Cc1ccccc1,CC(C)(C)Cc1ccccc1,0,[],False,False,CJGXJKVMUHXVHL-UHFFFAOYSA-N
+5-Ethyl-5-phenylbarbital,O=C1NC(=O)NC(=O)C1(CC)c1ccccc1,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,0,[],False,False,DDBREPKUVSBGFI-UHFFFAOYSA-N
+o-Chloroiodobenzene,Clc1ccccc1I,Clc1ccccc1I,Clc1ccccc1I,0,[],False,False,MPEOPBCQHNWNFB-UHFFFAOYSA-N
+Benzotriazole,c2ccc1[nH]nnc1c2,c1ccc2[nH]nnc2c1,c1ccc2[nH]nnc2c1,0,[],False,False,QRUDEWIWKLJBPS-UHFFFAOYSA-N
+Carbofuran,CNC(=O)Oc1cccc2CC(C)(C)Oc12,CNC(=O)Oc1cccc2c1OC(C)(C)C2,CNC(=O)Oc1cccc2c1OC(C)(C)C2,0,[],False,False,DUEPRVBVGDRKAG-UHFFFAOYSA-N
+"2,6-Dimethylphenol",Cc1cccc(C)c1O,Cc1cccc(C)c1O,Cc1cccc(C)c1O,0,[],False,False,NXXYKOUNUYWIHA-UHFFFAOYSA-N
+3-Methyl-2-butanol,CC(C)C(C)O,CC(C)C(C)O,CC(C)C(C)O,1,"[(3, '?')]",False,False,MXLMTQWGSQIYOW-UHFFFAOYSA-N
+benzhydrol,c1ccccc1C(O)c2ccccc2,OC(c1ccccc1)c1ccccc1,OC(c1ccccc1)c1ccccc1,0,[],False,False,QILSFLSDHQAZET-UHFFFAOYSA-N
+Methyl decanoate,CCCCCCCCCC(=O)OC,CCCCCCCCCC(=O)OC,CCCCCCCCCC(=O)OC,0,[],False,False,YRHYCMZPEVDGFQ-UHFFFAOYSA-N
+Dicapthon,COP(=S)(OC)Oc1ccc(cc1Cl)N(=O)=O,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1Cl,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1Cl,0,[],False,False,OTKXWJHPGBRXCR-UHFFFAOYSA-N
+1-Bromo-2-methylpropane,CC(C)CBr,CC(C)CBr,CC(C)CBr,0,[],False,False,HLVFKOKELQSXIQ-UHFFFAOYSA-N
+Iodoethane,CCI,CCI,CCI,0,[],False,False,HVTICUPFWKNHNG-UHFFFAOYSA-N
+Pirimicarb,CN(C)C(=O)Oc1nc(nc(C)c1C)N(C)C,Cc1nc(N(C)C)nc(OC(=O)N(C)C)c1C,Cc1nc(N(C)C)nc(OC(=O)N(C)C)c1C,0,[],False,False,YFGYUFNIOHWBOB-UHFFFAOYSA-N
+1-Bromohexane,CCCCCCBr,CCCCCCBr,CCCCCCBr,0,[],False,False,MNDIARAMWBIKFW-UHFFFAOYSA-N
+2-Methylpentane,CCCC(C)C,CCCC(C)C,CCCC(C)C,0,[],False,False,AFABGHUZZDYHJO-UHFFFAOYSA-N
+Tetrafluthrin,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,2,"[(11, '?'), (12, '?')]",False,False,ZFHGXWPMULPQSE-UHFFFAOYSA-N
+Metolachlor,CCc1cccc(C)c1N(C(C)COC)C(=O)CCl ,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC,1,"[(10, '?')]",False,False,WVQBLGZPHOPPFO-UHFFFAOYSA-N
+nifuroxime,ON=Cc1ccc(o1)N(=O)=O ,O=[N+]([O-])c1ccc(C=NO)o1,O=[N+]([O-])c1ccc(C=NO)o1,0,[],False,False,PTBKFATYSVLSSD-UHFFFAOYSA-N
+Fluvalinate,CC(C)C(Nc1ccc(cc1Cl)C(F)(F)F)C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,2,"[(3, '?'), (19, '?')]",False,False,INISTDXBRIBGOC-UHFFFAOYSA-N
+Amitrole,Nc1nc[nH]n1,Nc1nc[nH]n1,Nc1nc[nH]n1,0,[],False,False,KLSJWNVTNUYHDU-UHFFFAOYSA-N
+Tribromomethane,BrC(Br)Br,BrC(Br)Br,BrC(Br)Br,0,[],False,False,DIKBFYAXUHHXCS-UHFFFAOYSA-N
+Trichlorfon,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,1,"[(6, '?')]",False,False,NFACJZMKEDPNKN-UHFFFAOYSA-N
+Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc12,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,0,[],False,False,IOUNQDKNJZEDEP-UHFFFAOYSA-N
+Phenylmethanol,OCc1ccccc1,OCc1ccccc1,OCc1ccccc1,0,[],False,False,WVDDGKGOMKODPV-UHFFFAOYSA-N
+Coumatetralyl,O=c2c(C3CCCc4ccccc43)c(O)c1ccccc1o2 ,O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21,O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21,1,"[(3, '?')]",False,False,ULSLJYXHZDTLQK-UHFFFAOYSA-N
+4-Bromophenol,Oc1ccc(Br)cc1,Oc1ccc(Br)cc1,Oc1ccc(Br)cc1,0,[],False,False,GZFGOTFRPZRKDS-UHFFFAOYSA-N
+2-Bromopropane,CC(C)Br,CC(C)Br,CC(C)Br,0,[],False,False,NAMYKGVDVNBCFQ-UHFFFAOYSA-N
+"2,2,4-Trimethylpentane",CC(C)CC(C)(C)C,CC(C)CC(C)(C)C,CC(C)CC(C)(C)C,0,[],False,False,NHTMVDHEPJAVLT-UHFFFAOYSA-N
+"1,3,5-Trinitrobenzene",O=N(=O)c1cc(cc(c1)N(=O)=O)N(=O)=O,O=[N+]([O-])c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,O=[N+]([O-])c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,0,[],False,False,UATJOMSPNYCXIX-UHFFFAOYSA-N
+Nimetazepam,CN2C(=O)CN=C(c1ccccc1)c3cc(ccc23)N(=O)=O,CN1C(=O)CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc21,CN1C(=O)CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc21,0,[],False,False,GWUSZQUVEVMBPI-UHFFFAOYSA-N
+Propane,CCC,CCC,CCC,0,[],False,False,ATUOYWHBWRKTHZ-UHFFFAOYSA-N
+Minoxidil,Nc1cc(nc(N)n1=O)N2CCCCC2 ,Nc1cc(N2CCCCC2)nc(N)[n+]1[O-],Nc1cc(N2CCCCC2)nc(N)[n+]1[O-],0,[],False,False,ZFMITUMMTDLWHR-UHFFFAOYSA-N
+1-aminoacridine,Nc2cccc3nc1ccccc1cc23 ,Nc1cccc2nc3ccccc3cc12,Nc1cccc2nc3ccccc3cc12,0,[],False,False,LOMMDWBTANPFEJ-UHFFFAOYSA-N
+Benzo(k)fluoranthene,c1ccc2cc3c4cccc5cccc(c3cc2c1)c45,c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,0,[],False,False,HAXBIWFMXWRORI-UHFFFAOYSA-N
+Dicofol,OC(c1ccc(Cl)cc1)(c2ccc(Cl)cc2)C(Cl)(Cl)Cl,OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,0,[],False,False,UOAMTSKGCBMZTC-UHFFFAOYSA-N
+Acenapthene,C1Cc2cccc3cccc1c23,c1cc2c3c(cccc3c1)CC2,c1cc2c3c(cccc3c1)CC2,0,[],False,False,CWRYPZZKDGJXCA-UHFFFAOYSA-N
+Dialifos,CCOP(=S)(OCC)SC(CCl)N2C(=O)c1ccccc1C2=O,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,1,"[(9, '?')]",False,False,MUMQYXACQUZOFP-UHFFFAOYSA-N
+"1,4-Dibromobenzene",Brc1ccc(Br)cc1,Brc1ccc(Br)cc1,Brc1ccc(Br)cc1,0,[],False,False,SWJPEBQEEAHIGZ-UHFFFAOYSA-N
+Methazole,Cn2c(=O)on(c1ccc(Cl)c(Cl)c1)c2=O,Cn1c(=O)on(-c2ccc(Cl)c(Cl)c2)c1=O,Cn1c(=O)on(-c2ccc(Cl)c(Cl)c2)c1=O,0,[],False,False,LRUUNMYPIBZBQH-UHFFFAOYSA-N
+p-Phenylphenol,Oc1ccc(cc1)c2ccccc2,Oc1ccc(-c2ccccc2)cc1,Oc1ccc(-c2ccccc2)cc1,0,[],False,False,YXVFYQXJAXKLAK-UHFFFAOYSA-N
+pyracarbolid,CC1=C(CCCO1)C(=O)Nc2ccccc2 ,CC1=C(C(=O)Nc2ccccc2)CCCO1,CC1=C(C(=O)Nc2ccccc2)CCCO1,0,[],False,False,YPCALTGLHFLNGA-UHFFFAOYSA-N
+Ethyl vinyl ether,CCOC=C,C=COCC,C=COCC,0,[],False,False,FJKIXWOMBXYWOQ-UHFFFAOYSA-N
+1-Butyne,CCC#C,C#CCC,C#CCC,0,[],False,False,KDKYADYSIPSCCQ-UHFFFAOYSA-N
+4-methoxypteridine,COc1ncnc2nccnc12 ,COc1ncnc2nccnc12,COc1ncnc2nccnc12,0,[],False,False,KCCOKUSVNPDIBJ-UHFFFAOYSA-N
+3-Methyl-3-heptanol,CCCCC(C)(O)CC,CCCCC(C)(O)CC,CCCCC(C)(O)CC,1,"[(4, '?')]",False,False,PQOSNJHBSNZITJ-UHFFFAOYSA-N
+"1,4-Dichlorobenzene",Clc1ccc(Cl)cc1,Clc1ccc(Cl)cc1,Clc1ccc(Cl)cc1,0,[],False,False,OCJBOOLMMGQPQU-UHFFFAOYSA-N
+3-Ethanoyloxymethylphenytoin,O=C1N(COC(=O)C)C(=O)C(N1)(c2ccccc2)c3ccccc3,CC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,FBFCVJNZKBVVRP-UHFFFAOYSA-N
+"Sparsomycin (3,8mg/ml)",CSCS(=O)CC(CO)NC(=O)C=Cc1c(C)[nH]c(=O)[nH]c1=O,CSCS(=O)CC(CO)NC(=O)C=Cc1c(C)[nH]c(=O)[nH]c1=O,CSCS(=O)CC(CO)NC(=O)C=Cc1c(C)[nH]c(=O)[nH]c1=O,2,"[(3, '?'), (6, '?')]",False,False,XKLZIVIOZDNKEQ-UHFFFAOYSA-N
+3-methylindole,Cc1c[nH]c2ccccc12 ,Cc1c[nH]c2ccccc12,Cc1c[nH]c2ccccc12,0,[],False,False,ZFRKQXVRDFCRJG-UHFFFAOYSA-N
+2-methoxypteridine,COc2ncc1nccnc1n2,COc1ncc2nccnc2n1,COc1ncc2nccnc2n1,0,[],False,False,NIKKSNUDXYPTRO-UHFFFAOYSA-N
+Dioxacarb,CNC(=O)Oc1ccccc1C2OCCO2,CNC(=O)Oc1ccccc1C1OCCO1,CNC(=O)Oc1ccccc1C1OCCO1,0,[],False,False,SDKQRNRRDYRQKY-UHFFFAOYSA-N
+isocarbamid,C1N(C(=O)NCC(C)C)C(=O)NC1,CC(C)CNC(=O)N1CCNC1=O,CC(C)CNC(=O)N1CCNC1=O,0,[],False,False,SBYAVOHNDJTVPA-UHFFFAOYSA-N
+Acetonitrile,CC#N,CC#N,CC#N,0,[],False,False,WEVYAHXRMPXWCK-UHFFFAOYSA-N
+Fenoxycarb,CCOC(=O)NCCOc2ccc(Oc1ccccc1)cc2,CCOC(=O)NCCOc1ccc(Oc2ccccc2)cc1,CCOC(=O)NCCOc1ccc(Oc2ccccc2)cc1,0,[],False,False,HJUFTIJOISQSKQ-UHFFFAOYSA-N
+acetyl sulfisoxazole,CC(=O)N(S(=O)c1ccc(N)cc1)c2onc(C)c2C ,CC(=O)N(c1onc(C)c1C)S(=O)c1ccc(N)cc1,CC(=O)N(c1onc(C)c1C)S(=O)c1ccc(N)cc1,1,"[(4, '?')]",False,False,WIDMDEHGDAFXAJ-UHFFFAOYSA-N
+"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,ClCC(Cl)(Cl)Cl,ClCC(Cl)(Cl)Cl,0,[],False,False,QVLAWKAXOMEXPM-UHFFFAOYSA-N
+1-Butanol,CCCCO,CCCCO,CCCCO,0,[],False,False,LRHPLDYGYMQRHN-UHFFFAOYSA-N
+Siduron,CC1CCCCC1NC(=O)Nc2ccccc2,CC1CCCCC1NC(=O)Nc1ccccc1,CC1CCCCC1NC(=O)Nc1ccccc1,2,"[(1, '?'), (6, '?')]",False,False,JXVIIQLNUPXOII-UHFFFAOYSA-N
+"1,3,5-Trichlorobenzene",Clc1cc(Cl)cc(Cl)c1,Clc1cc(Cl)cc(Cl)c1,Clc1cc(Cl)cc(Cl)c1,0,[],False,False,XKEFYDZQGKAQCN-UHFFFAOYSA-N
+Furfural,O=Cc1ccco1,O=Cc1ccco1,O=Cc1ccco1,0,[],False,False,HYBBIBNJHNGZAN-UHFFFAOYSA-N
+3-Methylbutan-1-ol,CC(C)CCO,CC(C)CCO,CC(C)CCO,0,[],False,False,PHTQWCKDNZKARW-UHFFFAOYSA-N
+piperonal,O=Cc2ccc1OCOc1c2 ,O=Cc1ccc2c(c1)OCO2,O=Cc1ccc2c(c1)OCO2,0,[],False,False,SATCULPHIDQDRE-UHFFFAOYSA-N
+2-Methylpropene,CC(=C)C,C=C(C)C,C=C(C)C,0,[],False,False,VQTUBCCKSQIDNK-UHFFFAOYSA-N
+Benzaldehyde,O=Cc1ccccc1,O=Cc1ccccc1,O=Cc1ccccc1,0,[],False,False,HUMNYLRZRPPJDN-UHFFFAOYSA-N
+"2,3-Dimethyl-1,3-Butadiene",CC(=C)C(=C)C,C=C(C)C(=C)C,C=C(C)C(=C)C,0,[],False,False,SDJHPPZKZZWAKF-UHFFFAOYSA-N
+Benfuracarb,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2CC(C)(C)Oc21)C(C)C,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2c1OC(C)(C)C2)C(C)C,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2c1OC(C)(C)C2)C(C)C,0,[],False,False,FYZBOYWSHKHDMT-UHFFFAOYSA-N
+RTI 10,O2c1ccccc1N(C)C(=O)c3cccnc23 ,CN1C(=O)c2cccnc2Oc2ccccc21,CN1C(=O)c2cccnc2Oc2ccccc21,0,[],False,False,BBMMISOHGVCAMY-UHFFFAOYSA-N
+Fluorene ,C1c2ccccc2c3ccccc13,c1ccc2c(c1)Cc1ccccc1-2,c1ccc2c(c1)Cc1ccccc1-2,0,[],False,False,NIHNNTQXNPWCJQ-UHFFFAOYSA-N
+Methylcyclohexane ,CC1CCCCC1,CC1CCCCC1,CC1CCCCC1,0,[],False,False,UAEPNZWRGJTJPN-UHFFFAOYSA-N
+sulfaguanidine,NC(=N)NS(=O)(=O)c1ccc(N)cc1 ,N=C(N)NS(=O)(=O)c1ccc(N)cc1,N=C(N)NS(=O)(=O)c1ccc(N)cc1,0,[],False,False,BRBKOPJOKNSWSG-UHFFFAOYSA-N
+Methylparaben,COC(=O)c1ccc(O)cc1,COC(=O)c1ccc(O)cc1,COC(=O)c1ccc(O)cc1,0,[],False,False,LXCFILQKKLGQFO-UHFFFAOYSA-N
+2-Methyltetrahydrofurane,CC1CCCO1,CC1CCCO1,CC1CCCO1,1,"[(1, '?')]",False,False,JWUJQDFVADABEY-UHFFFAOYSA-N
+Santonin,CC3C2CCC1(C)C=CC(=O)C(=C1C2OC3=O)C,CC1=C2C3OC(=O)C(C)C3CCC2(C)C=CC1=O,CC1=C2C3OC(=O)C(C)C3CCC2(C)C=CC1=O,4,"[(1, '?'), (2, '?'), (5, '?'), (13, '?')]",False,False,XJHDMGJURBVLLE-UHFFFAOYSA-N
+Salicin,OCC2OC(Oc1ccccc1CO)C(O)C(O)C2O,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,5,"[(2, '?'), (4, '?'), (14, '?'), (16, '?'), (18, '?')]",False,False,NGFMICBWJRZIBI-UHFFFAOYSA-N
+1-Iodopropane,CCCI,CCCI,CCCI,0,[],False,False,PVWOIHVRPOBWPI-UHFFFAOYSA-N
+Ametryn,CCNc1nc(NC(C)C)nc(SC)n1,CCNc1nc(NC(C)C)nc(SC)n1,CCNc1nc(NC(C)C)nc(SC)n1,0,[],False,False,RQVYBGPQFYCBGX-UHFFFAOYSA-N
+1-Propanol,CCCO,CCCO,CCCO,0,[],False,False,BDERNNFJNOPAEC-UHFFFAOYSA-N
+Hydroxyprogesterone-17a,CC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,CC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,CC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,6,"[(3, '?'), (7, '?'), (8, '?'), (17, '?'), (19, '?'), (22, '?')]",False,False,DBPWSSGDRRHUNT-UHFFFAOYSA-N
+2-Pentanol,CCCC(C)O,CCCC(C)O,CCCC(C)O,1,"[(3, '?')]",False,False,JYVLIDXNZAXMDK-UHFFFAOYSA-N
+benzoin,OC(C(=O)c1ccccc1)c2ccccc2,O=C(c1ccccc1)C(O)c1ccccc1,O=C(c1ccccc1)C(O)c1ccccc1,1,"[(1, '?')]",False,False,ISAOCJYIOMOJEB-UHFFFAOYSA-N
+"2,4-Dimethylphenol",Cc1ccc(O)c(C)c1,Cc1ccc(O)c(C)c1,Cc1ccc(O)c(C)c1,0,[],False,False,KUFFULVDNCHOFZ-UHFFFAOYSA-N
+m-Chloronitrobenzene ,Clc1cccc(c1)N(=O)=O,O=[N+]([O-])c1cccc(Cl)c1,O=[N+]([O-])c1cccc(Cl)c1,0,[],False,False,KMAQZIILEGKYQZ-UHFFFAOYSA-N
+ampyrone,Cc2c(N)c(=O)n(c1ccccc1)n2C,Cc1c(N)c(=O)n(-c2ccccc2)n1C,Cc1c(N)c(=O)n(-c2ccccc2)n1C,0,[],False,False,RLFWWDJHLFCNIJ-UHFFFAOYSA-N
+"2,2',4,5'-PCB",Clc1ccc(c(Cl)c1)c2cc(Cl)ccc2Cl ,Clc1ccc(-c2cc(Cl)ccc2Cl)c(Cl)c1,Clc1ccc(-c2cc(Cl)ccc2Cl)c(Cl)c1,0,[],False,False,ZWPVHELAQPIZHO-UHFFFAOYSA-N
+"Hexachloro-1,3-butadiene",ClC(=C(Cl)C(=C(Cl)Cl)Cl)Cl,ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,0,[],False,False,RWNKSTSCBHKHTB-UHFFFAOYSA-N
+Terbutryn,CCNc1nc(NC(C)(C)C)nc(SC)n1,CCNc1nc(NC(C)(C)C)nc(SC)n1,CCNc1nc(NC(C)(C)C)nc(SC)n1,0,[],False,False,IROINLKCQGIITA-UHFFFAOYSA-N
+3-Methyl-2-pentanol,CCC(C)CCO,CCC(C)CCO,CCC(C)CCO,1,"[(2, '?')]",False,False,IWTBVKIGCDZRPL-UHFFFAOYSA-N
+2-methylpteridine,Cc2ncc1nccnc1n2,Cc1ncc2nccnc2n1,Cc1ncc2nccnc2n1,0,[],False,False,BIGRRCHSUAXSEE-UHFFFAOYSA-N
+Danazol,CC23Cc1cnoc1C=C2CCC4C3CCC5(C)C4CCC5(O)C#C,C#CC1(O)CCC2C3CCC4=Cc5oncc5CC4(C)C3CCC21C,C#CC1(O)CCC2C3CCC4=Cc5oncc5CC4(C)C3CCC21C,6,"[(1, '?'), (12, '?'), (13, '?'), (16, '?'), (18, '?'), (21, '?')]",False,False,POZRVZJJTULAOH-UHFFFAOYSA-N
+1-Iodobutane,CCCCI,CCCCI,CCCCI,0,[],False,False,KMGBZBJJOKUPIA-UHFFFAOYSA-N
+2-Bromonapthalene,Brc1ccc2ccccc2c1,Brc1ccc2ccccc2c1,Brc1ccc2ccccc2c1,0,[],False,False,APSMUYYLXZULMS-UHFFFAOYSA-N
+"Digoxin (L1=41,8mg/mL, L2=68,2mg/mL, Z=40,1mg/mL)",CC1OC(CC(O)C1O)OC2C(O)CC(OC2C)OC8C(O)CC(OC7CCC3(C)C(CCC4C3CC(O)C5(C)C(CCC45O)C6=CC(=O)OC6)C7)OC8C ,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CC(O)C5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CC(O)C5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,21,"[(1, '?'), (3, '?'), (5, '?'), (7, '?'), (10, '?'), (11, '?'), (14, '?'), (16, '?'), (19, '?'), (20, '?'), (23, '?'), (25, '?'), (28, '?'), (30, '?'), (33, '?'), (34, '?'), (36, '?'), (38, '?'), (40, '?'), (43, '?'), (53, '?')]",False,False,LTMHDMANZUZIPE-UHFFFAOYSA-N
+Benzyltrifluoride,FC(F)(F)c1ccccc1,FC(F)(F)c1ccccc1,FC(F)(F)c1ccccc1,0,[],False,False,GETTZEONDQJALK-UHFFFAOYSA-N
+Dihexyl phthalate,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,0,[],False,False,KCXZNSGUUQJJTR-UHFFFAOYSA-N
+Dibenzothiophene,c1ccc2c(c1)sc3ccccc23,c1ccc2c(c1)sc1ccccc12,c1ccc2c(c1)sc1ccccc12,0,[],False,False,IYYZUPMFVPLQIF-UHFFFAOYSA-N
+"2,3',4,4'-PCB",Clc1ccc(c(Cl)c1)c2ccc(Cl)c(Cl)c2Cl ,Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1,Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1,0,[],False,False,LACXVZHAJMVESG-UHFFFAOYSA-N
+"2,2',3,3',4,4'-PCB",Clc1ccc(c(Cl)c1Cl)c2ccc(Cl)c(Cl)c2Cl ,Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,0,[],False,False,BTAGRXWGMYTPBY-UHFFFAOYSA-N
+Warfarin,CC(=O)CC(c1ccccc1)c3c(O)c2ccccc2oc3=O ,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,1,"[(4, '?')]",False,False,PJVWKTKQMONHTI-UHFFFAOYSA-N
+hydrobenzoin,c1ccccc1C(O)C(O)c2ccccc2,OC(c1ccccc1)C(O)c1ccccc1,OC(c1ccccc1)C(O)c1ccccc1,2,"[(6, '?'), (8, '?')]",False,False,IHPDTPWNFBQHEB-UHFFFAOYSA-N
+Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,COC(=O)c1ccccc1C(=O)OC,COC(=O)c1ccccc1C(=O)OC,0,[],False,False,NIQCNGHVCWTJSM-UHFFFAOYSA-N
+Ethyl octanoate,CCCCCCCC(=O)OCC,CCCCCCCC(=O)OCC,CCCCCCCC(=O)OCC,0,[],False,False,YYZUSRORWSJGET-UHFFFAOYSA-N
+Diethyldisulfide,CCSSCC,CCSSCC,CCSSCC,0,[],False,False,CETBSQOFQKLHHZ-UHFFFAOYSA-N
+"1,2-Diethoxyethane ",CCOCCOCC,CCOCCOCC,CCOCCOCC,0,[],False,False,LZDKZFUFMNSQCJ-UHFFFAOYSA-N
+"1,2,4,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)cc1Cl,Clc1cc(Cl)c(Cl)cc1Cl,Clc1cc(Cl)c(Cl)cc1Cl,0,[],False,False,JHBKHLUZVFWLAG-UHFFFAOYSA-N
+p-benzidine,Nc1ccc(cc1)c2ccc(N)cc2,Nc1ccc(-c2ccc(N)cc2)cc1,Nc1ccc(-c2ccc(N)cc2)cc1,0,[],False,False,HFACYLZERDEVSX-UHFFFAOYSA-N
+1-Heptene,CCCCCC=C,C=CCCCCC,C=CCCCCC,0,[],False,False,ZGEGCLOFRBLKSE-UHFFFAOYSA-N
+Ethirimol,CCCCc1c(C)nc(NCC)[nH]c1=O,CCCCc1c(C)nc(NCC)[nH]c1=O,CCCCc1c(C)nc(NCC)[nH]c1=O,0,[],False,False,BBXXLROWFHWFQY-UHFFFAOYSA-N
+Pentobarbital,O=C1NC(=O)NC(=O)C1(CC)C(C)CCC,CCCC(C)C1(CC)C(=O)NC(=O)NC1=O,CCCC(C)C1(CC)C(=O)NC(=O)NC1=O,1,"[(11, '?')]",False,False,WEXRUCMBJFQVBZ-UHFFFAOYSA-N
+o-Chloroaniline,Nc1ccccc1Cl,Nc1ccccc1Cl,Nc1ccccc1Cl,0,[],False,False,AKCRQHGQIJBRMN-UHFFFAOYSA-N
+3-Chloroanisole,COc1cccc(Cl)c1,COc1cccc(Cl)c1,COc1cccc(Cl)c1,0,[],False,False,YUKILTJWFRTXGB-UHFFFAOYSA-N
+Pebulate,CCCCN(CC)C(=O)SCCC,CCCCN(CC)C(=O)SCCC,CCCCN(CC)C(=O)SCCC,0,[],False,False,SGEJQUSYQTVSIU-UHFFFAOYSA-N
+Butyl acetate,CCCCOC=O,CCCCOC=O,CCCCOC=O,0,[],False,False,NMJJFJNHVMGPGM-UHFFFAOYSA-N
+Prednisolone,CC12CC(O)C3C(CCC4=CC(=O)C=CC34C)C2CCC1(O)C(=O)CO,CC12C=CC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,CC12C=CC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,7,"[(1, '?'), (3, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?'), (20, '?')]",False,False,OIGNJSKKLXVSLS-UHFFFAOYSA-N
+Bromodichloromethane,BrC(Cl)Cl,ClC(Cl)Br,ClC(Cl)Br,0,[],False,False,FMWLUWPQPKEARP-UHFFFAOYSA-N
+adrenosterone,CC34CC(=O)C1C(CCC2=CC(=O)CCC12C)C3CCC4(=O) ,CC12CC(=O)C3C(CCC4=CC(=O)CCC43C)C1CCC2=O,CC12CC(=O)C3C(CCC4=CC(=O)CCC43C)C1CCC2=O,5,"[(1, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?')]",False,False,RZRPTBIGEANTGU-UHFFFAOYSA-N
+p-terphenyl,c1ccc(cc1)c2ccc(cc2)c3ccccc3,c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,0,[],False,False,XJKSTNDFUHDPQJ-UHFFFAOYSA-N
+p-Hydroxybenzaldehyde ,Oc1ccc(C=O)cc1,O=Cc1ccc(O)cc1,O=Cc1ccc(O)cc1,0,[],False,False,RGHHSNMVTDWUBI-UHFFFAOYSA-N
+Bromomethane,CBr,CBr,CBr,0,[],False,False,GZUXJHMPEANEGY-UHFFFAOYSA-N
+Perfluidone,Cc1cc(ccc1NS(=O)(=O)C(F)(F)F)S(=O)(=O)c2ccccc2,Cc1cc(S(=O)(=O)c2ccccc2)ccc1NS(=O)(=O)C(F)(F)F,Cc1cc(S(=O)(=O)c2ccccc2)ccc1NS(=O)(=O)C(F)(F)F,0,[],False,False,WHTBVLXUSXVMEV-UHFFFAOYSA-N
+Coumachlor,CC(=O)CC(c1ccc(Cl)cc1)c2c(O)c3ccccc3oc2=O,CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O,CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O,1,"[(4, '?')]",False,False,DEKWZWCFHUABHE-UHFFFAOYSA-N
+2-Ethylnaphthalene,CCc1ccc2ccccc2c1,CCc1ccc2ccccc2c1,CCc1ccc2ccccc2c1,0,[],False,False,RJTJVVYSTUQWNI-UHFFFAOYSA-N
+5-methylcytosine,Nc1c(C)c[nH]c(=O)n1 ,Cc1c[nH]c(=O)nc1N,Cc1c[nH]c(=O)nc1N,0,[],False,False,LRSASMSXMSNRBT-UHFFFAOYSA-N
+"2,3,4,5,6-PCB",Clc2c(Cl)c(Cl)c(c1ccccc1)c(Cl)c2Cl ,Clc1c(Cl)c(Cl)c(-c2ccccc2)c(Cl)c1Cl,Clc1c(Cl)c(Cl)c(-c2ccccc2)c(Cl)c1Cl,0,[],False,False,GGMPTLAAIUQMIE-UHFFFAOYSA-N
+benodanil,c1c(NC(=O)c2ccccc2(I))cccc1,O=C(Nc1ccccc1)c1ccccc1I,O=C(Nc1ccccc1)c1ccccc1I,0,[],False,False,LJOZMWRYMKECFF-UHFFFAOYSA-N
+Riboflavin,Cc3cc2nc1c(=O)[nH]c(=O)nc1n(CC(O)C(O)C(O)CO)c2cc3C,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(CC(O)C(O)C(O)CO)c2cc1C,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(CC(O)C(O)C(O)CO)c2cc1C,3,"[(15, '?'), (17, '?'), (19, '?')]",False,False,AUNGANRZJHBGPY-UHFFFAOYSA-N
+o-Fluorobromobenzene,Fc1ccccc1Br,Fc1ccccc1Br,Fc1ccccc1Br,0,[],False,False,IPWBFGUBXWMIPR-UHFFFAOYSA-N
+"2,4-Dichlorophenol ",Oc1ccc(Cl)cc1Cl,Oc1ccc(Cl)cc1Cl,Oc1ccc(Cl)cc1Cl,0,[],False,False,HFZWRUODUSTPEG-UHFFFAOYSA-N
+Permethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc2cccc(Oc3ccccc3)c2,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,2,"[(3, '?'), (8, '?')]",False,False,RLLPVAHGXHCWKJ-UHFFFAOYSA-N
+piroxicam,CN2C(=C(O)c1ccccc1S2(=O)=O)C(=O)Nc3ccccn3 ,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,0,[],False,False,QYSPLQLAKJAUJT-UHFFFAOYSA-N
+3-Propanoyloxymethylphenytoin,O=C1N(COC(=O)CC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,FBQTWGHLMQUOQL-UHFFFAOYSA-N
+Cyclopentane ,C1CCCC1,C1CCCC1,C1CCCC1,0,[],False,False,RGSFGYAAUTVSQA-UHFFFAOYSA-N
+o-Toluidine,Cc1ccccc1N,Cc1ccccc1N,Cc1ccccc1N,0,[],False,False,RNVCVTLRINQCPJ-UHFFFAOYSA-N
+Estragole,c1(OC)ccc(CC=C)cc1,C=CCc1ccc(OC)cc1,C=CCc1ccc(OC)cc1,0,[],False,False,ZFMSMUAANRJZFM-UHFFFAOYSA-N
+karbutilate,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1 ,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1,0,[],False,False,OWNAXTAAAQTBSP-UHFFFAOYSA-N
+3-Methyl-1-Butene,CC(C)C=C,C=CC(C)C,C=CC(C)C,0,[],False,False,YHQXBTXEYZIYOV-UHFFFAOYSA-N
+2-Hydroxypyridine,Oc1ccccn1,Oc1ccccn1,Oc1ccccn1,0,[],False,False,UBQKCCHYAOITMY-UHFFFAOYSA-N
+Ethane,CC,CC,CC,0,[],False,False,OTMSDBZUPAUEDD-UHFFFAOYSA-N
+"1,2-Dichlorobenzene",Clc1ccccc1Cl,Clc1ccccc1Cl,Clc1ccccc1Cl,0,[],False,False,RFFLAFLAYFXFSW-UHFFFAOYSA-N
+mercaptobenzothiazole,Sc2nc1ccccc1s2 ,Sc1nc2ccccc2s1,Sc1nc2ccccc2s1,0,[],False,False,YXIWHUQXZSMYRE-UHFFFAOYSA-N
+"2,2',3,3',4,4',5,5',6,6'-PCB",Clc1c(Cl)c(Cl)c(c(Cl)c1Cl)c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl ,Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl,Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl,0,[],False,False,ONXPZLFXDMAPRO-UHFFFAOYSA-N
+Methoxsalen,COc2c1occc1cc3ccc(=O)oc23 ,COc1c2occc2cc2ccc(=O)oc12,COc1c2occc2cc2ccc(=O)oc12,0,[],False,False,QXKHYNVANLEOEG-UHFFFAOYSA-N
+Acetamide,CC(=O)N,CC(N)=O,CC(N)=O,0,[],False,False,DLFVBJFMPXGRIB-UHFFFAOYSA-N
+1-Methylnaphthalene,Cc1cccc2ccccc12,Cc1cccc2ccccc12,Cc1cccc2ccccc12,0,[],False,False,QPUYECUOLPXSFR-UHFFFAOYSA-N
+Napropamide,CCN(CC)C(=O)C(C)Oc1cccc2ccccc12 ,CCN(CC)C(=O)C(C)Oc1cccc2ccccc12,CCN(CC)C(=O)C(C)Oc1cccc2ccccc12,1,"[(7, '?')]",False,False,WXZVAROIGSFCFJ-UHFFFAOYSA-N
+"3,3-Dimethyl-2-butanol",CC(O)C(C)(C)C,CC(O)C(C)(C)C,CC(O)C(C)(C)C,1,"[(1, '?')]",False,False,DFOXKPDFWGNLJU-UHFFFAOYSA-N
+Methyl pentanoate,CCCC(=O)OCC,CCCC(=O)OCC,CCCC(=O)OCC,0,[],False,False,OBNCKNCVKJNDBV-UHFFFAOYSA-N
+Menadione,CC2=CC(=O)c1ccccc1C2=O ,CC1=CC(=O)c2ccccc2C1=O,CC1=CC(=O)c2ccccc2C1=O,0,[],False,False,MJVAVZPDRWSRRC-UHFFFAOYSA-N
+Phenanthrene,c1ccc2c(c1)ccc3ccccc32,c1ccc2c(c1)ccc1ccccc12,c1ccc2c(c1)ccc1ccccc12,0,[],False,False,YNPNZTXNASCQKK-UHFFFAOYSA-N
+"2,4-Dimethylpyridine",Cc1ccnc(C)c1,Cc1ccnc(C)c1,Cc1ccnc(C)c1,0,[],False,False,JYYNAJVZFGKDEQ-UHFFFAOYSA-N
+1-Nonanol,CCCCCCCCCO,CCCCCCCCCO,CCCCCCCCCO,0,[],False,False,ZWRUINPWMLAQRD-UHFFFAOYSA-N
+Dibromomethane,BrCBr,BrCBr,BrCBr,0,[],False,False,FJBFPHVGVWTDIP-UHFFFAOYSA-N
+Dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,8,"[(1, '?'), (3, '?'), (4, '?'), (13, '?'), (15, '?'), (17, '?'), (20, '?'), (22, '?')]",False,False,UREBDLICKHMUKA-UHFFFAOYSA-N
+"2,6-Dimethylnaphthalene ",Cc1ccc2cc(C)ccc2c1,Cc1ccc2cc(C)ccc2c1,Cc1ccc2cc(C)ccc2c1,0,[],False,False,YGYNBBAUIYTWBF-UHFFFAOYSA-N
+Butylate,CCSC(=O)N(CC(C)C)CC(C)C,CCSC(=O)N(CC(C)C)CC(C)C,CCSC(=O)N(CC(C)C)CC(C)C,0,[],False,False,BMTAFVWTTFSTOG-UHFFFAOYSA-N
+nitroglycerin,O=N(=O)OCC(CON(=O)=O)ON(=O)=O ,O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],0,[],False,False,SNIOPGDIGTZGOP-UHFFFAOYSA-N
+m-Nitroaniline,Nc1cccc(c1)N(=O)=O,Nc1cccc([N+](=O)[O-])c1,Nc1cccc([N+](=O)[O-])c1,0,[],False,False,XJCVRTZCHMZPBD-UHFFFAOYSA-N
+1-Chlorobutane,CCCCCl,CCCCCl,CCCCCl,0,[],False,False,VFWCMGCRMGJXDK-UHFFFAOYSA-N
+triforine,ClC(Cl)(Cl)C(NC=O)N1C=CN(C=C1)C(NC=O)C(Cl)(Cl)Cl ,O=CNC(N1C=CN(C(NC=O)C(Cl)(Cl)Cl)C=C1)C(Cl)(Cl)Cl,O=CNC(N1C=CN(C(NC=O)C(Cl)(Cl)Cl)C=C1)C(Cl)(Cl)Cl,2,"[(4, '?'), (14, '?')]",False,False,XEOXEBNPBKUGJH-UHFFFAOYSA-N
+Fluridone,Cn2cc(c1ccccc1)c(=O)c(c2)c3cccc(c3)C(F)(F)F,Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,0,[],False,False,YWBVHLJPRPCRSD-UHFFFAOYSA-N
+6-aminochrysene,Nc3cc2c1ccccc1ccc2c4ccccc34 ,Nc1cc2c3ccccc3ccc2c2ccccc12,Nc1cc2c3ccccc3ccc2c2ccccc12,0,[],False,False,KIVUHCNVDWYUNP-UHFFFAOYSA-N
+Estrone,CC12CCC3C(CCc4cc(O)ccc34)C2CCC1=O,CC12CCC3c4ccc(O)cc4CCC3C1CCC2=O,CC12CCC3c4ccc(O)cc4CCC3C1CCC2=O,4,"[(1, '?'), (4, '?'), (5, '?'), (15, '?')]",False,False,DNXHEGUUPJUMQT-UHFFFAOYSA-N
+RTI 17,CCN2c1ccccc1N(C)C(=S)c3cccnc23 ,CCN1c2ccccc2N(C)C(=S)c2cccnc21,CCN1c2ccccc2N(C)C(=S)c2cccnc21,0,[],False,False,ZSLBEMKAJDJVND-UHFFFAOYSA-N
+"1,2-Propylene oxide",CC1CO1,CC1CO1,CC1CO1,1,"[(1, '?')]",False,False,GOOHAUXETOMSMM-UHFFFAOYSA-N
+Nitrazepam,O=C3CN=C(c1ccccc1)c2cc(ccc2N3)N(=O)=O,O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1,O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1,0,[],False,False,KJONHKAYOJNZEC-UHFFFAOYSA-N
+"1,3-diethylthiourea",CCNC(=S)NCC,CCNC(=S)NCC,CCNC(=S)NCC,0,[],False,False,FLVIGYVXZHLUHP-UHFFFAOYSA-N
+"2,3,5-Trichlorophenol",Oc1cc(Cl)cc(Cl)c1Cl,Oc1cc(Cl)cc(Cl)c1Cl,Oc1cc(Cl)cc(Cl)c1Cl,0,[],False,False,WWGQHTJIFOQAOC-UHFFFAOYSA-N
+Propyl propanoate,CCCCC(=O)OC,CCCCC(=O)OC,CCCCC(=O)OC,0,[],False,False,HNBDRPTVWVGKBR-UHFFFAOYSA-N
+Aniline ,Nc1ccccc1,Nc1ccccc1,Nc1ccccc1,0,[],False,False,PAYRUJLWNCNPSJ-UHFFFAOYSA-N
+"1,5-Dimethlnapthalene",Cc1cccc2c(C)cccc12,Cc1cccc2c(C)cccc12,Cc1cccc2c(C)cccc12,0,[],False,False,SDDBCEWUYXVGCQ-UHFFFAOYSA-N
+hydrochlorothiazide,NS(=O)(=O)c2cc1c(NCNS1(=O)=O)cc2Cl ,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,0,[],False,False,JZUFKLXOESDKRF-UHFFFAOYSA-N
+Acenapthylene,C1=Cc2cccc3cccc1c23,C1=Cc2cccc3cccc1c23,C1=Cc2cccc3cccc1c23,0,[],False,False,HXGDTGSAIMULJN-UHFFFAOYSA-N
+Ethyl butyrate,CCCCCOC(=O)CC,CCCCCOC(=O)CC,CCCCCOC(=O)CC,0,[],False,False,TWSRVQVEYJNFKQ-UHFFFAOYSA-N
+Atratone,CCNc1nc(NC(C)C)nc(OC)n1,CCNc1nc(NC(C)C)nc(OC)n1,CCNc1nc(NC(C)C)nc(OC)n1,0,[],False,False,PXWUKZGIHQRDHL-UHFFFAOYSA-N
+Benzo(a)pyrene,c1ccc2c(c1)cc3ccc4cccc5ccc2c3c45,c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,0,[],False,False,FMMWHPNWAFZXNH-UHFFFAOYSA-N
+Bromoethane,CCBr,CCBr,CCBr,0,[],False,False,RDHPKYGYEGBMSE-UHFFFAOYSA-N
+3-Hexyne,CCC#CCC,CCC#CCC,CCC#CCC,0,[],False,False,DQQNMIPXXNPGCV-UHFFFAOYSA-N
+Digitoxin,CC1OC(CC(O)C1O)OC2C(O)CC(OC2C)OC8C(O)CC(OC7CCC3(C)C(CCC4C3CCC5(C)C(CCC45O)C6=CC(=O)OC6)C7)OC8C ,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CCC5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CCC5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,20,"[(1, '?'), (3, '?'), (5, '?'), (7, '?'), (10, '?'), (11, '?'), (14, '?'), (16, '?'), (19, '?'), (20, '?'), (23, '?'), (25, '?'), (28, '?'), (30, '?'), (33, '?'), (34, '?'), (37, '?'), (39, '?'), (42, '?'), (52, '?')]",False,False,WDJUZGPOPHTGOT-UHFFFAOYSA-N
+2-Methyl-1-Butene,CCC(=C)C,C=C(C)CC,C=C(C)CC,0,[],False,False,MHNNAWXXUZQSNM-UHFFFAOYSA-N
+8-quinolinol,Oc1cccc2cccnc12 ,Oc1cccc2cccnc12,Oc1cccc2cccnc12,0,[],False,False,MCJGNVYPOGVAJF-UHFFFAOYSA-N
+"1,2,3,4-Tetrahydronapthalene",C1CCc2ccccc2C1,c1ccc2c(c1)CCCC2,c1ccc2c(c1)CCCC2,0,[],False,False,CXWXQJXEFPUFDZ-UHFFFAOYSA-N
+phenolphthalein,Oc1ccc(cc1)C2(OC(=O)c3ccccc23)c4ccc(O)cc4 ,O=C1OC(c2ccc(O)cc2)(c2ccc(O)cc2)c2ccccc21,O=C1OC(c2ccc(O)cc2)(c2ccc(O)cc2)c2ccccc21,0,[],False,False,KJFMBFZCATUALV-UHFFFAOYSA-N
+"1,3,5-Tribromobenzene",Brc1cc(Br)cc(Br)c1,Brc1cc(Br)cc(Br)c1,Brc1cc(Br)cc(Br)c1,0,[],False,False,YWDUZLFWHVQCHY-UHFFFAOYSA-N
+Ronnel,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,0,[],False,False,JHJOOSLFWRRSGU-UHFFFAOYSA-N
+methylthiouracil,Cc1cc(=O)[nH]c(=S)[nH]1,Cc1cc(=O)[nH]c(=S)[nH]1,Cc1cc(=O)[nH]c(=S)[nH]1,0,[],False,False,HWGBHCRJGXAGEU-UHFFFAOYSA-N
+Eugenol,COc1cc(CC=C)ccc1O,C=CCc1ccc(O)c(OC)c1,C=CCc1ccc(O)c(OC)c1,0,[],False,False,RRAFCDWBNXTKKO-UHFFFAOYSA-N
+5-Allyl-5-isopropylbarbital,O=C1NC(=O)NC(=O)C1(C(C)C)CC=C,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,UORJNBVJVRLXMQ-UHFFFAOYSA-N
+Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34,c1cc2ccc3cccc4ccc(c1)c2c34,c1cc2ccc3cccc4ccc(c1)c2c34,0,[],False,False,BBEAQIROQSPTKN-UHFFFAOYSA-N
+"1,1-Diethoxyethane ",CCOC(C)OCC,CCOC(C)OCC,CCOC(C)OCC,0,[],False,False,DHKHKXVYLBGOIT-UHFFFAOYSA-N
+Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,CC1(C)CON(Cc2ccccc2Cl)C1=O,CC1(C)CON(Cc2ccccc2Cl)C1=O,0,[],False,False,KIEDNEWSYUYDSN-UHFFFAOYSA-N
+2-Butoxyethanol,CCCCOCCO,CCCCOCCO,CCCCOCCO,0,[],False,False,POAOYUHQDCAZBD-UHFFFAOYSA-N
+Quintozene,Clc1c(Cl)c(Cl)c(N(=O)=O)c(Cl)c1Cl,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,LKPLKUMXSAEKID-UHFFFAOYSA-N
+Androsterone,CC12CCC(O)CC1CCC3C2CCC4(C)C3CCC4=O,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,7,"[(1, '?'), (4, '?'), (7, '?'), (10, '?'), (11, '?'), (14, '?'), (16, '?')]",False,False,QGXBDMJGAMFCBF-UHFFFAOYSA-N
+Flurochloridone,FC(F)(F)c1cccc(c1)N2CC(CCl)C(Cl)C2=O,O=C1C(Cl)C(CCl)CN1c1cccc(C(F)(F)F)c1,O=C1C(Cl)C(CCl)CN1c1cccc(C(F)(F)F)c1,2,"[(12, '?'), (15, '?')]",False,False,OQZCSNDVOWYALR-UHFFFAOYSA-N
+Quinoline,c1ccc2ncccc2c1,c1ccc2ncccc2c1,c1ccc2ncccc2c1,0,[],False,False,SMWDFEZZVXVKRB-UHFFFAOYSA-N
+methyl gallate,COC(=O)c1cc(O)c(O)c(O)c1 ,COC(=O)c1cc(O)c(O)c(O)c1,COC(=O)c1cc(O)c(O)c(O)c1,0,[],False,False,FBSFWRHWHYMIOG-UHFFFAOYSA-N
+fluconazole,OC(Cn1cncn1)(Cn2cncn2)c3ccc(F)cc3F ,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,0,[],False,False,RFHAOTPXVQNOHP-UHFFFAOYSA-N
+Chlorzoxazone,Clc2ccc1oc(=O)[nH]c1c2,O=c1[nH]c2cc(Cl)ccc2o1,O=c1[nH]c2cc(Cl)ccc2o1,0,[],False,False,TZFWDZFKRBELIQ-UHFFFAOYSA-N
+"2,2',3,4,4',5',6-PCB",Clc1ccc(c(Cl)c1)c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl,Clc1ccc(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,Clc1ccc(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,0,[],False,False,DJEUXBQAKBLKPO-UHFFFAOYSA-N
+alloxan,O=C1NC(=O)C(=O)C(=O)N1 ,O=C1NC(=O)C(=O)C(=O)N1,O=C1NC(=O)C(=O)C(=O)N1,0,[],False,False,HIMXGTXNXJYFGB-UHFFFAOYSA-N
+"1,3-Dichloropropane",ClCCCCl,ClCCCCl,ClCCCCl,0,[],False,False,YHRUOJUYPBUZOS-UHFFFAOYSA-N
+m-Fluorobromobenzene,Fc1cccc(Br)c1,Fc1cccc(Br)c1,Fc1cccc(Br)c1,0,[],False,False,QDFKKJYEIFBEFC-UHFFFAOYSA-N
+p-Chlorobromobenzene,Clc1ccc(Br)cc1,Clc1ccc(Br)cc1,Clc1ccc(Br)cc1,0,[],False,False,NHDODQWIKUYWMW-UHFFFAOYSA-N
+"2,3-Dimethylbutane",CC(C)C(C)C,CC(C)C(C)C,CC(C)C(C)C,0,[],False,False,ZFFMLCVRJBZUDZ-UHFFFAOYSA-N
+1-Butene,CCC=C,C=CCC,C=CCC,0,[],False,False,VXNZUUAINFGPBY-UHFFFAOYSA-N
+"2,2',3,4,5,5'-PCB",Clc1ccc(Cl)c(c1)c2cc(Cl)c(Cl)c(Cl)c2Cl,Clc1ccc(Cl)c(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c1,Clc1ccc(Cl)c(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c1,0,[],False,False,UCLKLGIYGBLTSM-UHFFFAOYSA-N
+cytosine,Nc1cc[nH]c(=O)n1 ,Nc1cc[nH]c(=O)n1,Nc1cc[nH]c(=O)n1,0,[],False,False,OPTASPLRGRRNAP-UHFFFAOYSA-N
+"1,1,2-Trichlorotrifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,FC(F)(Cl)C(F)(Cl)Cl,FC(F)(Cl)C(F)(Cl)Cl,0,[],False,False,AJDIZQLSFPQPEY-UHFFFAOYSA-N
+Propionitrile,CCC#N,CCC#N,CCC#N,0,[],False,False,FVSKHRXBFJPNKK-UHFFFAOYSA-N
+"O,P'-DDD",ClC(Cl)C(c1ccc(Cl)cc1)c2ccccc2Cl ,Clc1ccc(C(c2ccccc2Cl)C(Cl)Cl)cc1,Clc1ccc(C(c2ccccc2Cl)C(Cl)Cl)cc1,1,"[(3, '?')]",False,False,JWBOIMRXGHLCPP-UHFFFAOYSA-N
+o-Nitroanisole,COc1ccccc1N(=O)=O,COc1ccccc1[N+](=O)[O-],COc1ccccc1[N+](=O)[O-],0,[],False,False,CFBYEGUGFPZCNF-UHFFFAOYSA-N
+Prasterone,CC34CCC1C(CC=C2CC(O)CCC12C)C3CCC4=O,CC12CCC3C(CC=C4CC(O)CCC43C)C1CCC2=O,CC12CCC3C(CC=C4CC(O)CCC43C)C1CCC2=O,6,"[(1, '?'), (4, '?'), (5, '?'), (10, '?'), (14, '?'), (16, '?')]",False,False,FMGSKLZLMKYGDP-UHFFFAOYSA-N
+Procymidone,CC12CC2(C)C(=O)N(C1=O)c3cc(Cl)cc(Cl)c3,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,2,"[(1, '?'), (3, '?')]",False,False,QXJKBPAVAHBARF-UHFFFAOYSA-N
+Benzo[ghi]perylene,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,0,[],False,False,GYFAGKUZYNFMBN-UHFFFAOYSA-N
+Dinoseb,CCC(C)c1cc(cc(N(=O)=O)c1O)N(=O)=O ,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,1,"[(2, '?')]",False,False,OWZPCEFYPSAJFR-UHFFFAOYSA-N
+meconin,c1c(OC)c(OC)C2C(=O)OCC2c1,COC1=C(OC)C2C(=O)OCC2C=C1,COC1=C(OC)C2C(=O)OCC2C=C1,2,"[(7, '?'), (12, '?')]",False,False,TVDYTVXARUOWKL-UHFFFAOYSA-N
+Glycerol,OCC(O)CO,OCC(O)CO,OCC(O)CO,0,[],False,False,PEDCQBHIVMGVHV-UHFFFAOYSA-N
+Guaiacol,COc1ccccc1O ,COc1ccccc1O,COc1ccccc1O,0,[],False,False,LHGVFZTZFXWLCP-UHFFFAOYSA-N
+chlorpyrifos,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl ,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,0,[],False,False,SBPBAQFWLVIOKP-UHFFFAOYSA-N
+9-Methylanthracene,Cc1c2ccccc2cc3ccccc13,Cc1c2ccccc2cc2ccccc12,Cc1c2ccccc2cc2ccccc12,0,[],False,False,CPGPAVAKSZHMBP-UHFFFAOYSA-N
+Antipyrene,Cc1cc(=O)n(c2ccccc2)n1C,Cc1cc(=O)n(-c2ccccc2)n1C,Cc1cc(=O)n(-c2ccccc2)n1C,0,[],False,False,VEQOALNAAJBPNY-UHFFFAOYSA-N
+Methyl butyl ether ,CCCCOC,CCCCOC,CCCCOC,0,[],False,False,CXBDYQVECUFKRK-UHFFFAOYSA-N
+7-methylpteridine,Cc2cnc1cncnc1n2,Cc1cnc2cncnc2n1,Cc1cnc2cncnc2n1,0,[],False,False,KOCYTWBTXZOUFS-UHFFFAOYSA-N
+simazine,CCNc1nc(Cl)nc(NCC)n1 ,CCNc1nc(Cl)nc(NCC)n1,CCNc1nc(Cl)nc(NCC)n1,0,[],False,False,ODCWYMIRDDJXKW-UHFFFAOYSA-N
+"N,N-Dimethylacetamide",CN(C)C(=O)C,CC(=O)N(C)C,CC(=O)N(C)C,0,[],False,False,FXHOOIRPVKKKFG-UHFFFAOYSA-N
+Simetryn,CSc1nc(nc(n1)N(C)C)N(C)C,CSc1nc(N(C)C)nc(N(C)C)n1,CSc1nc(N(C)C)nc(N(C)C)n1,0,[],False,False,PRLMFHYBTOQSLN-UHFFFAOYSA-N
+Ethylene,C=C,C=C,C=C,0,[],False,False,VGGSQFUCUMXWEO-UHFFFAOYSA-N
+"3,3-Dimethyl-1-butanol",CC(C)(C)CCO,CC(C)(C)CCO,CC(C)(C)CCO,0,[],False,False,DUXCSEISVMREAX-UHFFFAOYSA-N
+5-Allyl-5-ethylbarbital,O=C1NC(=O)NC(=O)C1(CC)CC=C,C=CCC1(CC)C(=O)NC(=O)NC1=O,C=CCC1(CC)C(=O)NC(=O)NC1=O,0,[],False,False,QPADNTZLUBYNEN-UHFFFAOYSA-N
+"2,3,4-Trichlorophenol",Oc1ccc(Cl)c(Cl)c1Cl,Oc1ccc(Cl)c(Cl)c1Cl,Oc1ccc(Cl)c(Cl)c1Cl,0,[],False,False,HSQFVBWFPBKHEB-UHFFFAOYSA-N
+Anisole,COc1ccccc1,COc1ccccc1,COc1ccccc1,0,[],False,False,RDOXTESZEPMUJZ-UHFFFAOYSA-N
+chloropropylate,c1ccc(Cl)cc1C(c2ccc(Cl)cc2)(O)C(=O)OC(C)C,CC(C)OC(=O)C(O)(c1ccc(Cl)cc1)c1cccc(Cl)c1,CC(C)OC(=O)C(O)(c1ccc(Cl)cc1)c1cccc(Cl)c1,1,"[(7, '?')]",False,False,XCKRRIQXHFBKKB-UHFFFAOYSA-N
+aldosterone,CC13CCC(=O)C=C1CCC4C2CCC(C(=O)CO)C2(CC(O)C34)C=O ,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12,7,"[(1, '?'), (10, '?'), (11, '?'), (14, '?'), (19, '?'), (21, '?'), (23, '?')]",False,False,PQSUYGKTWSAVDQ-UHFFFAOYSA-N
+Difenoxuron,COc2ccc(Oc1ccc(NC(=O)N(C)C)cc1)cc2,COc1ccc(Oc2ccc(NC(=O)N(C)C)cc2)cc1,COc1ccc(Oc2ccc(NC(=O)N(C)C)cc2)cc1,0,[],False,False,AMVYOVYGIJXTQB-UHFFFAOYSA-N
+4-Ethyltoluene,CCc1ccc(C)cc1,CCc1ccc(C)cc1,CCc1ccc(C)cc1,0,[],False,False,JRLPEMVDPFPYPJ-UHFFFAOYSA-N
+Diisopropylsulfide,CC(C)SC(C)C,CC(C)SC(C)C,CC(C)SC(C)C,0,[],False,False,XYWDPYKBIRQXQS-UHFFFAOYSA-N
+"1,3-Dinitrobenzene",O=N(=O)c1cccc(c1)N(=O)=O,O=[N+]([O-])c1cccc([N+](=O)[O-])c1,O=[N+]([O-])c1cccc([N+](=O)[O-])c1,0,[],False,False,WDCYWAQPCXBPJA-UHFFFAOYSA-N
+Ethion,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,0,[],False,False,RIZMRRKBZQXFOY-UHFFFAOYSA-N
+probarbital,CCC1(C(C)C)C(=O)NC(=O)NC1=O ,CCC1(C(C)C)C(=O)NC(=O)NC1=O,CCC1(C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,HHLXJTDUHFBYAU-UHFFFAOYSA-N
+cortisone acetate,CC(=O)OCC(=O)C3(O)CCC4C2CCC1=CC(=O)CCC1(C)C2C(=O)CC34C ,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(=O)CC21C,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(=O)CC21C,6,"[(7, '?'), (11, '?'), (12, '?'), (21, '?'), (23, '?'), (27, '?')]",False,False,ITRJWOMZKQRYTA-UHFFFAOYSA-N
+Metronidazole,Cc1ncc(N(=O)=O)n1CCO,Cc1ncc([N+](=O)[O-])n1CCO,Cc1ncc([N+](=O)[O-])n1CCO,0,[],False,False,VAOCPAMSLUNLGC-UHFFFAOYSA-N
+p-Chloroaniline,Nc1ccc(Cl)cc1,Nc1ccc(Cl)cc1,Nc1ccc(Cl)cc1,0,[],False,False,QSNSCYSYFYORTR-UHFFFAOYSA-N
+"2,2-Dimethylpentanol",CCCC(C)(C)CO,CCCC(C)(C)CO,CCCC(C)(C)CO,0,[],False,False,QTOMCRXZFDHJOL-UHFFFAOYSA-N
+Furane,c1ccoc1,c1ccoc1,c1ccoc1,0,[],False,False,YLQBMQCUIZJEEH-UHFFFAOYSA-N
+Methoproptryne,COCCCNc1nc(NC(C)C)nc(SC)n1,COCCCNc1nc(NC(C)C)nc(SC)n1,COCCCNc1nc(NC(C)C)nc(SC)n1,0,[],False,False,DDUIUBPJPOKOMV-UHFFFAOYSA-N
+Norea,CN(C)C(=O)NC1CC2CC1C3CCCC23,CN(C)C(=O)NC1CC2CC1C1CCCC21,CN(C)C(=O)NC1CC2CC1C1CCCC21,5,"[(6, '?'), (8, '?'), (10, '?'), (11, '?'), (15, '?')]",False,False,YGLMVCVJLXREAK-UHFFFAOYSA-N
+t-Butylbenzene ,CC(C)(C)c1ccccc1,CC(C)(C)c1ccccc1,CC(C)(C)c1ccccc1,0,[],False,False,YTZKOQUCBOVLHL-UHFFFAOYSA-N
+kebuzone,CC(=O)CCC1C(=O)N(N(C1=O)c2ccccc2)c3ccccc3,CC(=O)CCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,CC(=O)CCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,0,[],False,False,LGYTZKPVOAIUKX-UHFFFAOYSA-N
+prednisolone acetate,CC(=O)OCC(=O)C3(O)CCC4C2CCC1=CC(=O)C=CC1(C)C2C(O)CC34C ,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(O)CC21C,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(O)CC21C,7,"[(7, '?'), (11, '?'), (12, '?'), (21, '?'), (23, '?'), (24, '?'), (27, '?')]",False,False,LRJOMUJRLNCICJ-UHFFFAOYSA-N
+Methyl propyl ether ,CCCOC,CCCOC,CCCOC,0,[],False,False,VNKYTQGIUYNRMY-UHFFFAOYSA-N
+Isopropyl acetate,CC(C)OC(=O)C,CC(=O)OC(C)C,CC(=O)OC(C)C,0,[],False,False,JMMWKPVZQRWMSS-UHFFFAOYSA-N
+Bromobenzene,Brc1ccccc1,Brc1ccccc1,Brc1ccccc1,0,[],False,False,QARVLSVVCXYDNA-UHFFFAOYSA-N
+Ethyl-p-hydroxybenzoate ,CCOC(=O)c1ccc(O)cc1,CCOC(=O)c1ccc(O)cc1,CCOC(=O)c1ccc(O)cc1,0,[],False,False,NUVBSKCKDOMJSU-UHFFFAOYSA-N
+3-Butanoyloxymethylphenytoin,O=C1N(COC(=O)CCC)C(=O)C(N1)(c2ccccc2)c3ccccc3,CCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,CCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,0,[],False,False,UPQWMVAELITTGQ-UHFFFAOYSA-N
+testosterone propionate,CCC(=O)OC3CCC4C2CCC1=CC(=O)CCC1(C)C2CCC34C ,CCC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,CCC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,6,"[(5, '?'), (8, '?'), (9, '?'), (18, '?'), (20, '?'), (23, '?')]",False,False,PDMMFKSKQVNJMI-UHFFFAOYSA-N
+Coronene,c1cc2ccc3ccc4ccc5ccc6ccc1c7c2c3c4c5c67,c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,0,[],False,False,VPUGDVKSAQVFFS-UHFFFAOYSA-N
+allopurinol,O=c1[nH]cnc2[nH]ncc12 ,O=c1[nH]cnc2[nH]ncc12,O=c1[nH]cnc2[nH]ncc12,0,[],False,False,OFCNXPDARWKPPY-UHFFFAOYSA-N
+Chloroethylene,ClC=C,C=CCl,C=CCl,0,[],False,False,BZHJMEDXRYGGRV-UHFFFAOYSA-N
+diphenamid,CN(C)C(=O)C(c1ccccc1)c2ccccc2 ,CN(C)C(=O)C(c1ccccc1)c1ccccc1,CN(C)C(=O)C(c1ccccc1)c1ccccc1,0,[],False,False,QAHFOPIILNICLA-UHFFFAOYSA-N
+Tetrabromomethane,BrC(Br)(Br)Br,BrC(Br)(Br)Br,BrC(Br)(Br)Br,0,[],False,False,HJUGFYREWKUQJT-UHFFFAOYSA-N
+RTI 22,CCN2c1cc(N(C)C)cc(C)c1NC(=O)c3cccnc23 ,CCN1c2cc(N(C)C)cc(C)c2NC(=O)c2cccnc21,CCN1c2cc(N(C)C)cc(C)c2NC(=O)c2cccnc21,0,[],False,False,ZLVJUFHIMOUPMS-UHFFFAOYSA-N
+phthalimide,O=C1NC(=O)c2ccccc12 ,O=C1NC(=O)c2ccccc21,O=C1NC(=O)c2ccccc21,0,[],False,False,XKJCHHZQLQNZHY-UHFFFAOYSA-N
+Fenarimol,OC(c1ccc(Cl)cc1)(c2cncnc2)c3ccccc3Cl,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,1,"[(1, '?')]",False,False,NHOWDZOIZKMVAI-UHFFFAOYSA-N
+Methyl benzoate ,COC(=O)c1ccccc1,COC(=O)c1ccccc1,COC(=O)c1ccccc1,0,[],False,False,QPJVMBTYPHYUOC-UHFFFAOYSA-N
+1-methyluracil,Cn1ccc(=O)[nH]c1=O,Cn1ccc(=O)[nH]c1=O,Cn1ccc(=O)[nH]c1=O,0,[],False,False,XBCXJKGHPABGSD-UHFFFAOYSA-N
+oxyphenbutazone,CCCCC1C(=O)N(N(C1=O)c2ccc(O)cc2)c3ccccc3 ,CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O,CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O,1,"[(4, '?')]",False,False,HFHZKZSRXITVMK-UHFFFAOYSA-N
+"2,2',3,5'-PCB",Clc1ccc(Cl)c(c1)c2cccc(Cl)c2Cl ,Clc1ccc(Cl)c(-c2cccc(Cl)c2Cl)c1,Clc1ccc(Cl)c(-c2cccc(Cl)c2Cl)c1,0,[],False,False,ALDJIKXAHSDLLB-UHFFFAOYSA-N
+Quinethazone,CCC2NC(=O)c1cc(c(Cl)cc1N2)S(N)(=O)=O,CCC1NC(=O)c2cc(S(N)(=O)=O)c(Cl)cc2N1,CCC1NC(=O)c2cc(S(N)(=O)=O)c(Cl)cc2N1,1,"[(2, '?')]",False,False,AGMMTXLNIQSRCG-UHFFFAOYSA-N
+Diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,0,[],False,False,XMTQQYYKAHVGBJ-UHFFFAOYSA-N
+Cyclopentene ,C1CC=CC1,C1=CCCC1,C1=CCCC1,0,[],False,False,LPIQUOYDBNQMRZ-UHFFFAOYSA-N
+alloxantin,C1(=O)NC(=O)NC(=O)C1(O)C2(O)C(=O)NC(=O)NC2(=O),O=C1NC(=O)C(O)(C2(O)C(=O)NC(=O)NC2=O)C(=O)N1,O=C1NC(=O)C(O)(C2(O)C(=O)NC(=O)NC2=O)C(=O)N1,0,[],False,False,IWDDXZKCDHOOSF-UHFFFAOYSA-N
+Nonane,CCCCCCCCC,CCCCCCCCC,CCCCCCCCC,0,[],False,False,BKIMMITUMNQMOS-UHFFFAOYSA-N
+2-Chlorophenol,Oc1ccccc1Cl,Oc1ccccc1Cl,Oc1ccccc1Cl,0,[],False,False,ISPYQTSUDJAMAB-UHFFFAOYSA-N
+5-Methylchrysene,c1cccc2c3c(C)cc4ccccc4c3ccc12,Cc1cc2ccccc2c2ccc3ccccc3c12,Cc1cc2ccccc2c2ccc3ccccc3c12,0,[],False,False,GOHBXWHNJHENRX-UHFFFAOYSA-N
+Phenetole,CCOc1ccccc1,CCOc1ccccc1,CCOc1ccccc1,0,[],False,False,DLRJIFUOBPOJNS-UHFFFAOYSA-N
+ethyl cinnamate,CCOC(=O)C=Cc1ccccc1,CCOC(=O)C=Cc1ccccc1,CCOC(=O)C=Cc1ccccc1,0,[],False,False,KBEBGUQPQBELIU-UHFFFAOYSA-N
+Terbacil,Cc1[nH]c(=O)n(c(=O)c1Cl)C(C)(C)C,Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,0,[],False,False,NBQCNZYJJMBDKY-UHFFFAOYSA-N
+Clonazepam,Clc1ccccc1C2=NCC(=O)Nc3ccc(cc23)N(=O)=O,O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1,O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1,0,[],False,False,DGBIGWXXNGSACT-UHFFFAOYSA-N
+p-Toluenesulfonamide ,Cc1ccc(cc1)S(=O)(=O)N,Cc1ccc(S(N)(=O)=O)cc1,Cc1ccc(S(N)(=O)=O)cc1,0,[],False,False,LMYRWZFENFIFIT-UHFFFAOYSA-N
+Chlorbufam,CC(OC(=O)Nc1cccc(Cl)c1)C#C,C#CC(C)OC(=O)Nc1cccc(Cl)c1,C#CC(C)OC(=O)Nc1cccc(Cl)c1,1,"[(1, '?')]",False,False,ULBXWWGWDPVHAO-UHFFFAOYSA-N
+2-Methylheptane,CCCCCC(C)C,CCCCCC(C)C,CCCCCC(C)C,0,[],False,False,JVSWJIKNEAIKJW-UHFFFAOYSA-N
+Cyhalothrin,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,3,"[(3, '?'), (11, '?'), (15, '?')]",False,False,ZXQYGBMAQZUVMI-UHFFFAOYSA-N
+Apazone,CCCC1C(=O)N3N(C1=O)c2cc(C)ccc2N=C3N(C)C ,CCCC1C(=O)N2C(N(C)C)=Nc3ccc(C)cc3N2C1=O,CCCC1C(=O)N2C(N(C)C)=Nc3ccc(C)cc3N2C1=O,1,"[(3, '?')]",False,False,MPHPHYZQRGLTBO-UHFFFAOYSA-N
+Diazepam,CN2C(=O)CN=C(c1ccccc1)c3cc(Cl)ccc23,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,0,[],False,False,AAOVKJBEBIDNHE-UHFFFAOYSA-N
+2-Methyl-3-pentanol,CCC(O)C(C)C,CCC(O)C(C)C,CCC(O)C(C)C,1,"[(2, '?')]",False,False,ISTJMQSHILQAEC-UHFFFAOYSA-N
+fensulfothion,CCOP(=S)(OCC)Oc1ccc(cc1)S(C)=O ,CCOP(=S)(OCC)Oc1ccc(S(C)=O)cc1,CCOP(=S)(OCC)Oc1ccc(S(C)=O)cc1,1,"[(15, '?')]",False,False,XDNBJTQLKCIJBV-UHFFFAOYSA-N
+borneol,CC1(C)C2CCC1(C)C(O)C2,CC1(C)C2CCC1(C)C(O)C2,CC1(C)C2CCC1(C)C(O)C2,3,"[(3, '?'), (6, '?'), (8, '?')]",False,False,DTGKSKDOIYIVQL-UHFFFAOYSA-N
+Testosterone,CC12CCC3C(CCC4=CC(=O)CCC34C)C2CCC1O,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(O)CCC12,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(O)CCC12,6,"[(1, '?'), (4, '?'), (5, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,MUMGGOZAMZWBJJ-UHFFFAOYSA-N
+Heptane,CCCCCCC,CCCCCCC,CCCCCCC,0,[],False,False,IMNFDUFMRHMDMM-UHFFFAOYSA-N
+1-Napthol,Oc1cccc2ccccc12,Oc1cccc2ccccc12,Oc1cccc2ccccc12,0,[],False,False,KJCVRFUGPWSIIH-UHFFFAOYSA-N
+"cis-1,2-Dimethylcyclohexane",C/C1CCCCC1\C,CC1CCCCC1C,CC1CCCCC1C,2,"[(1, '?'), (6, '?')]",True,False,KVZJLSYJROEPSQ-UHFFFAOYSA-N
+Trimazosin,COc2cc1c(N)nc(nc1c(OC)c2OC)N3CCN(CC3)C(=O)OCC(C)(C)O ,COc1cc2c(N)nc(N3CCN(C(=O)OCC(C)(C)O)CC3)nc2c(OC)c1OC,COc1cc2c(N)nc(N3CCN(C(=O)OCC(C)(C)O)CC3)nc2c(OC)c1OC,0,[],False,False,YNZXWQJZEDLQEG-UHFFFAOYSA-N
+Cholanthrene,C1Cc2c3c1cccc3cc4c2ccc5ccccc54,c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,0,[],False,False,KVFJBIQWENJTDM-UHFFFAOYSA-N
+Medrogestone,CC(=O)C3(C)CCC4C2C=C(C)C1=CC(=O)CCC1(C)C2CCC34C,CC(=O)C1(C)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,CC(=O)C1(C)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,6,"[(3, '?'), (7, '?'), (8, '?'), (18, '?'), (20, '?'), (23, '?')]",False,False,HCFSGRMEEXUOSS-UHFFFAOYSA-N
+2-Heptanone,CCCCCC(=O)C,CCCCCC(C)=O,CCCCCC(C)=O,0,[],False,False,CATSNJVOTSVZJV-UHFFFAOYSA-N
+Acephate,COP(=O)(NC(C)=O)SC ,COP(=O)(NC(C)=O)SC,COP(=O)(NC(C)=O)SC,1,"[(2, '?')]",False,False,YASYVMFAVPKPKE-UHFFFAOYSA-N
+DEF,CCCCSP(=O)(SCCCC)SCCCC,CCCCSP(=O)(SCCCC)SCCCC,CCCCSP(=O)(SCCCC)SCCCC,0,[],False,False,ZOKXUAHZSKEQSS-UHFFFAOYSA-N
+phthalamide,c1cC2C(=O)NC(=O)C2cc1,O=C1NC(=O)C2C=CC=CC12,O=C1NC(=O)C2C=CC=CC12,2,"[(2, '?'), (8, '?')]",False,False,RDHHZPRHIKNBBI-UHFFFAOYSA-N
+Trichlomethiazide,NS(=O)(=O)c2cc1c(NC(NS1(=O)=O)C(Cl)Cl)cc2Cl ,NS(=O)(=O)c1cc2c(cc1Cl)NC(C(Cl)Cl)NS2(=O)=O,NS(=O)(=O)c1cc2c(cc1Cl)NC(C(Cl)Cl)NS2(=O)=O,1,"[(9, '?')]",False,False,LMJSLTNSBFUCMU-UHFFFAOYSA-N
+2-Methy-2-Butene,CC=C(C)C,CC=C(C)C,CC=C(C)C,0,[],False,False,BKOOMYPCSUNDGP-UHFFFAOYSA-N
+"1,2,4-Trimethylbenzene",Cc1ccc(C)c(C)c1,Cc1ccc(C)c(C)c1,Cc1ccc(C)c(C)c1,0,[],False,False,GWHJZXXIDMPWGX-UHFFFAOYSA-N
+"2,4,5-Trichlorophenol ",Oc1cc(Cl)c(Cl)cc1Cl,Oc1cc(Cl)c(Cl)cc1Cl,Oc1cc(Cl)c(Cl)cc1Cl,0,[],False,False,LHJGJYXLEPZJPM-UHFFFAOYSA-N
+phenanthridine,c1ccc2c(c1)cnc3ccccc23 ,c1ccc2c(c1)cnc1ccccc12,c1ccc2c(c1)cnc1ccccc12,0,[],False,False,RDOWQLZANAYVLL-UHFFFAOYSA-N
+3-Methyl-3-hexanol,CCCC(C)(O)CC,CCCC(C)(O)CC,CCCC(C)(O)CC,1,"[(3, '?')]",False,False,KYWJZCSJMOILIZ-UHFFFAOYSA-N
+Octane,CCCCCCCC,CCCCCCCC,CCCCCCCC,0,[],False,False,TVMXDCGIABBOFY-UHFFFAOYSA-N
+Anthracene,c1ccc2cc3ccccc3cc2c1,c1ccc2cc3ccccc3cc2c1,c1ccc2cc3ccccc3cc2c1,0,[],False,False,MWPLVEDNUUSJAV-UHFFFAOYSA-N
+Phenylhydrazine,NNc1ccccc1,NNc1ccccc1,NNc1ccccc1,0,[],False,False,HKOOXMFOFWEVGF-UHFFFAOYSA-N
+Propionaldehyde,CCC=O,CCC=O,CCC=O,0,[],False,False,NBBJYMSMWIIQGU-UHFFFAOYSA-N
+Cyclooctane,C1CCCCCCC1,C1CCCCCCC1,C1CCCCCCC1,0,[],False,False,WJTCGQSWYFHTAC-UHFFFAOYSA-N
+"5,5-Diallylbarbital",O=C1NC(=O)NC(=O)C1(CC=C)CC=C,C=CCC1(CC=C)C(=O)NC(=O)NC1=O,C=CCC1(CC=C)C(=O)NC(=O)NC1=O,0,[],False,False,FDQGNLOWMMVRQL-UHFFFAOYSA-N
+Trichloromethane,ClC(Cl)Cl,ClC(Cl)Cl,ClC(Cl)Cl,0,[],False,False,HEDRZPFGACZZDS-UHFFFAOYSA-N
+thiouracil,Sc1nccc(=O)[nH]1 ,O=c1ccnc(S)[nH]1,O=c1ccnc(S)[nH]1,0,[],False,False,ZEMGGZBWXRYJHK-UHFFFAOYSA-N
+Pencycuron,Clc1ccc(CN(C2CCCC2)C(=O)Nc3ccccc3)cc1,O=C(Nc1ccccc1)N(Cc1ccc(Cl)cc1)C1CCCC1,O=C(Nc1ccccc1)N(Cc1ccc(Cl)cc1)C1CCCC1,0,[],False,False,OGYFATSSENRIKG-UHFFFAOYSA-N
+1-Methylcyclohexene ,CC1=CCCCC1,CC1=CCCCC1,CC1=CCCCC1,0,[],False,False,CTMHWPIWNRWQEG-UHFFFAOYSA-N
+2-Ethylhexanal,CCCCC(CC)C=O,CCCCC(C=O)CC,CCCCC(C=O)CC,1,"[(4, '?')]",False,False,LGYNIFWIKSEESD-UHFFFAOYSA-N
+Khellin,COc2c1occc1c(OC)c3c(=O)cc(C)oc23 ,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,0,[],False,False,HSMPDPBYAYSOBC-UHFFFAOYSA-N
+5-Ethyl-5-(3-methylbutyl)barbital,O=C1NC(=O)NC(=O)C1(CC)CCC(C)C,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,VIROVYVQCGLCII-UHFFFAOYSA-N
+Benzo(j)fluoranthene,c1ccc2c3c(ccc2c1)c4cccc5cccc3c45,c1ccc2c3c(ccc2c1)-c1cccc2cccc-3c12,c1ccc2c3c(ccc2c1)-c1cccc2cccc-3c12,0,[],False,False,KHNYNFUTFKJLDD-UHFFFAOYSA-N
+2-Ethylbutanal,CCC(CC)C=O,CCC(C=O)CC,CCC(C=O)CC,0,[],False,False,UNNGUFMVYQJGTD-UHFFFAOYSA-N
+Dipropyl ether,CCCOCCC,CCCOCCC,CCCOCCC,0,[],False,False,POLCUAVZOMRGSN-UHFFFAOYSA-N
+1-Tetradecanol,CCCCCCCCCCCCCCO,CCCCCCCCCCCCCCO,CCCCCCCCCCCCCCO,0,[],False,False,HLZKNKRTKFSKGZ-UHFFFAOYSA-N
+"2,3,6-Trichlorophenol",Oc1c(Cl)ccc(Cl)c1Cl,Oc1c(Cl)ccc(Cl)c1Cl,Oc1c(Cl)ccc(Cl)c1Cl,0,[],False,False,XGCHAIDDPMFRLJ-UHFFFAOYSA-N
+Urea,NC(=O)N,NC(N)=O,NC(N)=O,0,[],False,False,XSQUKJJJFZCRTK-UHFFFAOYSA-N
+1-Pentyne,CCCC#C,C#CCCC,C#CCCC,0,[],False,False,IBXNCJKFFQIKKY-UHFFFAOYSA-N
+"1,3-Dibromobenzene",Brc1cccc(Br)c1,Brc1cccc(Br)c1,Brc1cccc(Br)c1,0,[],False,False,JSRLURSZEMLAFO-UHFFFAOYSA-N
+1-Octadecanol,CCCCCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCCCCO,0,[],False,False,GLDOVTGHNKAZLK-UHFFFAOYSA-N
+Acetanilide,CC(=O)Nc1ccccc1,CC(=O)Nc1ccccc1,CC(=O)Nc1ccccc1,0,[],False,False,FZERHIULMFGESH-UHFFFAOYSA-N
+hematein,c1cc(O)c(O)c2OCC3(O)CC4=CC(=O)C(O)=CC4=C3c21,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,1,"[(9, '?')]",False,False,HLUCICHZHWJHLL-UHFFFAOYSA-N
+Isonazid,c1nccc(C(=O)NN)c1,NNC(=O)c1ccncc1,NNC(=O)c1ccncc1,0,[],False,False,QRXWMOHMRWLFEY-UHFFFAOYSA-N
+hydroxychlordene,OC1C=CC2C1C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl ,OC1C=CC2C1C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,OC1C=CC2C1C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,5,"[(1, '?'), (4, '?'), (5, '?'), (6, '?'), (11, '?')]",False,False,YQWCIPIEEBVRNY-UHFFFAOYSA-N
+Isopentyl formate,CC(C)CCOC=O,CC(C)CCOC=O,CC(C)CCOC=O,0,[],False,False,XKYICAQFSCFURC-UHFFFAOYSA-N
+Acetophenone,CC(=O)c1ccccc1,CC(=O)c1ccccc1,CC(=O)c1ccccc1,0,[],False,False,KWOLFJPFCHCOCG-UHFFFAOYSA-N
+biquinoline,c2ccc1nc(ccc1c2)c4ccc3ccccc3n4 ,c1ccc2nc(-c3ccc4ccccc4n3)ccc2c1,c1ccc2nc(-c3ccc4ccccc4n3)ccc2c1,0,[],False,False,WPTCSQBWLUUYDV-UHFFFAOYSA-N
+Triethyl phosphate,CCOP(=O)(OCC)OCC,CCOP(=O)(OCC)OCC,CCOP(=O)(OCC)OCC,0,[],False,False,DQWPFSLDHJDLRL-UHFFFAOYSA-N
+D-fenchone,CC2(C)C1CCC(C)(C1)C2=O,CC12CCC(C1)C(C)(C)C2=O,CC12CCC(C1)C(C)(C)C2=O,2,"[(3, '?'), (6, '?')]",False,False,LHXDLQBQYFFVNW-UHFFFAOYSA-N
+7-methoxypteridine,COc2cnc1cncnc1n2,COc1cnc2cncnc2n1,COc1cnc2cncnc2n1,0,[],False,False,NMUINCUJOZFODB-UHFFFAOYSA-N
+Chlordene,ClC2=C(Cl)C3(Cl)C1C=CCC1C2(Cl)C3(Cl)Cl ,ClC1=C(Cl)C2(Cl)C3CC=CC3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3CC=CC3C1(Cl)C2(Cl)Cl,4,"[(4, '?'), (6, '?'), (10, '?'), (11, '?')]",False,False,XCJXQCUJXDUNDN-UHFFFAOYSA-N
+2-Nitropropane,CC(C)N(=O)=O,CC(C)[N+](=O)[O-],CC(C)[N+](=O)[O-],0,[],False,False,FGLBSLMDCBOPQK-UHFFFAOYSA-N
+Carbazole,c1ccc2c(c1)[nH]c3ccccc32,c1ccc2c(c1)[nH]c1ccccc12,c1ccc2c(c1)[nH]c1ccccc12,0,[],False,False,UJOBWOGCFQCDNV-UHFFFAOYSA-N
+Erythritol,OCC(O)C(O)CO,OCC(O)C(O)CO,OCC(O)C(O)CO,2,"[(2, '?'), (4, '?')]",False,False,UNXHWFMMPAWVPI-UHFFFAOYSA-N
+Risocaine,CCCOC(=O)c1ccc(N)cc1,CCCOC(=O)c1ccc(N)cc1,CCCOC(=O)c1ccc(N)cc1,0,[],False,False,NBFQYHKHPBMJJV-UHFFFAOYSA-N
+Azodrin,CNC(=O)C=C(C)OP(=O)(OC)OC,CNC(=O)C=C(C)OP(=O)(OC)OC,CNC(=O)C=C(C)OP(=O)(OC)OC,0,[],False,False,KRTSDMXIXPKRQR-UHFFFAOYSA-N
+Succinimide,O=C1CCC(=O)N1,O=C1CCC(=O)N1,O=C1CCC(=O)N1,0,[],False,False,KZNICNPSHKQLFF-UHFFFAOYSA-N
+"2,3-Dimethylpentane",CCC(C)C(C)C,CCC(C)C(C)C,CCC(C)C(C)C,1,"[(2, '?')]",False,False,WGECXQBGLLYSFP-UHFFFAOYSA-N
+bupirimate,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C ,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C,0,[],False,False,DSKJPMWIHSOYEA-UHFFFAOYSA-N
+RTI 16,CCN2c1ncccc1N(C)C(=S)c3cccnc23 ,CCN1c2ncccc2C(=S)N(C)c2cccnc21,CCN1c2ncccc2C(=S)N(C)c2cccnc21,0,[],False,False,YNARWAUTTJJADX-UHFFFAOYSA-N
+RTI 9,O2c1ccccc1N(CC)C(=O)c3ccccc23 ,CCN1C(=O)c2ccccc2Oc2ccccc21,CCN1C(=O)c2ccccc2Oc2ccccc21,0,[],False,False,MRBRHCRUXKHKKI-UHFFFAOYSA-N
+Tetrahydropyran ,C1CCOCC1,C1CCOCC1,C1CCOCC1,0,[],False,False,DHXVGJBLRPWPCS-UHFFFAOYSA-N
+1-Heptyne,CCCCCC#C,C#CCCCCC,C#CCCCCC,0,[],False,False,YVXHZKKCZYLQOP-UHFFFAOYSA-N
+osthole,c1cc2ccc(OC)c(CC=C(C)(C))c2oc1=O ,COc1ccc2ccc(=O)oc2c1CC=C(C)C,COc1ccc2ccc(=O)oc2c1CC=C(C)C,0,[],False,False,MBRLOUHOWLUMFF-UHFFFAOYSA-N
+3-Methylcholanthrene,c1cc(C)cc2c1c3cc4cccc5CCc(c45)c3cc2,Cc1ccc2c(ccc3c4c5c(cccc5cc32)CC4)c1,Cc1ccc2c(ccc3c4c5c(cccc5cc32)CC4)c1,0,[],False,False,HVVINGXJHBOTJQ-UHFFFAOYSA-N
+Ethyl benzoate ,CCOC(=O)c1ccccc1,CCOC(=O)c1ccccc1,CCOC(=O)c1ccccc1,0,[],False,False,MTZQAGJQAFMTAQ-UHFFFAOYSA-N
+1-Chloro-2-methylpropane,ClCC(C)C,CC(C)CCl,CC(C)CCl,0,[],False,False,QTBFPMKWQKYFLR-UHFFFAOYSA-N
+Ethinyl estradiol,CC34CCC1C(CCc2cc(O)ccc12)C3CCC4(O)C#C ,C#CC1(O)CCC2C3CCc4cc(O)ccc4C3CCC21C,C#CC1(O)CCC2C3CCc4cc(O)ccc4C3CCC21C,5,"[(1, '?'), (4, '?'), (5, '?'), (15, '?'), (18, '?')]",False,False,BFPYWIDHMRZLRN-UHFFFAOYSA-N
+methyl laurate,CCCCCCCCCCCC(=O)OC,CCCCCCCCCCCC(=O)OC,CCCCCCCCCCCC(=O)OC,0,[],False,False,UQDUPQYQJKYHQI-UHFFFAOYSA-N
+Di-n-propylsulfide,CCCSCCC,CCCSCCC,CCCSCCC,0,[],False,False,ZERULLAPCVRMCO-UHFFFAOYSA-N
+Napthacene,c1ccc2cc3cc4ccccc4cc3cc2c1,c1ccc2cc3cc4ccccc4cc3cc2c1,c1ccc2cc3cc4ccccc4cc3cc2c1,0,[],False,False,IFLREYGFSNHWGE-UHFFFAOYSA-N
+1-Bromopentane,CCCCCBr,CCCCCBr,CCCCCBr,0,[],False,False,YZWKKMVJZFACSU-UHFFFAOYSA-N
+trans-2-Heptene ,CCCC/C=C/C,C/C=C/CCCC,CC=CCCCC,0,[],True,False,OTTZHAVKAVGASB-HWKANZROSA-N
+Metranidazole,Cc1ncc(N(=O)=O)n1CCO ,Cc1ncc([N+](=O)[O-])n1CCO,Cc1ncc([N+](=O)[O-])n1CCO,0,[],False,False,VAOCPAMSLUNLGC-UHFFFAOYSA-N
+Pentylcyclopentane,CCCCCC1CCCC1,CCCCCC1CCCC1,CCCCCC1CCCC1,0,[],False,False,HPQURZRDYMUHJI-UHFFFAOYSA-N
+"2,2',3,5,5',6-PCB",Clc1ccc(Cl)c(c1)c2c(Cl)c(Cl)cc(Cl)c2Cl ,Clc1ccc(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1,Clc1ccc(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1,0,[],False,False,UHCLFIWDCYOTOL-UHFFFAOYSA-N
+5-Ethyl-5-isopropylbarbituric acid,O=C1NC(=O)NC(=O)C1(CC)C(C)C,CCC1(C(C)C)C(=O)NC(=O)NC1=O,CCC1(C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,HHLXJTDUHFBYAU-UHFFFAOYSA-N
+"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,CC(Cl)(Cl)Cl,CC(Cl)(Cl)Cl,0,[],False,False,UOCLXMDMGBRAIB-UHFFFAOYSA-N
+Monolinuron,CON(C)C(=O)Nc1ccc(Cl)cc1,CON(C)C(=O)Nc1ccc(Cl)cc1,CON(C)C(=O)Nc1ccc(Cl)cc1,0,[],False,False,LKJPSUCKSLORMF-UHFFFAOYSA-N
+Cyclohexyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCC1)C(=O)N2,O=C1NC(=O)C2(CCCCC2)C(=O)N1,O=C1NC(=O)C2(CCCCC2)C(=O)N1,0,[],False,False,NBLIVIWUPTWDMD-UHFFFAOYSA-N
+dimetan,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1 ,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1,0,[],False,False,ITEQSCBLCCNACE-UHFFFAOYSA-N
+4-Bromotoluene,Cc1ccc(Br)cc1,Cc1ccc(Br)cc1,Cc1ccc(Br)cc1,0,[],False,False,ZBTMRBYMKUEVEU-UHFFFAOYSA-N
+Diethyl ether ,CCOCC,CCOCC,CCOCC,0,[],False,False,RTZKZFJDLAIYFH-UHFFFAOYSA-N
+Rovral,CC(C)NC(=O)N1CC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2,CC(C)NC(=O)N1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,CC(C)NC(=O)N1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,0,[],False,False,ONUFESLQCSAYKA-UHFFFAOYSA-N
+Benfluralin,CCCCN(CC)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0,[],False,False,SMDHCQAYESWHAE-UHFFFAOYSA-N
+"2,4,6-Trimethylphenol",Cc1cc(C)c(O)c(C)c1,Cc1cc(C)c(O)c(C)c1,Cc1cc(C)c(O)c(C)c1,0,[],False,False,BPRYUXCVCCNUFE-UHFFFAOYSA-N
+Benzene ,c1ccccc1,c1ccccc1,c1ccccc1,0,[],False,False,UHOVQNZJYSORNB-UHFFFAOYSA-N
+p-Chloroiodobenzene,Clc1ccc(I)cc1,Clc1ccc(I)cc1,Clc1ccc(I)cc1,0,[],False,False,GWQSENYKCGJTRI-UHFFFAOYSA-N
+Metoxuron,COc1ccc(NC(=O)N(C)C)cc1Cl,COc1ccc(NC(=O)N(C)C)cc1Cl,COc1ccc(NC(=O)N(C)C)cc1Cl,0,[],False,False,DSRNRYQBBJQVCW-UHFFFAOYSA-N
+propachlor,CC(C)N(C(=O)CCl)c1ccccc1 ,CC(C)N(C(=O)CCl)c1ccccc1,CC(C)N(C(=O)CCl)c1ccccc1,0,[],False,False,MFOUDYKPLGXPGO-UHFFFAOYSA-N
+Styrene,C=Cc1ccccc1,C=Cc1ccccc1,C=Cc1ccccc1,0,[],False,False,PPBRXRYQALVLMV-UHFFFAOYSA-N
+Dimethoxymethane,COCOC,COCOC,COCOC,0,[],False,False,NKDDWNXOKDWJAK-UHFFFAOYSA-N
+o-Xylene ,Cc1ccccc1C,Cc1ccccc1C,Cc1ccccc1C,0,[],False,False,CTQNGGLPUBDAKN-UHFFFAOYSA-N
+Butan-2-ol,CCC(C)O,CCC(C)O,CCC(C)O,1,"[(2, '?')]",False,False,BTANRVKWQNVYAZ-UHFFFAOYSA-N
+"1,4-Benzenediol",Oc1ccc(O)cc1,Oc1ccc(O)cc1,Oc1ccc(O)cc1,0,[],False,False,QIGBRXMKCJKVMJ-UHFFFAOYSA-N
+estriol,CC34CCC1C(CCc2cc(O)ccc12)C3CC(O)C4O ,CC12CCC3c4ccc(O)cc4CCC3C1CC(O)C2O,CC12CCC3c4ccc(O)cc4CCC3C1CC(O)C2O,6,"[(1, '?'), (4, '?'), (5, '?'), (15, '?'), (17, '?'), (19, '?')]",False,False,PROQIPRRNZUXQM-UHFFFAOYSA-N
+Benzo(b)fluorene,C1c2ccccc2c3cc4ccccc4cc13,c1ccc2c(c1)Cc1cc3ccccc3cc1-2,c1ccc2c(c1)Cc1cc3ccccc3cc1-2,0,[],False,False,HAPOJKSPCGLOOD-UHFFFAOYSA-N
+hydantoin,O=C1CNC(=O)N1 ,O=C1CNC(=O)N1,O=C1CNC(=O)N1,0,[],False,False,WJRBRSLFGCUECM-UHFFFAOYSA-N
+4-hexylresorcinol,c1(O)cc(O)ccc1CCCCCC,CCCCCCc1ccc(O)cc1O,CCCCCCc1ccc(O)cc1O,0,[],False,False,WFJIVOKAWHGMBH-UHFFFAOYSA-N
+allicin,C=CCS(=O)SCC=C,C=CCSS(=O)CC=C,C=CCSS(=O)CC=C,1,"[(3, '?')]",False,False,JDLKFOPOAOFWQN-UHFFFAOYSA-N
+Coumaphos,CCOP(=S)(OCC)Oc2ccc1oc(=O)c(Cl)c(C)c1c2,CCOP(=S)(OCC)Oc1ccc2oc(=O)c(Cl)c(C)c2c1,CCOP(=S)(OCC)Oc1ccc2oc(=O)c(Cl)c(C)c2c1,0,[],False,False,SJNIEBAPMPLYAB-UHFFFAOYSA-N
+"5,6-Dimethylchrysene",Cc1c(C)c2c3ccccc3ccc2c4ccccc14,Cc1c(C)c2c3ccccc3ccc2c2ccccc12,Cc1c(C)c2c3ccccc3ccc2c2ccccc12,0,[],False,False,SDOJHDGZFOGOFD-UHFFFAOYSA-N
+Betamethasone-17-valerate,CCCCC(=O)OC3(C(C)CC4C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC34C)C(=O)CO,CCCCC(=O)OC1(C(=O)CO)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,CCCCC(=O)OC1(C(=O)CO)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,8,"[(7, '?'), (8, '?'), (11, '?'), (12, '?'), (21, '?'), (23, '?'), (25, '?'), (28, '?')]",False,False,SNHRLVCMMWUAJD-UHFFFAOYSA-N
+uric acid,O=c2[nH]c(=O)c1[nH]c(=O)[nH]c1[nH]2 ,O=c1[nH]c(=O)c2[nH]c(=O)[nH]c2[nH]1,O=c1[nH]c(=O)c2[nH]c(=O)[nH]c2[nH]1,0,[],False,False,LEHOTFFKMJEONL-UHFFFAOYSA-N
+"2,3,4,6-Tetrachlorophenol",Oc1c(Cl)cc(Cl)c(Cl)c1Cl,Oc1c(Cl)cc(Cl)c(Cl)c1Cl,Oc1c(Cl)cc(Cl)c(Cl)c1Cl,0,[],False,False,VGVRPFIJEJYOFN-UHFFFAOYSA-N
+"1,3-Dichlorobenzene",Clc1cccc(Cl)c1,Clc1cccc(Cl)c1,Clc1cccc(Cl)c1,0,[],False,False,ZPQOPVIELGIULI-UHFFFAOYSA-N
+DDT,Clc1ccc(cc1)C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,0,[],False,False,YVGGHNCTFXOJCH-UHFFFAOYSA-N
+Isobutyl formate,CC(C)COC=O,CC(C)COC=O,CC(C)COC=O,0,[],False,False,AVMSWPWPYJVYKY-UHFFFAOYSA-N
+thioanisole,c1ccccc1SC,CSc1ccccc1,CSc1ccccc1,0,[],False,False,HNKJADCVZUBCPG-UHFFFAOYSA-N
+RTI 13,CCN2c1nc(C)cc(C(F)(F)F)c1NC(=O)c3cccnc23 ,CCN1c2ncccc2C(=O)Nc2c(C(F)(F)F)cc(C)nc21,CCN1c2ncccc2C(=O)Nc2c(C(F)(F)F)cc(C)nc21,0,[],False,False,KDDQDUIBYASSFC-UHFFFAOYSA-N
+Hexane ,CCCCCC,CCCCCC,CCCCCC,0,[],False,False,VLKZOEOYAKHREP-UHFFFAOYSA-N
+methyl nicotinate,COC(=O)c1cccnc1 ,COC(=O)c1cccnc1,COC(=O)c1cccnc1,0,[],False,False,YNBADRVTZLEFNH-UHFFFAOYSA-N
+Bendroflumethiazide,NS(=O)(=O)c3cc2c(NC(Cc1ccccc1)NS2(=O)=O)cc3C(F)(F)F,NS(=O)(=O)c1cc2c(cc1C(F)(F)F)NC(Cc1ccccc1)NS2(=O)=O,NS(=O)(=O)c1cc2c(cc1C(F)(F)F)NC(Cc1ccccc1)NS2(=O)=O,1,"[(9, '?')]",False,False,HDWIHXWEUNVBIY-UHFFFAOYSA-N
+"2,3,3',4,4',5-PCB",Clc1ccc(cc1Cl)c2cc(Cl)c(Cl)c(Cl)c2Cl ,Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)cc1Cl,Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)cc1Cl,0,[],False,False,LCXMEXLGMKFLQO-UHFFFAOYSA-N
+Vinclozolin,CC1(OC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2)C=C,C=CC1(C)OC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,C=CC1(C)OC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,1,"[(1, '?')]",False,False,FSCWZHGZWWDELK-UHFFFAOYSA-N
+Cyanazine,CCNc1nc(Cl)nc(NC(C)(C)C#N)n1,CCNc1nc(Cl)nc(NC(C)(C)C#N)n1,CCNc1nc(Cl)nc(NC(C)(C)C#N)n1,0,[],False,False,MZZBPDKVEFVLFF-UHFFFAOYSA-N
+Triphenylene,c1ccc2c(c1)c3ccccc3c4ccccc24,c1ccc2c(c1)c1ccccc1c1ccccc21,c1ccc2c(c1)c1ccccc1c1ccccc21,0,[],False,False,SLGBZMMZGDRARJ-UHFFFAOYSA-N
+Dienestrol,CC=C(C(=CC)c1ccc(O)cc1)c2ccc(O)cc2,CC=C(C(=CC)c1ccc(O)cc1)c1ccc(O)cc1,CC=C(C(=CC)c1ccc(O)cc1)c1ccc(O)cc1,0,[],False,False,NFDFQCUYFHCNBW-UHFFFAOYSA-N
+Di(2-ethylhexyl)-phthalate,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,2,"[(4, '?'), (21, '?')]",False,False,BJQHLKABXJIVAM-UHFFFAOYSA-N
+2-Ethyl pyridine,CCc1ccccn1,CCc1ccccn1,CCc1ccccn1,0,[],False,False,NRGGMCIBEHEAIL-UHFFFAOYSA-N
+Naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,1,"[(7, '?')]",False,False,BUYMVQAILCEWRR-UHFFFAOYSA-N
+Biphenyl,c1ccc(cc1)c2ccccc2,c1ccc(-c2ccccc2)cc1,c1ccc(-c2ccccc2)cc1,0,[],False,False,ZUOUZKKEUPVFJK-UHFFFAOYSA-N
+"2,2',4,4',6,6'-PCB",Clc1cc(Cl)c(c(Cl)c1)c2c(Cl)cc(Cl)cc2Cl ,Clc1cc(Cl)c(-c2c(Cl)cc(Cl)cc2Cl)c(Cl)c1,Clc1cc(Cl)c(-c2c(Cl)cc(Cl)cc2Cl)c(Cl)c1,0,[],False,False,ICOAEPDGFWLUTI-UHFFFAOYSA-N
+Altretamine,CN(C)c1nc(nc(n1)N(C)C)N(C)C,CN(C)c1nc(N(C)C)nc(N(C)C)n1,CN(C)c1nc(N(C)C)nc(N(C)C)n1,0,[],False,False,UUVWYPNAQBNQJQ-UHFFFAOYSA-N
+"2,4-Dimethyl-2-pentanol ",CC(C)CC(C)(C)O,CC(C)CC(C)(C)O,CC(C)CC(C)(C)O,0,[],False,False,FMLSQAUAAGVTJO-UHFFFAOYSA-N
+Cycloheptyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCCC1)C(=O)N2 ,O=C1NC(=O)C2(CCCCCC2)C(=O)N1,O=C1NC(=O)C2(CCCCCC2)C(=O)N1,0,[],False,False,RSWPVXFVQHCCCI-UHFFFAOYSA-N
+Fructose,OCC1OC(O)(CO)C(O)C1O,OCC1OC(O)(CO)C(O)C1O,OCC1OC(O)(CO)C(O)C1O,4,"[(2, '?'), (4, '?'), (8, '?'), (10, '?')]",False,False,RFSUNEUAIZKAJO-UHFFFAOYSA-N
+"3,5-Dimethylphenol",Cc1cc(C)cc(O)c1,Cc1cc(C)cc(O)c1,Cc1cc(C)cc(O)c1,0,[],False,False,TUAMRELNJMMDMT-UHFFFAOYSA-N
+Barban,ClCC#CCOC(=O)Nc1cccc(Cl)c1,O=C(Nc1cccc(Cl)c1)OCC#CCCl,O=C(Nc1cccc(Cl)c1)OCC#CCCl,0,[],False,False,MCOQHIWZJUDQIC-UHFFFAOYSA-N
+p-Chloroacetanilide,CC(=O)Nc1ccc(Cl)cc1,CC(=O)Nc1ccc(Cl)cc1,CC(=O)Nc1ccc(Cl)cc1,0,[],False,False,GGUOCFNAWIODMF-UHFFFAOYSA-N
+"2,2',3,4,5,5',6-PCB",Clc1ccc(Cl)c(c1)c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl,Clc1ccc(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c1,Clc1ccc(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c1,0,[],False,False,PYZHTHZEHQHHEN-UHFFFAOYSA-N
+"2,2-Dimethylbutane",CCC(C)(C)C,CCC(C)(C)C,CCC(C)(C)C,0,[],False,False,HNRMPXKDFBEGFZ-UHFFFAOYSA-N
+N-Methylaniline ,CNc1ccccc1,CNc1ccccc1,CNc1ccccc1,0,[],False,False,AFBPFSWMIHJQDM-UHFFFAOYSA-N
+"1,4-Pentadiene ",C=CCC=C,C=CCC=C,C=CCC=C,0,[],False,False,QYZLKGVUSQXAMU-UHFFFAOYSA-N
+Hydrocortisone 21-acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C,7,"[(7, '?'), (11, '?'), (12, '?'), (21, '?'), (23, '?'), (24, '?'), (27, '?')]",False,False,ALEXXDVDDISNDU-UHFFFAOYSA-N
+DNOC,Cc1cc(cc(N(=O)=O)c1O)N(=O)=O,Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,0,[],False,False,ZXVONLUNISGICL-UHFFFAOYSA-N
+Lorazepam,OC3N=C(c1ccccc1Cl)c2cc(Cl)ccc2NC3=O,O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O,O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O,1,"[(1, '?')]",False,False,DIWRORZWFLOCLC-UHFFFAOYSA-N
+3-Chlorophenol,Oc1cccc(Cl)c1,Oc1cccc(Cl)c1,Oc1cccc(Cl)c1,0,[],False,False,HORNXRXVQWOLPJ-UHFFFAOYSA-N
+m-Chlorobromobenzene,Clc1cccc(Br)c1,Clc1cccc(Br)c1,Clc1cccc(Br)c1,0,[],False,False,JRGGUPZKKTVKOV-UHFFFAOYSA-N
+chlorothiazide,NS(=O)(=O)c2cc1c(N=CNS1(=O)=O)cc2Cl ,NS(=O)(=O)c1cc2c(cc1Cl)N=CNS2(=O)=O,NS(=O)(=O)c1cc2c(cc1Cl)N=CNS2(=O)=O,0,[],False,False,JBMKAUGHUNFTOL-UHFFFAOYSA-N
+5-Methyl-5-ethylbarbituric acid,O=C1NC(=O)NC(=O)C1(C)CC,CCC1(C)C(=O)NC(=O)NC1=O,CCC1(C)C(=O)NC(=O)NC1=O,0,[],False,False,RCFRTWDBBMGLGK-UHFFFAOYSA-N
+2-Phenoxyethanol,OCCOc1ccccc1,OCCOc1ccccc1,OCCOc1ccccc1,0,[],False,False,QCDWFXQBSFUVSP-UHFFFAOYSA-N
+Diphenylmethane,C(c1ccccc1)c2ccccc2,c1ccc(Cc2ccccc2)cc1,c1ccc(Cc2ccccc2)cc1,0,[],False,False,CZZYITDELCSZES-UHFFFAOYSA-N
+3-Octanol,CCCCCC(O)CC,CCCCCC(O)CC,CCCCCC(O)CC,1,"[(5, '?')]",False,False,NMRPBPVERJPACX-UHFFFAOYSA-N
+Flumetralin,CCN(Cc1c(F)cccc1Cl)c2c(cc(cc2N(=O)=O)C(F)(F)F)N(=O)=O,CCN(Cc1c(F)cccc1Cl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],CCN(Cc1c(F)cccc1Cl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0,[],False,False,PWNAWOCHVWERAR-UHFFFAOYSA-N
+Propazine,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,0,[],False,False,WJNRPILHGGKWCK-UHFFFAOYSA-N
+2-Methylpentanol,CCCC(C)CO,CCCC(C)CO,CCCC(C)CO,1,"[(3, '?')]",False,False,PFNHSEQQEPMLNI-UHFFFAOYSA-N
+2-Methyl-2-hexanol,CCCCC(C)(C)O,CCCCC(C)(C)O,CCCCC(C)(C)O,0,[],False,False,KRIMXCDMVRMCTC-UHFFFAOYSA-N
+Ethylbenzene,CCc1ccccc1,CCc1ccccc1,CCc1ccccc1,0,[],False,False,YNQLUTRBYVCPMQ-UHFFFAOYSA-N
+5-(3-Methyl-2-butenyl)-5-ethylbarbital,O=C1NC(=O)NC(=O)C1(CC)CC=C(C)C,CCC1(CC=C(C)C)C(=O)NC(=O)NC1=O,CCC1(CC=C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,VDVCBHJNKZNXKT-UHFFFAOYSA-N
+Heptachlor,ClC1C=CC2C1C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,5,"[(1, '?'), (4, '?'), (5, '?'), (6, '?'), (11, '?')]",False,False,FRCCEHPWNOQAEU-UHFFFAOYSA-N
+butallylonal,CCC(C)C1(CC(Br)=C)C(=O)NC(=O)NC1=O ,C=C(Br)CC1(C(C)CC)C(=O)NC(=O)NC1=O,C=C(Br)CC1(C(C)CC)C(=O)NC(=O)NC1=O,1,"[(2, '?')]",False,False,FWZMBTIUIQUJFF-UHFFFAOYSA-N
+Fenpropathrin,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,1,"[(7, '?')]",False,False,XQUXKZZNEFRCAW-UHFFFAOYSA-N
+Methoprene,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,1,"[(8, '?')]",False,False,NFGXHKASABOEEW-UHFFFAOYSA-N
+Ethyl propionate,CCOC(=O)CC,CCOC(=O)CC,CCOC(=O)CC,0,[],False,False,FKRCODPIKNYEAC-UHFFFAOYSA-N
+Prometryn,CSc1nc(NC(C)C)nc(NC(C)C)n1,CSc1nc(NC(C)C)nc(NC(C)C)n1,CSc1nc(NC(C)C)nc(NC(C)C)n1,0,[],False,False,AAEVYOVXGOFMJO-UHFFFAOYSA-N
+Buturon,CC(C#C)N(C)C(=O)Nc1ccc(Cl)cc1,C#CC(C)N(C)C(=O)Nc1ccc(Cl)cc1,C#CC(C)N(C)C(=O)Nc1ccc(Cl)cc1,1,"[(1, '?')]",False,False,BYYMILHAKOURNM-UHFFFAOYSA-N
+"2,3-Dimethylnaphthalene",Cc1cc2ccccc2cc1C,Cc1cc2ccccc2cc1C,Cc1cc2ccccc2cc1C,0,[],False,False,WWGUMAYGTYQSGA-UHFFFAOYSA-N
+"2,4',5-PCB",Clc1ccc(cc1)c2cc(Cl)ccc2Cl ,Clc1ccc(-c2cc(Cl)ccc2Cl)cc1,Clc1ccc(-c2cc(Cl)ccc2Cl)cc1,0,[],False,False,VAHKBZSAUKPEOV-UHFFFAOYSA-N
+"2,3',4,4',5-PCB",Clc1ccc(c(Cl)c1)c2cc(Cl)c(Cl)c(Cl)c2Cl ,Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,0,[],False,False,CKLLRBPBZLTGDJ-UHFFFAOYSA-N
+2-cyanoguanidine,NC(N)=NC#N ,N#CN=C(N)N,N#CN=C(N)N,0,[],False,False,QGBSISYHAICWAH-UHFFFAOYSA-N
+Chloropicrin,ClC(Cl)(Cl)N(=O)=O,O=[N+]([O-])C(Cl)(Cl)Cl,O=[N+]([O-])C(Cl)(Cl)Cl,0,[],False,False,LFHISGNCFUNFFM-UHFFFAOYSA-N
+"2,6-PCB",Clc1cccc(Cl)c1c2ccccc2 ,Clc1cccc(Cl)c1-c1ccccc1,Clc1cccc(Cl)c1-c1ccccc1,0,[],False,False,IYZWUWBAFUBNCH-UHFFFAOYSA-N
+p-Methoxybenzaldehyde,COc1ccc(C=O)cc1,COc1ccc(C=O)cc1,COc1ccc(C=O)cc1,0,[],False,False,ZRSNZINYAWTAHE-UHFFFAOYSA-N
+4-Nitroacetanilide,CC(=O)Nc1ccc(cc1)N(=O)=O,CC(=O)Nc1ccc([N+](=O)[O-])cc1,CC(=O)Nc1ccc([N+](=O)[O-])cc1,0,[],False,False,NQRLPDFELNCFHW-UHFFFAOYSA-N
+Ethyl heptanoate,CCCCCCC(=O)OCC,CCCCCCC(=O)OCC,CCCCCCC(=O)OCC,0,[],False,False,TVQGDYNRXLTQAP-UHFFFAOYSA-N
+p-Hydroxyacetanilide,CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1,CC(=O)Nc1ccc(O)cc1,0,[],False,False,RZVAJINKPMORJF-UHFFFAOYSA-N
+indazole,c2ccc1[nH]ncc1c2 ,c1ccc2[nH]ncc2c1,c1ccc2[nH]ncc2c1,0,[],False,False,BAXOFTOLAUCFNW-UHFFFAOYSA-N
+triamcinolone acetonide,CC5(C)OC4CC3C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC3(C)C4(O5)C(=O)CO ,CC1(C)OC2CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC3(C)C2(C(=O)CO)O1,CC1(C)OC2CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC3(C)C2(C(=O)CO)O1,8,"[(4, '?'), (6, '?'), (7, '?'), (16, '?'), (18, '?'), (20, '?'), (23, '?'), (25, '?')]",False,False,YNDXUCZADRHECN-UHFFFAOYSA-N
+guanine,Nc2nc1[nH]cnc1c(=O)[nH]2 ,Nc1nc2[nH]cnc2c(=O)[nH]1,Nc1nc2[nH]cnc2c(=O)[nH]1,0,[],False,False,UYTPUPDQBNUYGX-UHFFFAOYSA-N
+Methyl acetate,COC(=O)C,COC(C)=O,COC(C)=O,0,[],False,False,KXKVLQRXCPHEJC-UHFFFAOYSA-N
+Stanolone,CC34CCC1C(CCC2CC(=O)CCC12C)C3CCC4O ,CC12CCC3C(CCC4CC(=O)CCC43C)C1CCC2O,CC12CCC3C(CCC4CC(=O)CCC43C)C1CCC2O,7,"[(1, '?'), (4, '?'), (5, '?'), (8, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,NVKAWKQGWWIWPM-UHFFFAOYSA-N
+1-Hexene-3-ol,CCCC(O)C=C,C=CC(O)CCC,C=CC(O)CCC,1,"[(3, '?')]",False,False,BVOSSZSHBZQJOI-UHFFFAOYSA-N
+norbormide,OC(C1=CC2C5C(C1C2=C(c3ccccc3)c4ccccn4)C(=O)NC5=O)(c6ccccc6)c7ccccn7 ,O=C1NC(=O)C2C3C(C(O)(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,O=C1NC(=O)C2C3C(C(O)(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,5,"[(1, '?'), (4, '?'), (5, '?'), (6, '?'), (7, '?')]",False,False,DNTHHIVFNQZZRD-UHFFFAOYSA-N
+Dibutyl ether ,CCCCOCCCC,CCCCOCCCC,CCCCOCCCC,0,[],False,False,DURPTKYDGMDSBL-UHFFFAOYSA-N
+1-Dodecanol,CCCCCCCCCCCCO,CCCCCCCCCCCCO,CCCCCCCCCCCCO,0,[],False,False,LQZZUXJYWNFBMV-UHFFFAOYSA-N
+RTI 6,CCN2c1nc(N(C)(CCO))ccc1NC(=O)c3cccnc23 ,CCN1c2nc(N(C)CCO)ccc2NC(=O)c2cccnc21,CCN1c2nc(N(C)CCO)ccc2NC(=O)c2cccnc21,0,[],False,False,RSPPUQXSQYBMEE-UHFFFAOYSA-N
+2-Methyl-2-pentanol,CCCC(C)(C)O,CCCC(C)(C)O,CCCC(C)(C)O,0,[],False,False,WFRBDWRZVBPBDO-UHFFFAOYSA-N
+Flucytosine,Nc1nc(=O)[nH]cc1F,Nc1nc(=O)[nH]cc1F,Nc1nc(=O)[nH]cc1F,0,[],False,False,XRECTZIEBJDKEO-UHFFFAOYSA-N
+stadacaine,CCCCOc1ccc(C(=O)OCC)c(c1)N(CC)CC ,CCCCOc1ccc(C(=O)OCC)c(N(CC)CC)c1,CCCCOc1ccc(C(=O)OCC)c(N(CC)CC)c1,0,[],False,False,VZPIPJKBIZCCCK-UHFFFAOYSA-N
+2-Methyl-2-heptanol,CCCCCC(C)(C)O,CCCCCC(C)(C)O,CCCCCC(C)(C)O,0,[],False,False,ACBMYYVZWKYLIP-UHFFFAOYSA-N
+Hexamethylbenzene,Cc1c(C)c(C)c(C)c(C)c1C,Cc1c(C)c(C)c(C)c(C)c1C,Cc1c(C)c(C)c(C)c(C)c1C,0,[],False,False,YUWFEBAXEOLKSG-UHFFFAOYSA-N
+Thymol,CC(C)c1ccc(C)cc1O,Cc1ccc(C(C)C)c(O)c1,Cc1ccc(C(C)C)c(O)c1,0,[],False,False,MGSRCZKZVOBKFT-UHFFFAOYSA-N
+Pteridine,c2cnc1ncncc1n2,c1cnc2ncncc2n1,c1cnc2ncncc2n1,0,[],False,False,CPNGPNLZQNNVQM-UHFFFAOYSA-N
+Parathion,CCOP(=S)(OCC)Oc1ccc(cc1)N(=O)=O,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,0,[],False,False,LCCNCVORNKJIRZ-UHFFFAOYSA-N
+Methane,C,C,C,0,[],False,False,VNWKTOKETHGBQD-UHFFFAOYSA-N
+indoline,c2ccc1NCCc1c2 ,c1ccc2c(c1)CCN2,c1ccc2c(c1)CCN2,0,[],False,False,LPAGFVYQRIESJQ-UHFFFAOYSA-N
+1-Nitronapthalene,O=N(=O)c1cccc2ccccc12,O=[N+]([O-])c1cccc2ccccc12,O=[N+]([O-])c1cccc2ccccc12,0,[],False,False,RJKGJBPXVHTNJL-UHFFFAOYSA-N
+3-Methyl-2-pentanone,CCC(C)C(=O)C,CCC(C)C(C)=O,CCC(C)C(C)=O,1,"[(2, '?')]",False,False,UIHCLUNTQKBZGK-UHFFFAOYSA-N
+isoguanine,Nc1nc(O)nc2nc[nH]c12 ,Nc1nc(O)nc2nc[nH]c12,Nc1nc(O)nc2nc[nH]c12,0,[],False,False,DRAVOWXCEBXPTN-UHFFFAOYSA-N
+bromadiolone,OC(CC(c1ccccc1)c3c(O)c2ccccc2oc3=O)c4ccc(cc4)c5ccc(Br)cc5 ,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,2,"[(1, '?'), (3, '?')]",False,False,OWNRRUFOJXFKCU-UHFFFAOYSA-N
+Nitromethane,CN(=O)=O,C[N+](=O)[O-],C[N+](=O)[O-],0,[],False,False,LYGJENNIWJXYER-UHFFFAOYSA-N
+Triallate,CC(C)N(C(C)C)C(=O)SCC(Cl)=C(Cl)Cl,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,0,[],False,False,MWBPRDONLNQCFV-UHFFFAOYSA-N
+"1,5-Hexadiene ",C=CCCC=C,C=CCCC=C,C=CCCC=C,0,[],False,False,PYGSKMBEVAICCR-UHFFFAOYSA-N
+Indole,c2ccc1[nH]ccc1c2,c1ccc2[nH]ccc2c1,c1ccc2[nH]ccc2c1,0,[],False,False,SIKJAQJRHWYJAI-UHFFFAOYSA-N
+Androstenedione,CC34CCC1C(CCC2=CC(=O)CCC12C)C3CCC4=O,CC12CCC3C(CCC4=CC(=O)CCC43C)C1CCC2=O,CC12CCC3C(CCC4=CC(=O)CCC43C)C1CCC2=O,5,"[(1, '?'), (4, '?'), (5, '?'), (14, '?'), (16, '?')]",False,False,AEMFNILZOJDQLW-UHFFFAOYSA-N
+1-Hexene,CCCCC=C,C=CCCCC,C=CCCCC,0,[],False,False,LIKMAJRDDDTEIG-UHFFFAOYSA-N
+Xipamide,Cc1cccc(C)c1NC(=O)c2cc(c(Cl)cc2O)S(N)(=O)=O,Cc1cccc(C)c1NC(=O)c1cc(S(N)(=O)=O)c(Cl)cc1O,Cc1cccc(C)c1NC(=O)c1cc(S(N)(=O)=O)c(Cl)cc1O,0,[],False,False,MTZBBNMLMNBNJL-UHFFFAOYSA-N
+Ethylcyclohexane,CCC1CCCCC1,CCC1CCCCC1,CCC1CCCCC1,0,[],False,False,IIEWJVIFRVWJOD-UHFFFAOYSA-N
+2-Nonanone,CCCCCCCC(=O)C,CCCCCCCC(C)=O,CCCCCCCC(C)=O,0,[],False,False,VKCYHJWLYTUGCC-UHFFFAOYSA-N
+Mebendazole,COC(=O)Nc2nc1ccc(cc1[nH]2)C(=O)c3ccccc3,COC(=O)Nc1nc2ccc(C(=O)c3ccccc3)cc2[nH]1,COC(=O)Nc1nc2ccc(C(=O)c3ccccc3)cc2[nH]1,0,[],False,False,OPXLLQIJSORQAM-UHFFFAOYSA-N
+Chloropham,CC(C)OC(=O)Nc1cccc(Cl)c1,CC(C)OC(=O)Nc1cccc(Cl)c1,CC(C)OC(=O)Nc1cccc(Cl)c1,0,[],False,False,CWJSHJJYOPWUGX-UHFFFAOYSA-N
+RTI 12,CCN2c1nc(Cl)ccc1N(C)C(=O)c3cccnc23 ,CCN1c2ncccc2C(=O)N(C)c2ccc(Cl)nc21,CCN1c2ncccc2C(=O)N(C)c2ccc(Cl)nc21,0,[],False,False,YSEMEGXOKULCML-UHFFFAOYSA-N
+Carbaryl,CNC(=O)Oc1cccc2ccccc12,CNC(=O)Oc1cccc2ccccc12,CNC(=O)Oc1cccc2ccccc12,0,[],False,False,CVXBEEMKQHEXEN-UHFFFAOYSA-N
+Ethyne,C#C,C#C,C#C,0,[],False,False,HSFWRNGVRCDJHI-UHFFFAOYSA-N
+"3,5-Dimethylpyridine",Cc1cncc(C)c1,Cc1cncc(C)c1,Cc1cncc(C)c1,0,[],False,False,HWWYDZCSSYKIAD-UHFFFAOYSA-N
+"1,4-Cyclohexadiene",C1C=CCC=C1,C1=CCC=CC1,C1=CCC=CC1,0,[],False,False,UVJHQYIOXKWHFD-UHFFFAOYSA-N
+Mecarbam,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,0,[],False,False,KLGMSAOQDHLCOS-UHFFFAOYSA-N
+1-Phenylethanol,CC(O)c1ccccc1,CC(O)c1ccccc1,CC(O)c1ccccc1,1,"[(1, '?')]",False,False,WAPNOHKVXSQRPX-UHFFFAOYSA-N
+"1,2-Dichloropropane",CC(Cl)CCl,CC(Cl)CCl,CC(Cl)CCl,1,"[(1, '?')]",False,False,KNKRKFALVUDBJE-UHFFFAOYSA-N
+2-Ethyl-2-hexanal,CCCC=C(CC)C=O,CCCC=C(C=O)CC,CCCC=C(C=O)CC,0,[],False,False,PYLMCYQHBRSDND-UHFFFAOYSA-N
+Disulfoton,CCOP(=S)(OCC)SCCSCC,CCOP(=S)(OCC)SCCSCC,CCOP(=S)(OCC)SCCSCC,0,[],False,False,DOFZAZXDOSGAJZ-UHFFFAOYSA-N
+methyltestosterone acetate,CC(=O)OC3(C)CCC4C2CCC1=CC(=O)CCC1(C)C2CCC34C ,CC(=O)OC1(C)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,CC(=O)OC1(C)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,6,"[(4, '?'), (8, '?'), (9, '?'), (18, '?'), (20, '?'), (23, '?')]",False,False,RLIONZRKXHAVFB-UHFFFAOYSA-N
+"2,4,6-PCB",Clc1ccc(cc1)c2c(Cl)cccc2Cl ,Clc1ccc(-c2c(Cl)cccc2Cl)cc1,Clc1ccc(-c2c(Cl)cccc2Cl)cc1,0,[],False,False,IHIDFKLAWYPTKB-UHFFFAOYSA-N
+difluron,Fc1cccc(F)c1C(=O)NC(=O)Nc2ccc(Cl)cc2,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1,0,[],False,False,QQQYTWIFVNKMRW-UHFFFAOYSA-N
+Triclosan,Oc1cc(Cl)ccc1Oc2ccc(Cl)cc2Cl,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,0,[],False,False,XEFQLINVKFYRCS-UHFFFAOYSA-N
+diisooctyl phthalate,c1(C(=O)OCCCCCC(C)(C))c(C(=O)OCCCCCC(C)(C))cccc1,CC(C)CCCCCOC(=O)c1ccccc1C(=O)OCCCCCC(C)C,CC(C)CCCCCOC(=O)c1ccccc1C(=O)OCCCCCC(C)C,0,[],False,False,IJFPVINAQGWBRJ-UHFFFAOYSA-N
+Corticosterone,CC12CC(O)C3C(CCC4=CC(=O)CCC34C)C2CCC1C(=O)CO,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C(C(=O)CO)CCC12,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C(C(=O)CO)CCC12,7,"[(1, '?'), (3, '?'), (5, '?'), (6, '?'), (15, '?'), (17, '?'), (20, '?')]",False,False,OMFXVFTZEKFJBZ-UHFFFAOYSA-N
+"1,3,5-Trimethylbenzene ",Cc1cc(C)cc(C)c1,Cc1cc(C)cc(C)c1,Cc1cc(C)cc(C)c1,0,[],False,False,AUHZEENZYGFFBQ-UHFFFAOYSA-N
+dioctyl phthalate,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC ,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,0,[],False,False,MQIUGAXCHLFZKX-UHFFFAOYSA-N
+1-Pentadecanol,CCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCO,CCCCCCCCCCCCCCCO,0,[],False,False,REIUXOLGHVXAEO-UHFFFAOYSA-N
+"2,2',6,6'-PCB",Clc1cccc(Cl)c1c2c(Cl)cccc2Cl ,Clc1cccc(Cl)c1-c1c(Cl)cccc1Cl,Clc1cccc(Cl)c1-c1c(Cl)cccc1Cl,0,[],False,False,PXAGFNRKXSYIHU-UHFFFAOYSA-N
+"5,5-Dimethylbarbituric acid",O=C1NC(=O)NC(=O)C1(C)C,CC1(C)C(=O)NC(=O)NC1=O,CC1(C)C(=O)NC(=O)NC1=O,0,[],False,False,LAOZSCRCYVBSJA-UHFFFAOYSA-N
+2-Iodopropane,CC(C)I,CC(C)I,CC(C)I,0,[],False,False,FMKOJHQHASLBPH-UHFFFAOYSA-N
+"1,2-Dinitrobenzene",O=N(=O)c1ccccc1N(=O)=O,O=[N+]([O-])c1ccccc1[N+](=O)[O-],O=[N+]([O-])c1ccccc1[N+](=O)[O-],0,[],False,False,IZUKQUVSCNEFMJ-UHFFFAOYSA-N
+3-Methyl-2-butanone,CC(C)C(=O)C,CC(=O)C(C)C,CC(=O)C(C)C,0,[],False,False,SYBYTAAJFKOIEJ-UHFFFAOYSA-N
+Hexadecane,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,0,[],False,False,DCAYPVUWAIABOU-UHFFFAOYSA-N
+"1,8-Cineole",CC12CCC(CC1)C(C)(C)O2,CC12CCC(CC1)C(C)(C)O2,CC12CCC(CC1)C(C)(C)O2,0,[],False,False,WEEGYLXZBRQIMU-UHFFFAOYSA-N
+Tricyclazole,Cc2cccc3sc1nncn1c23 ,Cc1cccc2sc3nncn3c12,Cc1cccc2sc3nncn3c12,0,[],False,False,DQJCHOQLCLEDLL-UHFFFAOYSA-N
+2-Octanone,CCCCCCC(=O)C,CCCCCCC(C)=O,CCCCCCC(C)=O,0,[],False,False,ZPVFWPFBNIEHGJ-UHFFFAOYSA-N
+Methyl nonanoate,CCCCCCCCC(=O)OC,CCCCCCCCC(=O)OC,CCCCCCCCC(=O)OC,0,[],False,False,IJXHLVMUNBOGRR-UHFFFAOYSA-N
+"1,4-Difluorobenzene",Fc1ccc(F)cc1,Fc1ccc(F)cc1,Fc1ccc(F)cc1,0,[],False,False,QUGUFLJIAFISSW-UHFFFAOYSA-N
+Thalidomide,O=C1N(C2CCC(=O)NC2=O)C(=O)c3ccccc13,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,1,"[(3, '?')]",False,False,UEJJHQNACJXSKW-UHFFFAOYSA-N
+Trifluralin,CCCN(CCC)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0,[],False,False,ZSDSQXJSNMTJDA-UHFFFAOYSA-N
+Ethanol,CCO,CCO,CCO,0,[],False,False,LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+Cyclopentyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCC1)C(=O)N2,O=C1NC(=O)C2(CCCC2)C(=O)N1,O=C1NC(=O)C2(CCCC2)C(=O)N1,0,[],False,False,HYPRUQJUBWRVEM-UHFFFAOYSA-N
+Carbetamide,c1c(NC(=O)OC(C)C(=O)NCC)cccc1,CCNC(=O)C(C)OC(=O)Nc1ccccc1,CCNC(=O)C(C)OC(=O)Nc1ccccc1,1,"[(6, '?')]",False,False,AMRQXHFXNZFDCH-UHFFFAOYSA-N
+phenothrin,CC(C)=CC3C(C(=O)OCc2cccc(Oc1ccccc1)c2)C3(C)C ,CC(C)=CC1C(C(=O)OCc2cccc(Oc3ccccc3)c2)C1(C)C,CC(C)=CC1C(C(=O)OCc2cccc(Oc3ccccc3)c2)C1(C)C,2,"[(4, '?'), (5, '?')]",False,False,SBNFWQZLDJGRLK-UHFFFAOYSA-N
+Cycluron,CN(C)C(=O)NC1CCCCCCC1,CN(C)C(=O)NC1CCCCCCC1,CN(C)C(=O)NC1CCCCCCC1,0,[],False,False,DQZCVNGCTZLGAQ-UHFFFAOYSA-N
+Mirex,ClC1(C2(Cl)C3(Cl)C4(Cl)C5(Cl)C1(Cl)C3(Cl)Cl)C5(Cl)C(Cl)(Cl)C24Cl,ClC1(Cl)C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,ClC1(Cl)C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,0,[],False,False,GVYLCNUFSHDAAW-UHFFFAOYSA-N
+1-Bromooctane,CCCCCCCCBr,CCCCCCCCBr,CCCCCCCCBr,0,[],False,False,VMKOFRJSULQZRM-UHFFFAOYSA-N
+Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc12,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,0,[],False,False,RIOXQFHNBCKOKP-UHFFFAOYSA-N
+aminopyrine,CN(C)c2c(C)n(C)n(c1ccccc1)c2=O ,Cc1c(N(C)C)c(=O)n(-c2ccccc2)n1C,Cc1c(N(C)C)c(=O)n(-c2ccccc2)n1C,0,[],False,False,RMMXTBMQSGEXHJ-UHFFFAOYSA-N
+3-Pentanol,CCC(O)CC,CCC(O)CC,CCC(O)CC,0,[],False,False,AQIXEPGDORPWBJ-UHFFFAOYSA-N
+p-Nitrotoluene,Cc1ccc(cc1)N(=O)=O,Cc1ccc([N+](=O)[O-])cc1,Cc1ccc([N+](=O)[O-])cc1,0,[],False,False,ZPTVNYMJQHSSEA-UHFFFAOYSA-N
+4-Methylpentanol,CC(C)CCCO,CC(C)CCCO,CC(C)CCCO,0,[],False,False,PCWGTDULNUVNBN-UHFFFAOYSA-N
+Norethisterone,CC34CCC1C(CCC2=CC(=O)CCC12O)C3CCC4(O)C#C,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(O)C3CCC21C,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(O)C3CCC21C,6,"[(1, '?'), (4, '?'), (5, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,GYRPICHNIDQFOD-UHFFFAOYSA-N
+bromopropylate,CC(C)OC(=O)C(O)(c1ccc(Br)cc1)c2ccc(Br)cc2 ,CC(C)OC(=O)C(O)(c1ccc(Br)cc1)c1ccc(Br)cc1,CC(C)OC(=O)C(O)(c1ccc(Br)cc1)c1ccc(Br)cc1,0,[],False,False,FOANIXZHAMJWOI-UHFFFAOYSA-N
+Pyrazon,Nc2cnn(c1ccccc1)c(=O)c2Cl,Nc1cnn(-c2ccccc2)c(=O)c1Cl,Nc1cnn(-c2ccccc2)c(=O)c1Cl,0,[],False,False,WYKYKTKDBLFHCY-UHFFFAOYSA-N
+2-Methylbutan-2-ol,CCC(C)(C)O,CCC(C)(C)O,CCC(C)(C)O,0,[],False,False,MSXVEPNJUHWQHW-UHFFFAOYSA-N
+p-Cresol,Cc1ccc(O)cc1,Cc1ccc(O)cc1,Cc1ccc(O)cc1,0,[],False,False,IWDCLRJOBJJRNH-UHFFFAOYSA-N
+Ethyl formate,CCOC=O,CCOC=O,CCOC=O,0,[],False,False,WBJINCZRORDGAQ-UHFFFAOYSA-N
+"N,N-Dimethylaniline",CN(C)c1ccccc1,CN(C)c1ccccc1,CN(C)c1ccccc1,0,[],False,False,JLTDJTHDQAWBAV-UHFFFAOYSA-N
+Decalin,C1CCC2CCCCC2C1,C1CCC2CCCCC2C1,C1CCC2CCCCC2C1,0,[],False,False,NNBZCPXTIHJBJL-UHFFFAOYSA-N
+Butanethiol ,CCCCS,CCCCS,CCCCS,0,[],False,False,WQAQPCDUOCURKW-UHFFFAOYSA-N
+Benzo(e)pyrene,c1ccc2c(c1)c3cccc4ccc5cccc2c5c43,c1ccc2c(c1)c1cccc3ccc4cccc2c4c31,c1ccc2c(c1)c1cccc3ccc4cccc2c4c31,0,[],False,False,TXVHTIQJNYSSKO-UHFFFAOYSA-N
+Tetrachloroethylene,ClC(=C(Cl)Cl)Cl,ClC(Cl)=C(Cl)Cl,ClC(Cl)=C(Cl)Cl,0,[],False,False,CYTYCFOTNPOANT-UHFFFAOYSA-N
+3-Pentanone,CCC(=O)CC,CCC(=O)CC,CCC(=O)CC,0,[],False,False,FDPIMTJIUBPUKL-UHFFFAOYSA-N
+Acrylonitrile,C=CC#N,C=CC#N,C=CC#N,0,[],False,False,NLHHRLWOUZZQLW-UHFFFAOYSA-N
+Flumethasone,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,9,"[(1, '?'), (3, '?'), (4, '?'), (6, '?'), (14, '?'), (16, '?'), (18, '?'), (21, '?'), (23, '?')]",False,False,WXURHACBFYSXBI-UHFFFAOYSA-N
+2-Hexanone,CCCCC(=O)C,CCCCC(C)=O,CCCCC(C)=O,0,[],False,False,QQZOPKMRPOGIEB-UHFFFAOYSA-N
+Terbumeton,CCNc1nc(NC(C)(C)C)nc(OC)n1,CCNc1nc(NC(C)(C)C)nc(OC)n1,CCNc1nc(NC(C)(C)C)nc(OC)n1,0,[],False,False,BCQMBFHBDZVHKU-UHFFFAOYSA-N
+3-Methylheptane,CCCCC(C)CC,CCCCC(C)CC,CCCCC(C)CC,1,"[(4, '?')]",False,False,LAIUFBWHERIJIH-UHFFFAOYSA-N
+"1,2-Dibromoethane",BrCCBr,BrCCBr,BrCCBr,0,[],False,False,PAAZPARNPHGIKF-UHFFFAOYSA-N
+Isoprocarb,CNC(=O)Oc1ccccc1C(C)C,CNC(=O)Oc1ccccc1C(C)C,CNC(=O)Oc1ccccc1C(C)C,0,[],False,False,QBSJMKIUCUGGNG-UHFFFAOYSA-N
+Niridazole,O=C1NCCN1c2ncc(s2)N(=O)=O,O=C1NCCN1c1ncc([N+](=O)[O-])s1,O=C1NCCN1c1ncc([N+](=O)[O-])s1,0,[],False,False,RDXLYGJSWZYTFJ-UHFFFAOYSA-N
+Benzo(a)fluorene,C1c2ccccc2c3ccc4ccccc4c13,c1ccc2c(c1)Cc1c-2ccc2ccccc12,c1ccc2c(c1)Cc1c-2ccc2ccccc12,0,[],False,False,HKMTVMBEALTRRR-UHFFFAOYSA-N
+2-Chloroanisole,COc1ccccc1Cl,COc1ccccc1Cl,COc1ccccc1Cl,0,[],False,False,QGRPVMLBTFGQDQ-UHFFFAOYSA-N
+Bromophos,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,0,[],False,False,NYQDCVLCJXRDSK-UHFFFAOYSA-N
+Quinonamid,ClC(Cl)CC(=O)NC2=C(Cl)C(=O)c1ccccc1C2=O,O=C(CC(Cl)Cl)NC1=C(Cl)C(=O)c2ccccc2C1=O,O=C(CC(Cl)Cl)NC1=C(Cl)C(=O)c2ccccc2C1=O,0,[],False,False,DHTZKRIZYPAKLO-UHFFFAOYSA-N
+"P,P'-DDD",ClC(Cl)C(c1ccc(Cl)cc1)c2ccc(Cl)cc2 ,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,0,[],False,False,AHJKRLASYNVKDZ-UHFFFAOYSA-N
+Methyl acrylate,COC(=O)C=C,C=CC(=O)OC,C=CC(=O)OC,0,[],False,False,BAPJBEWLBFYGME-UHFFFAOYSA-N
+Chloroxuron,CN(C)C(=O)Nc2ccc(Oc1ccc(Cl)cc1)cc2,CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,0,[],False,False,IVUXTESCPZUGJC-UHFFFAOYSA-N
+Azobenzene,N(=Nc1ccccc1)c2ccccc2,c1ccc(N=Nc2ccccc2)cc1,c1ccc(N=Nc2ccccc2)cc1,0,[],False,False,DMLAVOWQYNRWNQ-UHFFFAOYSA-N
+4-Isopropyltoluene,CC(C)c1ccc(C)cc1,Cc1ccc(C(C)C)cc1,Cc1ccc(C(C)C)cc1,0,[],False,False,HFPZCAJZSCWRBC-UHFFFAOYSA-N
+"2,6-Dichlorophenol",Oc1c(Cl)cccc1Cl,Oc1c(Cl)cccc1Cl,Oc1c(Cl)cccc1Cl,0,[],False,False,HOLHYSJJBXSLMV-UHFFFAOYSA-N
+Sucrose,OCC2OC(OC1(CO)OC(CO)C(O)C1O)C(O)C(O)C2O ,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,9,"[(2, '?'), (4, '?'), (6, '?'), (10, '?'), (13, '?'), (15, '?'), (17, '?'), (19, '?'), (21, '?')]",False,False,CZMRCDWAGMRECN-UHFFFAOYSA-N
+d-inositol,OC1C(O)C(O)C(O)C(O)C1O,OC1C(O)C(O)C(O)C(O)C1O,OC1C(O)C(O)C(O)C(O)C1O,0,[],False,False,CDAISMWEOUEBRE-UHFFFAOYSA-N
+Dyphylline,Cn2c(=O)n(C)c1ncn(CC(O)CO)c1c2=O,Cn1c(=O)c2c(ncn2CC(O)CO)n(C)c1=O,Cn1c(=O)c2c(ncn2CC(O)CO)n(C)c1=O,1,"[(11, '?')]",False,False,KSCFJBIXMNOVSH-UHFFFAOYSA-N
+Chloramphenicol,OCC(NC(=O)C(Cl)Cl)C(O)c1ccc(cc1)N(=O)=O,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,2,"[(2, '?'), (9, '?')]",False,False,WIIZWVCIJKGZOK-UHFFFAOYSA-N
+3-Ethyl-3-pentanol,CCC(O)(CC)CC,CCC(O)(CC)CC,CCC(O)(CC)CC,0,[],False,False,XKIRHOWVQWCYBT-UHFFFAOYSA-N
+Epitostanol,CC45CCC2C(CCC3CC1SC1CC23C)C4CCC5O,CC12CCC3C(CCC4CC5SC5CC43C)C1CCC2O,CC12CCC3C(CCC4CC5SC5CC43C)C1CCC2O,9,"[(1, '?'), (4, '?'), (5, '?'), (8, '?'), (10, '?'), (12, '?'), (14, '?'), (16, '?'), (19, '?')]",False,False,OBMLHUPNRURLOK-UHFFFAOYSA-N
+"1,2-Dibromobenzene",Brc1ccccc1Br,Brc1ccccc1Br,Brc1ccccc1Br,0,[],False,False,WQONPSCCEXUXTQ-UHFFFAOYSA-N
+"2,4,6-Trichlorophenol",Oc1c(Cl)cc(Cl)cc1Cl,Oc1c(Cl)cc(Cl)cc1Cl,Oc1c(Cl)cc(Cl)cc1Cl,0,[],False,False,LINPIYWFGCPVIE-UHFFFAOYSA-N
+oryzalin,CCCN(CCC)c1c(cc(cc1N(=O)=O)S(N)(=O)=O)N(=O)=O,CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],0,[],False,False,UNAHYJYOSSSJHH-UHFFFAOYSA-N
+RTI 20,C2c1ccccc1N(CCF)C(=O)c3ccccc23 ,O=C1c2ccccc2Cc2ccccc2N1CCF,O=C1c2ccccc2Cc2ccccc2N1CCF,0,[],False,False,SYGHQFHDDIIPNX-UHFFFAOYSA-N
+"2,4-Dimethyl-3-pentanone",CC(C)C(=O)C(C)C,CC(C)C(=O)C(C)C,CC(C)C(=O)C(C)C,0,[],False,False,HXVNBWAKAOHACI-UHFFFAOYSA-N
+5-(3-Methyl-2-butenyl)-5-isoPrbarbital,O=C1NC(=O)NC(=O)C1(C(C)C)CC=C(C)C,CC(C)=CCC1(C(C)C)C(=O)NC(=O)NC1=O,CC(C)=CCC1(C(C)C)C(=O)NC(=O)NC1=O,0,[],False,False,ZCDHRBAYNFWZBH-UHFFFAOYSA-N
+gentisin,c1c(O)C2C(=O)C3cc(O)ccC3OC2cc1(OC),COC1=CC2OC3C=CC(O)=CC3C(=O)C2C(O)=C1,COC1=CC2OC3C=CC(O)=CC3C(=O)C2C(O)=C1,4,"[(3, '?'), (6, '?'), (12, '?'), (14, '?')]",False,False,DOIBQIDXMYSSJY-UHFFFAOYSA-N
+Caffeine,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,Cn1c(=O)c2c(ncn2C)n(C)c1=O,Cn1c(=O)c2c(ncn2C)n(C)c1=O,0,[],False,False,RYYVLZVUVIJVGH-UHFFFAOYSA-N
+Spironolactone,CC(=O)SC4CC1=CC(=O)CCC1(C)C5CCC2(C)C(CCC23CCC(=O)O3)C45,CC(=O)SC1CC2=CC(=O)CCC2(C)C2CCC3(C)C(CCC34CCC(=O)O4)C12,CC(=O)SC1CC2=CC(=O)CCC2(C)C2CCC3(C)C(CCC34CCC(=O)O4)C12,7,"[(4, '?'), (12, '?'), (14, '?'), (17, '?'), (19, '?'), (22, '?'), (28, '?')]",False,False,LXMSZDCAJNLERA-UHFFFAOYSA-N
+"3,4-Dimethylphenol",Cc1ccc(O)cc1C,Cc1ccc(O)cc1C,Cc1ccc(O)cc1C,0,[],False,False,YCOXTKKNXUZSKD-UHFFFAOYSA-N
+Diphenyl ether ,O(c1ccccc1)c2ccccc2,c1ccc(Oc2ccccc2)cc1,c1ccc(Oc2ccccc2)cc1,0,[],False,False,USIUVYZYUHIAEV-UHFFFAOYSA-N
+"2,2',4,4',5,5'-PCB",Clc1cc(Cl)c(cc1Cl)c2cc(Cl)c(Cl)cc2Cl ,Clc1cc(Cl)c(-c2cc(Cl)c(Cl)cc2Cl)cc1Cl,Clc1cc(Cl)c(-c2cc(Cl)c(Cl)cc2Cl)cc1Cl,0,[],False,False,MVWHGTYKUMDIHL-UHFFFAOYSA-N
+nicotinamide,NC(=O)c1cccnc1 ,NC(=O)c1cccnc1,NC(=O)c1cccnc1,0,[],False,False,DFPAKSUCGFBDDF-UHFFFAOYSA-N
+Thiophenol ,Sc1ccccc1,Sc1ccccc1,Sc1ccccc1,0,[],False,False,RMVRSNDYEFQCLF-UHFFFAOYSA-N
+XMC,CNC(=O)Oc1cc(C)cc(C)c1,CNC(=O)Oc1cc(C)cc(C)c1,CNC(=O)Oc1cc(C)cc(C)c1,0,[],False,False,CVQODEWAPZVVBU-UHFFFAOYSA-N
+Chlordane,ClC1CC2C(C1Cl)C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,ClC1=C(Cl)C2(Cl)C3C(Cl)C(Cl)CC3C1(Cl)C2(Cl)Cl,ClC1=C(Cl)C2(Cl)C3C(Cl)C(Cl)CC3C1(Cl)C2(Cl)Cl,6,"[(1, '?'), (3, '?'), (4, '?'), (5, '?'), (7, '?'), (12, '?')]",False,False,BIWJNBZANLAXMG-UHFFFAOYSA-N
+Dimethyldisulfide,CSSC,CSSC,CSSC,0,[],False,False,WQOXQRCZOLPYPM-UHFFFAOYSA-N
+Benzamide,NC(=O)c1ccccc1,NC(=O)c1ccccc1,NC(=O)c1ccccc1,0,[],False,False,KXDAEFPNCMNJSK-UHFFFAOYSA-N
+o-Chlorobromobenzene,Clc1ccccc1Br,Clc1ccccc1Br,Clc1ccccc1Br,0,[],False,False,QBELEDRHMPMKHP-UHFFFAOYSA-N
+Monotropitoside,COC(=O)c1ccccc1OC2OC(COC3OCC(O)C(O)C3O)C(O)C(O)C2O,COC(=O)c1ccccc1OC1OC(COC2OCC(O)C(O)C2O)C(O)C(O)C1O,COC(=O)c1ccccc1OC1OC(COC2OCC(O)C(O)C2O)C(O)C(O)C1O,9,"[(11, '?'), (13, '?'), (16, '?'), (19, '?'), (21, '?'), (23, '?'), (25, '?'), (27, '?'), (29, '?')]",False,False,VHUNCYDAXJGCLO-UHFFFAOYSA-N
+3-Heptanol ,CCCCC(O)CC,CCCCC(O)CC,CCCCC(O)CC,1,"[(4, '?')]",False,False,RZKSECIXORKHQS-UHFFFAOYSA-N
+RTI 15,CCN2c1nc(C)cc(C)c1NC(=O)c3cccnc23 ,CCN1c2ncccc2C(=O)Nc2c(C)cc(C)nc21,CCN1c2ncccc2C(=O)Nc2c(C)cc(C)nc21,0,[],False,False,UDDMNBYVRLYNKY-UHFFFAOYSA-N
+"3,5-Dichlorophenol",Oc1cc(Cl)cc(Cl)c1,Oc1cc(Cl)cc(Cl)c1,Oc1cc(Cl)cc(Cl)c1,0,[],False,False,VPOMSPZBQMDLTM-UHFFFAOYSA-N
+1-Methylphenanthrene,Cc1cccc2c1ccc3ccccc32,Cc1cccc2c1ccc1ccccc12,Cc1cccc2c1ccc1ccccc12,0,[],False,False,DOWJXOHBNXRUOD-UHFFFAOYSA-N
+2-Ethyl-1-hexanol,CCCCC(CC)CO,CCCCC(CC)CO,CCCCC(CC)CO,1,"[(4, '?')]",False,False,YIWUKEYIRIRTPP-UHFFFAOYSA-N
+Diallate,CC(C)N(C(C)C)C(=O)SCC(=CCl)Cl,CC(C)N(C(=O)SCC(Cl)=CCl)C(C)C,CC(C)N(C(=O)SCC(Cl)=CCl)C(C)C,0,[],False,False,SPANOECCGNXGNR-UHFFFAOYSA-N
+Toluene ,Cc1ccccc1,Cc1ccccc1,Cc1ccccc1,0,[],False,False,YXFVVABEGXRONW-UHFFFAOYSA-N
+Nitrapyrin,Clc1cccc(n1)C(Cl)(Cl)Cl,Clc1cccc(C(Cl)(Cl)Cl)n1,Clc1cccc(C(Cl)(Cl)Cl)n1,0,[],False,False,DCUJJWWUNKIJPH-UHFFFAOYSA-N
+Cycloheptene,C1CCC=CCC1,C1=CCCCCC1,C1=CCCCCC1,0,[],False,False,ZXIJMRYMVAMXQP-UHFFFAOYSA-N
+Thiram,CN(C)C(=S)SSC(=S)N(C)C ,CN(C)C(=S)SSC(=S)N(C)C,CN(C)C(=S)SSC(=S)N(C)C,0,[],False,False,KUAZQDVKQLNFPE-UHFFFAOYSA-N
+Griseofulvin,COC1=CC(=O)CC(C)C13Oc2c(Cl)c(OC)cc(OC)c2C3=O,COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O,COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O,2,"[(7, '?'), (9, '?')]",False,False,DDUHZTYCFQRHIY-UHFFFAOYSA-N
+1-Decanol,CCCCCCCCCCO,CCCCCCCCCCO,CCCCCCCCCCO,0,[],False,False,MWKFXSUHUHTGQN-UHFFFAOYSA-N
+"3,3-Dimethylpentane",CCC(C)(C)CC,CCC(C)(C)CC,CCC(C)(C)CC,0,[],False,False,AEXMKKGTQYQZCS-UHFFFAOYSA-N
+vamidothion,CNC(=O)C(C)SCCSP(=O)(OC)(OC),CNC(=O)C(C)SCCSP(=O)(OC)OC,CNC(=O)C(C)SCCSP(=O)(OC)OC,1,"[(4, '?')]",False,False,LESVOLZBIFDZGS-UHFFFAOYSA-N
+"2,3,4,5-Tetrachlorophenol",Oc1cc(Cl)c(Cl)c(Cl)c1Cl,Oc1cc(Cl)c(Cl)c(Cl)c1Cl,Oc1cc(Cl)c(Cl)c(Cl)c1Cl,0,[],False,False,RULKYXXCCZZKDZ-UHFFFAOYSA-N
+Butyraldehyde,CCCC=O,CCCC=O,CCCC=O,0,[],False,False,ZTQSAGDEMFDKMZ-UHFFFAOYSA-N
+dexamethasone acetate,CC4CC3C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC3(C)C4(O)C(=O)COC(C)=O ,CC(=O)OCC(=O)C1(O)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,CC(=O)OCC(=O)C1(O)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,8,"[(1, '?'), (3, '?'), (4, '?'), (13, '?'), (15, '?'), (17, '?'), (20, '?'), (22, '?')]",False,False,AKUJBENLRBOFTD-UHFFFAOYSA-N
+Butane,CCCC,CCCC,CCCC,0,[],False,False,IJDNQMDRQITEOD-UHFFFAOYSA-N
+o-Methoxyphenol,COc1ccccc1O,COc1ccccc1O,COc1ccccc1O,0,[],False,False,LHGVFZTZFXWLCP-UHFFFAOYSA-N
+Fluoromethalone,CC1CC2C3CCC(O)(C(=O)C)C3(C)CC(O)C2(F)C4(C)C=CC(=O)C=C14,CC(=O)C1(O)CCC2C3CC(C)C4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,CC(=O)C1(O)CCC2C3CC(C)C4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,8,"[(1, '?'), (3, '?'), (4, '?'), (7, '?'), (12, '?'), (15, '?'), (17, '?'), (19, '?')]",False,False,FAOZLTXFLGPHNG-UHFFFAOYSA-N
+Pentachloroethane,ClC(Cl)C(Cl)(Cl)Cl,ClC(Cl)C(Cl)(Cl)Cl,ClC(Cl)C(Cl)(Cl)Cl,0,[],False,False,BNIXVQGCZULYKV-UHFFFAOYSA-N
+Diethyl phthalate ,CCOC(=O)c1ccccc1C(=O)OCC,CCOC(=O)c1ccccc1C(=O)OCC,CCOC(=O)c1ccccc1C(=O)OCC,0,[],False,False,FLKPEMZONWLCSK-UHFFFAOYSA-N
+2-Methylpropan-1-ol,CC(C)CO,CC(C)CO,CC(C)CO,0,[],False,False,ZXEKIIBDNHEJCQ-UHFFFAOYSA-N
+Isobutylbenzene,CC(C)Cc1ccccc1,CC(C)Cc1ccccc1,CC(C)Cc1ccccc1,0,[],False,False,KXUHSQYYJYAXGZ-UHFFFAOYSA-N
+Diiodomethane,ICI,ICI,ICI,0,[],False,False,NZZFYRREKKOMAT-UHFFFAOYSA-N
+4-Heptanol,CCCC(O)CCC,CCCC(O)CCC,CCCC(O)CCC,0,[],False,False,YVBCULSIZWMTFY-UHFFFAOYSA-N
+Pentyl acetate,CCCCCOC(=O)C,CCCCCOC(C)=O,CCCCCOC(C)=O,0,[],False,False,PGMYKACGEOXYJE-UHFFFAOYSA-N
+"2,3,5,6-Tetrachlorophenol",Oc1c(Cl)c(Cl)cc(Cl)c1Cl,Oc1c(Cl)c(Cl)cc(Cl)c1Cl,Oc1c(Cl)c(Cl)cc(Cl)c1Cl,0,[],False,False,KEWNKZNZRIAIAK-UHFFFAOYSA-N
+Propylbenzene ,CCCc1ccccc1,CCCc1ccccc1,CCCc1ccccc1,0,[],False,False,ODLMAHJVESYWTB-UHFFFAOYSA-N
+"1,2-Dichlorotetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,FC(F)(Cl)C(F)(F)Cl,FC(F)(Cl)C(F)(F)Cl,0,[],False,False,DDMOUSALMHHKOS-UHFFFAOYSA-N
+2-butenal,CC=CC=O,CC=CC=O,CC=CC=O,0,[],False,False,MLUCVPSAIODCQM-UHFFFAOYSA-N
+tetramethylurea,CN(C)C(=O)N(C)C ,CN(C)C(=O)N(C)C,CN(C)C(=O)N(C)C,0,[],False,False,AVQQQNCBBIEMEU-UHFFFAOYSA-N
+"1,2,4,5-Tetramethylbenzene",Cc1cc(C)c(C)cc1C,Cc1cc(C)c(C)cc1C,Cc1cc(C)c(C)cc1C,0,[],False,False,SQNZJJAZBFDUTD-UHFFFAOYSA-N
+norethindrone acetate,CC(=O)OC3(CCC4C2CCC1=CC(=O)CCC1C2CCC34C)C#C,C#CC1(OC(C)=O)CCC2C3CCC4=CC(=O)CCC4C3CCC21C,C#CC1(OC(C)=O)CCC2C3CCC4=CC(=O)CCC4C3CCC21C,6,"[(4, '?'), (7, '?'), (8, '?'), (17, '?'), (18, '?'), (21, '?')]",False,False,IMONTRJLAWHYGT-UHFFFAOYSA-N
+Ditalimfos,CCOP(=S)(OCC)N2C(=O)c1ccccc1C2=O,CCOP(=S)(OCC)N1C(=O)c2ccccc2C1=O,CCOP(=S)(OCC)N1C(=O)c2ccccc2C1=O,0,[],False,False,MTBZIGHNGSTDJV-UHFFFAOYSA-N
+salicylanilide,c1ccccc1NC(=O)c2c(O)cccc2,O=C(Nc1ccccc1)c1ccccc1O,O=C(Nc1ccccc1)c1ccccc1O,0,[],False,False,WKEDVNSFRWHDNR-UHFFFAOYSA-N
+Sulfallate,CCN(CC)C(=S)SCC(Cl)=C,C=C(Cl)CSC(=S)N(CC)CC,C=C(Cl)CSC(=S)N(CC)CC,0,[],False,False,XJCLWVXTCRQIDI-UHFFFAOYSA-N
+Chloroethane,ClCC,CCCl,CCCl,0,[],False,False,HRYZWHHZPQKTII-UHFFFAOYSA-N
+Mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,0,[],False,False,OKIBNKKYNPBDRS-UHFFFAOYSA-N
+Piperine,O=C(C=CC=Cc2ccc1OCOc1c2)N3CCCCC3,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,0,[],False,False,MXXWOMGUGJBKIW-UHFFFAOYSA-N
+cis-2-Pentene,CC/C=C\C,C/C=C\CC,CC=CCC,0,[],True,False,QMMOXUPEWRXHJS-HYXAFXHYSA-N
+thiofanox,CNC(=O)ON=C(CSC)C(C)(C)C ,CNC(=O)ON=C(CSC)C(C)(C)C,CNC(=O)ON=C(CSC)C(C)(C)C,0,[],False,False,FZSVSABTBYGOQH-UHFFFAOYSA-N
+Cyclooctyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCCCC1)C(=O)N2,O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,0,[],False,False,RQNKKIXVVHCBKY-UHFFFAOYSA-N
+butacarb,c1(C(C)(C)C)cc(C(C)(C)C)cc(OC(=O)NC)c1,CNC(=O)Oc1cc(C(C)(C)C)cc(C(C)(C)C)c1,CNC(=O)Oc1cc(C(C)(C)C)cc(C(C)(C)C)c1,0,[],False,False,SLZWBCGZQRRUNG-UHFFFAOYSA-N
+Eriodictyol,Oc2cc(O)c1C(=O)CC(Oc1c2)c3ccc(O)c(O)c3,O=C1CC(c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21,O=C1CC(c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21,1,"[(9, '?')]",False,False,SBHXYTNGIZCORC-UHFFFAOYSA-N
+Benzophenone,O=C(c1ccccc1)c2ccccc2,O=C(c1ccccc1)c1ccccc1,O=C(c1ccccc1)c1ccccc1,0,[],False,False,RWCCWEUUXYIKHB-UHFFFAOYSA-N
+Eicosane,CCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCC,0,[],False,False,CBFCDTFDPHXCNY-UHFFFAOYSA-N
+hydrazobenzene,N(Nc1ccccc1)c2ccccc2 ,c1ccc(NNc2ccccc2)cc1,c1ccc(NNc2ccccc2)cc1,0,[],False,False,YBQZXXMEJHZYMB-UHFFFAOYSA-N
+2-Ethyl-1-butanol,CCC(CC)CO,CCC(CC)CO,CCC(CC)CO,0,[],False,False,TZYRSLHNPKPEFV-UHFFFAOYSA-N
+4-hydroxypyridine,Oc1ccncc1,Oc1ccncc1,Oc1ccncc1,0,[],False,False,GCNTZFIIOFTKIY-UHFFFAOYSA-N
+"cis 1,2-Dichloroethylene",Cl\C=C/Cl,Cl/C=C\Cl,ClC=CCl,0,[],True,False,KFUSEUYYWQURPO-UPHRSURJSA-N
+Methylcyclopentane,CC1CCCC1,CC1CCCC1,CC1CCCC1,0,[],False,False,GDOPTJXRTPNYNR-UHFFFAOYSA-N
+4-Methyl-2-pentanol,CC(C)CC(C)O,CC(C)CC(C)O,CC(C)CC(C)O,1,"[(4, '?')]",False,False,WVYWICLMDOOCFB-UHFFFAOYSA-N
+RTI 11,O2c1ccc(N)cc1N(C)C(=O)c3cc(C)ccc23 ,Cc1ccc2c(c1)C(=O)N(C)c1cc(N)ccc1O2,Cc1ccc2c(c1)C(=O)N(C)c1cc(N)ccc1O2,0,[],False,False,COGWTYZJZRNZQG-UHFFFAOYSA-N
+"2,2-Dimethylpropanol",CC(C)(C)CO,CC(C)(C)CO,CC(C)(C)CO,0,[],False,False,KPSSIOMAKSHJJG-UHFFFAOYSA-N
+Triadimefon,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n2cncn2,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n1cncn1,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n1cncn1,1,"[(6, '?')]",False,False,WURBVZBTWMNKQT-UHFFFAOYSA-N
+Isocarboxazid,Cc1cc(no1)C(=O)NNCc2ccccc2,Cc1cc(C(=O)NNCc2ccccc2)no1,Cc1cc(C(=O)NNCc2ccccc2)no1,0,[],False,False,XKFPYPQQHFEXRZ-UHFFFAOYSA-N
+Propylene,CC=C,C=CC,C=CC,0,[],False,False,QQONPFPTGQHPMA-UHFFFAOYSA-N
+Dichlorophen,Oc1ccc(Cl)cc1Cc2cc(Cl)ccc2O,Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,0,[],False,False,MDNWOSOZYLHTCG-UHFFFAOYSA-N
+Desmedipham,CCOC(=O)Nc2cccc(OC(=O)Nc1ccccc1)c2 ,CCOC(=O)Nc1cccc(OC(=O)Nc2ccccc2)c1,CCOC(=O)Nc1cccc(OC(=O)Nc2ccccc2)c1,0,[],False,False,WZJZMXBKUWKXTQ-UHFFFAOYSA-N
+Anthraquinone,O=C1c2ccccc2C(=O)c3ccccc13,O=C1c2ccccc2C(=O)c2ccccc21,O=C1c2ccccc2C(=O)c2ccccc21,0,[],False,False,RZVHIXYEVGDQDX-UHFFFAOYSA-N
+2-Octanol,CCCCCCC(C)O,CCCCCCC(C)O,CCCCCCC(C)O,1,"[(6, '?')]",False,False,SJWFXCIHNDVPSH-UHFFFAOYSA-N
+Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,0,[],False,False,AMEKQAFGQBKLKX-UHFFFAOYSA-N
+Butylbenzene,CCCCc1ccccc1,CCCCc1ccccc1,CCCCc1ccccc1,0,[],False,False,OCKPCBLVNKHBMX-UHFFFAOYSA-N
+parabanic acid,O=C1NC(=O)C(=O)N1 ,O=C1NC(=O)C(=O)N1,O=C1NC(=O)C(=O)N1,0,[],False,False,ZFLIKDUSUDBGCD-UHFFFAOYSA-N
+Abate,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,0,[],False,False,WWJZWCUNLNYYAU-UHFFFAOYSA-N
+Chlorthalidone,NS(=O)(=O)c1cc(ccc1Cl)C2(O)NC(=O)c3ccccc23,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,1,"[(11, '?')]",False,False,JIVPVXMEBJLZRO-UHFFFAOYSA-N
+Isobutyl acetate,CC(C)COC(=O)C,CC(=O)OCC(C)C,CC(=O)OCC(C)C,0,[],False,False,GJRQTCIYDGXPES-UHFFFAOYSA-N
+"2,2,3-Trimethylbutane",CC(C)C(C)(C)C,CC(C)C(C)(C)C,CC(C)C(C)(C)C,0,[],False,False,ZISSAWUMDACLOM-UHFFFAOYSA-N
+"2,3,3',4,4'6-PCB",Clc1ccc(c(Cl)c1Cl)c2c(Cl)cc(Cl)c(Cl)c2Cl ,Clc1ccc(-c2c(Cl)cc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,Clc1ccc(-c2c(Cl)cc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,0,[],False,False,TZMHVHLTPWKZCI-UHFFFAOYSA-N
+Phthalonitrile,N#Cc1ccccc1C#N,N#Cc1ccccc1C#N,N#Cc1ccccc1C#N,0,[],False,False,XQZYPMVTSDWCCE-UHFFFAOYSA-N
+m-Nitrotoluene,Cc1cccc(c1)N(=O)=O,Cc1cccc([N+](=O)[O-])c1,Cc1cccc([N+](=O)[O-])c1,0,[],False,False,QZYHIOPPLUPUJF-UHFFFAOYSA-N
+halothane,FC(F)(F)C(Cl)Br ,FC(F)(F)C(Cl)Br,FC(F)(F)C(Cl)Br,1,"[(4, '?')]",False,False,BCQZXOMGPXTTIC-UHFFFAOYSA-N
+Oxamyl,CNC(=O)ON=C(SC)C(=O)N(C)C,CNC(=O)ON=C(SC)C(=O)N(C)C,CNC(=O)ON=C(SC)C(=O)N(C)C,0,[],False,False,KZAUOCCYDRDERY-UHFFFAOYSA-N
+Thiometon,CCSCCSP(=S)(OC)OC,CCSCCSP(=S)(OC)OC,CCSCCSP(=S)(OC)OC,0,[],False,False,OPASCBHCTNRLRM-UHFFFAOYSA-N
+2-Methylbutane,CCC(C)C,CCC(C)C,CCC(C)C,0,[],False,False,QWTDNUCVQCZILF-UHFFFAOYSA-N
+Stirofos,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,0,[],False,False,UBCKGWBNUIFUST-UHFFFAOYSA-N

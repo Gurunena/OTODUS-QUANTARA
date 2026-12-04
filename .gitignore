@@ -1,0 +1,32 @@
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dataset files - keep original research data local
+dataset/raw/
+datasets/raw/
+
+# Model checkpoints and large artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
