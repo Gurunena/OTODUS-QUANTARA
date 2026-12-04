@@ -1,0 +1,4 @@
+split_strategy,train_records,validation_records,test_records,molecular_overlap_pairs,scaffold_overlap_pairs
+random_row_split,902,113,113,2,63
+molecular_group_split,902,113,113,0,55
+scaffold_group_split,902,113,113,0,0
