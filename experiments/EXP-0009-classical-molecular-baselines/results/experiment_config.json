@@ -1,0 +1,28 @@
+{
+    "experiment": "EXP-0009",
+    "title": "Classical Molecular Baselines - Solubility Prediction",
+    "dataset": "ESOL / Delaney",
+    "records": 1128,
+    "target": "Measured log solubility",
+    "split_seed": 42,
+    "split_counts": {
+        "train": 902,
+        "validation": 113,
+        "test": 113
+    },
+    "alpha_candidates": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+    ],
+    "selection_metric": "Validation MAE",
+    "test_set_used": false,
+    "models": [
+        "Mean Baseline",
+        "Descriptor Ridge",
+        "Fingerprint Ridge",
+        "Combined Ridge"
+    ]
+}
