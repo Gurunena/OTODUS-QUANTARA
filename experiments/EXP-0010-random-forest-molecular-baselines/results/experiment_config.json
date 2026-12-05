@@ -1,0 +1,39 @@
+{
+    "experiment": "EXP-0010",
+    "title": "Random Forest Molecular Baselines",
+    "dataset": "ESOL / Delaney",
+    "records": 1128,
+    "target": "Measured log solubility",
+    "split_seed": 42,
+    "split_counts": {
+        "train": 902,
+        "validation": 113,
+        "test": 113
+    },
+    "n_estimators": 200,
+    "configurations": [
+        {
+            "max_features": "sqrt",
+            "min_samples_leaf": 1
+        },
+        {
+            "max_features": "sqrt",
+            "min_samples_leaf": 2
+        },
+        {
+            "max_features": 0.5,
+            "min_samples_leaf": 1
+        },
+        {
+            "max_features": 0.5,
+            "min_samples_leaf": 2
+        }
+    ],
+    "selection_metric": "Validation MAE",
+    "test_set_used": false,
+    "representations": [
+        "Descriptors",
+        "Morgan Fingerprints",
+        "Combined"
+    ]
+}
