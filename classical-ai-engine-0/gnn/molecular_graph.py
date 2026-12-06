@@ -116,15 +116,15 @@ def build_molecular_graph(smiles):
         adjacency[start, end] = 1
         adjacency[end, start] = 1
 
-    edge_index = np.array(
+    edge_index = np.asarray(
         edge_indices,
         dtype=np.int64
-    ).T
+    ).reshape(-1, 2).T
 
-    edge_attributes = np.array(
+    edge_attributes = np.asarray(
         edge_attributes,
         dtype=np.float32
-    )
+    ).reshape(-1, 6)
 
     return {
         "node_features": node_features,

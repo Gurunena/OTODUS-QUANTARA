@@ -52,6 +52,12 @@ Random Forest did not outperform Ridge Regression in the evaluated configuration
 - External validation has not been performed.
 - The test partition remains untouched.
 
+## research decision:
+
+1.Keep Combined Ridge as the current leading classical model.
+2.Keep Random Forest as an important nonlinear baseline.
+3.Do not discard fingerprint features; they may be more useful with learned molecular representations.
+
 ## Conclusion
 
 Combined Ridge Regression remains the leading classical baseline. Random Forest provides a useful nonlinear comparison but did not demonstrate superior validation performance.
