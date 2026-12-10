@@ -1,0 +1,82 @@
+{
+    "experiment": "QEXP-0001",
+    "title": "H2 electronic structure and reference energy validation",
+    "generated_utc": "2026-12-10T22:40:13.532824+00:00",
+    "engine": "quantum-engine-0",
+    "molecule": "H2",
+    "geometry": {
+        "label": "H2 (d=0.735 angstrom)",
+        "symbols": [
+            "H",
+            "H"
+        ],
+        "coordinates": [
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.735
+            ]
+        ],
+        "unit": "angstrom",
+        "charge": 0,
+        "multiplicity": 1,
+        "n_atoms": 2,
+        "n_electrons": 2,
+        "bond_length": 0.735,
+        "angstrom_to_bohr": 1.8897261254578281
+    },
+    "basis": "sto-3g",
+    "method": "dhf",
+    "mapping": "jordan_wigner",
+    "charge": 0,
+    "multiplicity": 1,
+    "spin_orbitals": 4,
+    "qubits": 4,
+    "hamiltonian_terms": 15,
+    "electrons": 2,
+    "tolerances": {
+        "energy": 1e-08,
+        "solver_agreement": 1e-10,
+        "sector": 1e-08,
+        "chemical_accuracy": 0.0016
+    },
+    "determinism_repeats": 3,
+    "bond_lengths_angstrom": [
+        0.5,
+        0.735,
+        1.0
+    ],
+    "vqe_used": false,
+    "shots": null,
+    "quantum_hardware_used": false,
+    "cross_validated_with_pyscf": false,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+    },
+    "resources": {
+        "wall_seconds": 1.7253259000135586,
+        "python_peak_traced_mb": 1024.4531574249268,
+        "python_traced_peak_note": "Python traced peak is dominated by a constant ~1 GiB reservation inside PennyLane 0.45.1 Hamiltonian.sparse_matrix(), measured identical at 1, 2, 4 and 8 qubits and therefore independent of system size. The reservation is not resident: sampled RSS is the meaningful memory figure.",
+        "python_current_traced_mb": 0.4365262985229492,
+        "process_rss_start_mb": 167.25,
+        "process_rss_peak_sampled_mb": 169.453125,
+        "process_rss_end_mb": 167.296875,
+        "process_rss_growth_mb": 0.046875,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.7422561645507812,
+            "percent_used": 90.4
+        }
+    }
+}

@@ -1,0 +1,174 @@
+{
+    "experiment": "QEXP-0001",
+    "title": "H2 electronic structure and reference energy validation",
+    "generated_utc": "2026-12-10T22:40:13.532824+00:00",
+    "reference": {
+        "geometry": {
+            "label": "H2 (d=0.735 angstrom)",
+            "symbols": [
+                "H",
+                "H"
+            ],
+            "coordinates": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.735
+                ]
+            ],
+            "unit": "angstrom",
+            "charge": 0,
+            "multiplicity": 1,
+            "n_atoms": 2,
+            "n_electrons": 2,
+            "bond_length": 0.735,
+            "angstrom_to_bohr": 1.8897261254578281
+        },
+        "basis": "sto-3g",
+        "method": "dhf",
+        "mapping": "jordan_wigner",
+        "qubits": 4,
+        "hamiltonian_terms": 15,
+        "hf_reference_state": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "energy_hartree_fock": -1.1169989968863736,
+        "energy_exact_dense_numpy": -1.137306035961688,
+        "energy_exact_sparse_scipy": -1.137306035961688,
+        "dense_sparse_difference": 0.0,
+        "correlation_energy": -0.020307039075314393,
+        "first_excitation_gap": 0.6009359564624015,
+        "lowest_eigenvalues": [
+            -1.137306035961688,
+            -0.5363700794992865,
+            -0.5363700794992863,
+            -0.5246155632929499
+        ],
+        "sectors": {
+            "particle_number": 1.9999999999999998,
+            "total_spin_z": 0.0,
+            "total_spin_squared": 0.0
+        }
+    },
+    "expected": {
+        "energy_hartree_fock": -1.1169989969,
+        "energy_exact_ground_state": -1.137306036,
+        "qubits": 4,
+        "electrons": 2,
+        "energy_tolerance": 1e-08,
+        "solver_agreement_tolerance": 1e-10
+    },
+    "errors": {
+        "hartree_fock_absolute_error": 1.3626433315039321e-11,
+        "exact_ground_state_absolute_error": 3.831202022297475e-11,
+        "dense_sparse_difference": 0.0,
+        "particle_number_error": 2.220446049250313e-16,
+        "total_spin_z_error": 0.0,
+        "total_spin_squared_error": 0.0
+    },
+    "bond_length_scan": {
+        "0.500": -1.0551597940963355,
+        "0.735": -1.137306035961688,
+        "1.000": -1.101150330780173
+    },
+    "determinism_repeats": [
+        {
+            "repeat": 1,
+            "energy_hartree_fock": -1.1169989968863736,
+            "energy_exact_dense_numpy": -1.137306035961688,
+            "energy_exact_sparse_scipy": -1.1373060359616876
+        },
+        {
+            "repeat": 2,
+            "energy_hartree_fock": -1.1169989968863736,
+            "energy_exact_dense_numpy": -1.137306035961688,
+            "energy_exact_sparse_scipy": -1.137306035961688
+        },
+        {
+            "repeat": 3,
+            "energy_hartree_fock": -1.1169989968863736,
+            "energy_exact_dense_numpy": -1.137306035961688,
+            "energy_exact_sparse_scipy": -1.1373060359616876
+        }
+    ],
+    "unit_trap": {
+        "guard_raised_in_to_bohr": true,
+        "guard_raised_in_compute_reference": true,
+        "guard_message": "Geometry H2 (d=0.",
+        "unguarded_energy": -0.8906290383654201,
+        "unguarded_energy_error": 0.24667699759626793,
+        "phase_a_reference_value": -0.89062904,
+        "multiples_of_chemical_accuracy": 154.17312349766746
+    },
+    "checks": [
+        {
+            "check": 1,
+            "name": "Reference energies match frozen values",
+            "passed": true,
+            "detail": "|dE_HF| = 1.363e-11 Ha, |dE0| = 3.831e-11 Ha, tolerance 1e-08; qubits = 4 (expected 4)"
+        },
+        {
+            "check": 2,
+            "name": "numpy dense and scipy sparse diagonalisation agree",
+            "passed": true,
+            "detail": "numpy  E0 = -1.137306035962 Ha, scipy  E0 = -1.137306035962 Ha, difference = 0.000e+00 Ha, tolerance 1e-10"
+        },
+        {
+            "check": 3,
+            "name": "Ground state has 2 electrons and is a singlet",
+            "passed": true,
+            "detail": "N = 2.000000000000 (expected 2), S_z = 0.000000000000 (expected 0), S^2 = 0.000000000000 (expected 0)"
+        },
+        {
+            "check": 4,
+            "name": "Bitwise determinism over 3 repeats",
+            "passed": true,
+            "detail": "distinct E_HF values = 1, distinct E0 values = 1; E0 = -1.137306035961688 Ha"
+        },
+        {
+            "check": 5,
+            "name": "E(0.735) is below E(0.5) and E(1.0)",
+            "passed": true,
+            "detail": "E(0.500) = -1.0551597941 Ha, E(0.735) = -1.1373060360 Ha, E(1.000) = -1.1011503308 Ha"
+        },
+        {
+            "check": 6,
+            "name": "Bohr-declared geometry raises before any solver runs",
+            "passed": true,
+            "detail": "GeometryUnitError raised by to_bohr(): True; by compute_reference(): True. Unguarded energy would be -0.89062904 Ha, an error of 0.246677 Ha (154x chemical accuracy)"
+        }
+    ],
+    "all_checks_passed": true,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+    },
+    "resources": {
+        "wall_seconds": 1.7253259000135586,
+        "python_peak_traced_mb": 1024.4531574249268,
+        "python_traced_peak_note": "Python traced peak is dominated by a constant ~1 GiB reservation inside PennyLane 0.45.1 Hamiltonian.sparse_matrix(), measured identical at 1, 2, 4 and 8 qubits and therefore independent of system size. The reservation is not resident: sampled RSS is the meaningful memory figure.",
+        "python_current_traced_mb": 0.4365262985229492,
+        "process_rss_start_mb": 167.25,
+        "process_rss_peak_sampled_mb": 169.453125,
+        "process_rss_end_mb": 167.296875,
+        "process_rss_growth_mb": 0.046875,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.7422561645507812,
+            "percent_used": 90.4
+        }
+    }
+}
