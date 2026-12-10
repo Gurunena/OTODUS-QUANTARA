@@ -1,0 +1,84 @@
+{
+    "experiment": "EXP-0015",
+    "title": "Grouped K-fold comparison of GNN vs Ridge on the ESOL train split",
+    "generated_utc": "2026-12-10T23:51:23.793748+00:00",
+    "dataset": "ESOL / Delaney",
+    "split_source": "experiments/EXP-0007-scaffold-split-robustness/final_split_manifest.csv",
+    "feature_source": "experiments/EXP-0008-classical-molecular-baselines/results/molecular_features.npz",
+    "molecules_used": 902,
+    "groups_used": 551,
+    "split_used": "train",
+    "validation_set_used": false,
+    "test_set_used": false,
+    "test_split_loaded": false,
+    "cross_validation": {
+        "scheme": "GroupKFold",
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "shuffle": true,
+        "random_state": 42,
+        "grouping_column": "group_key"
+    },
+    "fold_verification": {
+        "groups_in_multiple_folds": {},
+        "no_group_in_two_folds": true,
+        "every_molecule_evaluated_once": true,
+        "groups_covered": 551,
+        "expected_groups": 551
+    },
+    "ridge": {
+        "alphas": [
+            0.01,
+            0.1,
+            1.0,
+            10.0,
+            100.0
+        ],
+        "selection": "inner GroupKFold within each outer training part; the outer evaluation fold is never used for selection",
+        "selection_metric": "inner mean MAE"
+    },
+    "gnn": {
+        "hidden_dim": 64,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "optimiser": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "epochs": 100,
+        "epoch_selection": "PRE-REGISTERED fixed epoch count; the final-epoch model is evaluated. No early stopping and no best-epoch selection, which is the bias corrected from EXP-0014.",
+        "seeds": [
+            42,
+            7,
+            21
+        ],
+        "fold_metric": "mean across seeds",
+        "target_standardisation": "per fold, from that fold's training part only"
+    },
+    "paired_comparison": {
+        "metric": "MAE",
+        "comparison": "Molecular GNN minus Combined Ridge",
+        "folds": 5,
+        "mean_difference": 0.06459635802702475,
+        "std_difference": 0.07930444112804332,
+        "min_difference": -0.04322716685068195,
+        "max_difference": 0.19251912976560503,
+        "folds_gnn_lower_mae": 1,
+        "folds_ridge_lower_mae": 4,
+        "significance_claimed": false,
+        "significance_note": "With 5 folds and a sign count this coarse, no significance test is reported and none should be inferred. The folds are also not independent: they share 4/5 of their training data, which violates the independence assumption of a paired t-test."
+    },
+    "environment": {
+        "python": "3.12.10",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scikit_learn": "1.9.1"
+    },
+    "resources": {
+        "wall_seconds": 2024.8066502999282,
+        "gnn_wall_seconds": 2016.2609438999789,
+        "gnn_runs": 15,
+        "process_rss_peak_sampled_mb": 336.234375
+    }
+}

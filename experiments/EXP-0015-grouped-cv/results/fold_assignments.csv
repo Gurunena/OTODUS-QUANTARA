@@ -1,0 +1,903 @@
+original_index,compound_id,smiles,group_key,target,evaluation_fold
+0,Amigdalin,OCC3OC(OCC2OC(OC(C#N)c1ccccc1)C(O)C(O)C2O)C(O)C(O)C3O ,SCAFFOLD::c1ccc(COC2CCCC(COC3CCCCO3)O2)cc1,-0.77,2
+1,Fenfuram,Cc1occc1C(=O)Nc2ccccc2,SCAFFOLD::O=C(Nc1ccccc1)c1ccoc1,-3.3,2
+2,citral,CC(C)=CCCC(C)=CC(=O),ACYCLIC::CC(C)=CCCC(C)=CC=O,-2.06,5
+3,Picene,c1ccc2c(c1)ccc3c2ccc4c5ccccc5ccc43,SCAFFOLD::c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,-7.87,1
+4,Thiophene,c1ccsc1,SCAFFOLD::c1ccsc1,-1.33,4
+7,Estradiol,CC12CCC3C(CCc4cc(O)ccc34)C2CCC1O,SCAFFOLD::c1ccc2c(c1)CCC1C2CCC2CCCC21,-5.03,1
+8,Dieldrin,ClC4=C(Cl)C5(Cl)C3C1CC(C2OC12)C3C4(Cl)C5(Cl)Cl,SCAFFOLD::C1=CC2CC1C1C3CC(C4OC34)C21,-6.29,4
+9,Rotenone,COc5cc4OCC3Oc2c1CC(Oc1ccc2C(=O)C3c4cc5OC)C(C)=C ,SCAFFOLD::O=C1c2ccc3c(c2OC2COc4ccccc4C12)CCO3,-4.42,1
+10,2-pyrrolidone,O=C1CCCN1,SCAFFOLD::O=C1CCCN1,1.07,2
+12,1-Pentene ,CCCC=C,ACYCLIC::C=CCCC,-2.68,5
+13,Primidone,CCC1(C(=O)NCNC1=O)c2ccccc2,SCAFFOLD::O=C1NCNC(=O)C1c1ccccc1,-2.64,3
+14,Tetradecane,CCCCCCCCCCCCCC,ACYCLIC::CCCCCCCCCCCCCC,-7.96,1
+15,2-Chloropropane,CC(C)Cl,ACYCLIC::CC(C)Cl,-1.41,1
+16,2-Methylbutanol,CCC(C)CO,ACYCLIC::CCC(C)CO,-0.47,3
+17,Benzonitrile,N#Cc1ccccc1,SCAFFOLD::c1ccccc1,-1.0,1
+18,Diazinon,CCOP(=S)(OCC)Oc1cc(C)nc(n1)C(C)C,SCAFFOLD::c1cncnc1,-3.64,1
+19,2-Undecanol,CCCCCCCCCC(C)O,ACYCLIC::CCCCCCCCCC(C)O,-2.94,2
+21,Lenacil,O=c2[nH]c1CCCc1c(=O)n2C3CCCCC3,SCAFFOLD::O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,-4.593999999999999,2
+22,Phorate,CCOP(=S)(OCC)SCSCC,ACYCLIC::CCOP(=S)(OCC)SCSCC,-4.11,1
+23,Phenacetin,CCOc1ccc(NC(=O)C)cc1,SCAFFOLD::c1ccccc1,-2.35,1
+24,Dinitramine,CCN(CC)c1c(cc(c(N)c1N(=O)=O)C(F)(F)F)N(=O)=O,SCAFFOLD::c1ccccc1,-5.47,1
+25,1-Heptanol,CCCCCCCO,ACYCLIC::CCCCCCCO,-1.81,2
+26,Theophylline,Cn1c(=O)n(C)c2nc[nH]c2c1=O,SCAFFOLD::O=c1[nH]c(=O)c2[nH]cnc2[nH]1,-1.39,5
+29,Methyl octanoate,CCCCCCCC(=O)OC,ACYCLIC::CCCCCCCC(=O)OC,-3.17,4
+30,"1,4-Diethylbenzene ",CCc1ccc(CC)cc1,SCAFFOLD::c1ccccc1,-3.75,1
+31,Terbufos,CCOP(=S)(OCC)SCSC(C)(C)C,ACYCLIC::CCOP(=S)(OCC)SCSC(C)(C)C,-4.755,3
+32,Phenmedipham,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,SCAFFOLD::O=C(Nc1ccccc1)Oc1ccccc1,-4.805,3
+33,"1,1-Dichloroethylene",ClC(=C)Cl,ACYCLIC::C=C(Cl)Cl,-1.64,1
+34,1-Methylfluorene,Cc1cccc2c1Cc3ccccc32,SCAFFOLD::c1ccc2c(c1)Cc1ccccc1-2,-5.22,3
+35,Valeraldehyde,CCCCC=O,ACYCLIC::CCCCC=O,-0.85,3
+36,Diphenylamine,N(c1ccccc1)c2ccccc2,SCAFFOLD::c1ccc(Nc2ccccc2)cc1,-3.5039999999999996,3
+37,Fenothiocarb,CN(C)C(=O)SCCCCOc1ccccc1,SCAFFOLD::c1ccccc1,-3.927,1
+38,Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,SCAFFOLD::C1CCNCC1,-4.15,3
+39,1-Iodoheptane,CCCCCCCI,ACYCLIC::CCCCCCCI,-4.81,1
+41,4-Pentene-1-ol,OCCCC=C,ACYCLIC::C=CCCCO,-0.15,5
+42,Cyclobutyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCC1)C(=O)N2,SCAFFOLD::O=C1NC(=O)C2(CCC2)C(=O)N1,-1.655,5
+44,Isopropyl formate,CC(C)OC=O,ACYCLIC::CC(C)OC=O,-0.63,1
+45,2-Heptanol ,CCCCCC(C)O,ACYCLIC::CCCCCC(C)O,-1.55,5
+46,p-Bromoacetanilide,CC(=O)Nc1ccc(Br)cc1,SCAFFOLD::c1ccccc1,-3.083,1
+47,brompyrazone,c1ccccc1n2ncc(N)c(Br)c2(=O),SCAFFOLD::O=c1cccnn1-c1ccccc1,-3.127,5
+48,nifedipine,COC(=O)C1=C(C)NC(=C(C1c2ccccc2N(=O)=O)C(=O)OC)C ,SCAFFOLD::C1=CC(c2ccccc2)C=CN1,-4.76,2
+49,"2,7-dimethylquinoline",c2c(C)cc1nc(C)ccc1c2 ,SCAFFOLD::c1ccc2ncccc2c1,-1.94,1
+50,1-Octyne ,CCCCCCC#C,ACYCLIC::C#CCCCCCC,-3.66,1
+51,cyclobarbital,CCC1(C(=O)NC(=O)NC1=O)C2=CCCCC2 ,SCAFFOLD::O=C1NC(=O)C(C2=CCCCC2)C(=O)N1,-2.17,3
+52,Chrysene,c1ccc2c(c1)ccc3c4ccccc4ccc23,SCAFFOLD::c1ccc2c(c1)ccc1c3ccccc3ccc21,-8.057,1
+55,2-Methylphenol,Cc1ccccc1O,SCAFFOLD::c1ccccc1,-0.62,1
+56,"2,2,5-Trimethylhexane",CC(C)CCC(C)(C)C,ACYCLIC::CC(C)CCC(C)(C)C,-5.05,1
+58,6-Methylchrysene,Cc1cc2c3ccccc3ccc2c4ccccc14,SCAFFOLD::c1ccc2c(c1)ccc1c3ccccc3ccc21,-6.57,1
+59,2-Pentanone,CCCC(=O)C,ACYCLIC::CCCC(C)=O,-0.19,1
+61,Methyl butyrate,CCCOC(=O)CC,ACYCLIC::CCCOC(=O)CC,-0.82,5
+63,p-Aminophenol,Nc1ccc(O)cc1,SCAFFOLD::c1ccccc1,-0.8,1
+64,Benznidazole,O=C(Cn1ccnc1N(=O)=O)NCc2ccccc2,SCAFFOLD::O=C(Cn1ccnc1)NCc1ccccc1,-2.81,5
+65,"Atovaquone(0,430mg/ml) - neutral",OC4=C(C1CCC(CC1)c2ccc(Cl)cc2)C(=O)c3ccccc3C4=O,SCAFFOLD::O=C1C=C(C2CCC(c3ccccc3)CC2)C(=O)c2ccccc21,-5.931,3
+67,Pyrazinamide,NC(=O)c1cnccn1,SCAFFOLD::c1cnccn1,-0.667,1
+68,Carbromal,CCC(Br)(CC)C(=O)NC(N)=O,ACYCLIC::CCC(Br)(CC)C(=O)NC(N)=O,-2.68,4
+70,nitrofurantoin,O=C2CN(N=Cc1ccc(o1)N(=O)=O)C(=O)N2 ,SCAFFOLD::O=C1CN(N=Cc2ccco2)C(=O)N1,-3.38,4
+71,Nitrofen,Clc2ccc(Oc1ccc(cc1)N(=O)=O)c(Cl)c2,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-5.46,2
+72,Camphor,CC1(C)C2CCC1(C)C(=O)C2,SCAFFOLD::O=C1CC2CCC1C2,-1.96,1
+73,5-Allyl-5-phenylbarbital,O=C1NC(=O)NC(=O)C1(CC=C)c1ccccc1,SCAFFOLD::O=C1NC(=O)C(c2ccccc2)C(=O)N1,-2.369,2
+74,Pentyl propanoate,CCCCC(=O)OCC,ACYCLIC::CCCCC(=O)OCC,-2.25,3
+75,Isopentyl acetate,CC(C)CCOC(=O)C,ACYCLIC::CC(=O)OCCC(C)C,-1.92,2
+78,1-Bromopropane,CCCBr,ACYCLIC::CCCBr,-1.73,4
+79,Propiconazole,CCCC1COC(Cn2cncn2)(O1)c3ccc(Cl)cc3Cl,SCAFFOLD::c1ccc(C2(Cn3cncn3)OCCO2)cc1,-3.4930000000000003,3
+80,Formothion,COP(=S)(OC)SCC(=O)N(C)C=O,ACYCLIC::COP(=S)(OC)SCC(=O)N(C)C=O,-1.995,4
+82,Thiourea,NC(=S)N,ACYCLIC::NC(N)=S,0.32,3
+83,p-Xylene ,Cc1ccc(C)cc1,SCAFFOLD::c1ccccc1,-2.77,1
+84,"1,2-Diethylbenzene",CCc1ccccc1CC,SCAFFOLD::c1ccccc1,-3.28,1
+85,Hexachloroethane,ClC(Cl)(Cl)C(Cl)(Cl)Cl,ACYCLIC::ClC(Cl)(Cl)C(Cl)(Cl)Cl,-3.67,5
+86,Flucythrinate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c3ccc(OC(F)F)cc3,SCAFFOLD::O=C(Cc1ccccc1)OCc1cccc(Oc2ccccc2)c1,-6.876,3
+87,1-Nitropropane,CCCN(=O)=O,ACYCLIC::CCC[N+](=O)[O-],-0.8,4
+88,Menthone,CC(C)C1CCC(C)CC1=O,SCAFFOLD::O=C1CCCCC1,-2.35,3
+89,RTI 24,CCN2c1cc(Cl)ccc1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2ccccc2Nc2ncccc21,-5.36,3
+90,"2,3-Dichloronitrobenzene",O=N(=O)c1c(Cl)c(Cl)ccc1,SCAFFOLD::c1ccccc1,-3.48,1
+91,thiamylal,CCCC(C)C1(CC=C)C(=O)NC(=S)NC1=O ,SCAFFOLD::O=C1CC(=O)NC(=S)N1,-3.46,5
+92,Fluoranthene,c1ccc2c(c1)c3cccc4cccc2c34,SCAFFOLD::c1ccc2c(c1)-c1cccc3cccc-2c13,-6.0,2
+93,Propylisopropylether,CCCOC(C)C,ACYCLIC::CCCOC(C)C,-1.34,3
+95,diethylstilbestrol,CCC(=C(CC)c1ccc(O)cc1)c2ccc(O)cc2 ,SCAFFOLD::C(=Cc1ccccc1)c1ccccc1,-4.07,1
+96,Chlorothalonil,c1(C#N)c(Cl)c(C#N)c(Cl)c(Cl)c(Cl)1,SCAFFOLD::c1ccccc1,-5.64,1
+98,styrene oxide,C1OC1c2ccccc2 ,SCAFFOLD::c1ccc(C2CO2)cc1,-1.6,4
+99,Isopropylbenzene ,CC(C)c1ccccc1,SCAFFOLD::c1ccccc1,-3.27,1
+101,chlorquinox,c2(Cl)c(Cl)c(Cl)c1nccnc1c2(Cl) ,SCAFFOLD::c1ccc2nccnc2c1,-5.43,5
+102,L-arabinose,C1OC(O)C(O)C(O)C1O,SCAFFOLD::C1CCOCC1,0.39,2
+103,Dichloromethane,ClCCl,ACYCLIC::ClCCl,-0.63,4
+105,Methyl formate,COC=O,ACYCLIC::COC=O,0.58,3
+106,o-Nitrophenol,Oc1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-1.74,1
+109,Inosine,OCC1OC(C(O)C1O)n2cnc3c(O)ncnc23,SCAFFOLD::c1ncc2ncn(C3CCCO3)c2n1,-1.23,3
+110,Ioxynil,Oc1c(I)cc(C#N)cc1I,SCAFFOLD::c1ccccc1,-3.61,1
+111,Niclosamide,Oc1ccc(Cl)cc1C(=O)Nc2ccc(cc2Cl)N(=O)=O,SCAFFOLD::O=C(Nc1ccccc1)c1ccccc1,-4.7,1
+112,Pentane,CCCCC,ACYCLIC::CCCCC,-3.18,1
+113,Phenol,c1ccccc1O,SCAFFOLD::c1ccccc1,0.0,1
+115,theobromine,Cn1cnc2n(C)c(=O)[nH]c(=O)c12 ,SCAFFOLD::O=c1[nH]c(=O)c2[nH]cnc2[nH]1,-2.523,5
+116,Isoquinoline,c1ccc2cnccc2c1,SCAFFOLD::c1ccc2cnccc2c1,-1.45,5
+117,Anilofos,COP(=S)(OC)SCC(=O)N(C(C)C)c1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-4.4319999999999995,1
+118,Hexylbenzene ,CCCCCCc1ccccc1,SCAFFOLD::c1ccccc1,-5.21,1
+120,2-Methyl-1-Pentene,CCCC(=C)C,ACYCLIC::C=C(C)CCC,-3.03,5
+121,"2,3,4-Trimethylpentane",CC(C)C(C)C(C)C,ACYCLIC::CC(C)C(C)C(C)C,-4.8,1
+122,Pentachlorobenzene,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-5.65,1
+123,m-Nitrophenol,Oc1cccc(c1)N(=O)=O,SCAFFOLD::c1ccccc1,-1.01,1
+124,1-Decene,CCCCCCCCC=C,ACYCLIC::C=CCCCCCCCC,-5.51,2
+125,Glyceryl triacetate,CC(=O)OCC(COC(=O)C)OC(=O)C,ACYCLIC::CC(=O)OCC(COC(C)=O)OC(C)=O,-0.6,5
+126,dimethirimol,CCCCc1c(C)nc(nc1O)N(C)C ,SCAFFOLD::c1cncnc1,-2.24,1
+129,1-Bromoheptane,CCCCCCCBr,ACYCLIC::CCCCCCCBr,-4.43,1
+132,ethiofencarb,CCSCc1ccccc1OC(=O)NC ,SCAFFOLD::c1ccccc1,-2.09,1
+133,Malonic acid diethylester,CCOC(=O)CC(=O)OCC,ACYCLIC::CCOC(=O)CC(=O)OCC,-0.82,4
+134,d-Limonene,CC1=CCC(CC1)C(C)=C,SCAFFOLD::C1=CCCCC1,-4.26,2
+135,Indan,C1Cc2ccccc2C1,SCAFFOLD::c1ccc2c(c1)CCC2,-3.04,3
+136,p-t-Butylphenol,CC(C)(C)c1ccc(O)cc1,SCAFFOLD::c1ccccc1,-2.41,1
+137,Cyclopropyl-5-spirobarbituric acid,O=C2NC(=O)C1(CC1)C(=O)N2 ,SCAFFOLD::O=C1NC(=O)C2(CC2)C(=O)N1,-1.886,1
+138,m-Chloroiodobenzene,Clc1cccc(I)c1,SCAFFOLD::c1ccccc1,-3.55,1
+140,trans-2-Pentene ,CC/C=C/C,ACYCLIC::C/C=C/CC,-2.54,5
+142,Trichloroethylene,ClC=C(Cl)Cl,ACYCLIC::ClC=C(Cl)Cl,-1.96,1
+144,m-Xylene ,Cc1cccc(C)c1,SCAFFOLD::c1ccccc1,-2.82,1
+146,Methanol,CO,ACYCLIC::CO,1.57,5
+148,2-Butanone,CCC(=O)C,ACYCLIC::CCC(C)=O,0.52,5
+150,tubercidin,Nc1ncnc2n(ccc12)C3OC(CO)C(O)C3O ,SCAFFOLD::c1ncc2ccn(C3CCCO3)c2n1,-1.95,5
+151,"1,3-Benzenediol",Oc1cccc(O)c1,SCAFFOLD::c1ccccc1,0.81,1
+152,1-Hexanol,CCCCCCO,ACYCLIC::CCCCCCO,-1.24,3
+153,1-Chloropentane,CCCCCCl,ACYCLIC::CCCCCCl,-2.73,2
+154,"1,3-Butadiene",C=CC=C,ACYCLIC::C=CC=C,-1.87,1
+155,Propyl acetate,CCCOC(=O)C,ACYCLIC::CCCOC(C)=O,-0.72,1
+156,"5,6,7,8-tetrahydro-2-naphthol",Oc2ccc1CCCCc1c2 ,SCAFFOLD::c1ccc2c(c1)CCCC2,-1.99,5
+157,chloroacetamide,NC(=O)CCl ,ACYCLIC::NC(=O)CCl,-0.02,3
+158,Iodofenphos,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,SCAFFOLD::c1ccccc1,-6.62,1
+159,4-Chlorotoluene,Cc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-3.08,1
+160,Metribuzin,CSc1nnc(c(=O)n1N)C(C)(C)C,SCAFFOLD::O=c1cnnc[nH]1,-2.253,1
+161,Tricresyl phosphate,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc3ccccc3C)cc1,SCAFFOLD::O=P(Oc1ccccc1)(Oc1ccccc1)Oc1ccccc1,-6.01,3
+162,Caproaldehyde,CCCCCC=O,ACYCLIC::CCCCCC=O,-1.3,4
+163,Butamben,CCCCOC(=O)c1ccc(N)cc1,SCAFFOLD::c1ccccc1,-3.082,1
+164,RTI 3,O2c1cc(C)ccc1N(C)C(=O)c3cc(N)cnc23 ,SCAFFOLD::O=C1Nc2ccccc2Oc2ncccc21,-3.043,4
+165,Nerol,CC(C)=CCC/C(C)=C\CO,ACYCLIC::CC(C)=CCC/C(C)=C\CO,-2.46,2
+168,Nitroethane,CCN(=O)=O,ACYCLIC::CC[N+](=O)[O-],-0.22,5
+169,Ethalfluralin,CCN(CC(C)=C)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,SCAFFOLD::c1ccccc1,-6.124,1
+170,"1,2,3,4-Tetrachlorobenzene",Clc1ccc(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-4.57,1
+171,Meprobamate,CCCC(C)(COC(N)=O)COC(N)=O ,ACYCLIC::CCCC(C)(COC(N)=O)COC(N)=O,-1.807,3
+172,pregnenolone,CC(=O)C3CCC4C2CC=C1CC(O)CCC1(C)C2CCC34C ,SCAFFOLD::C1=C2CCCCC2C2CCC3CCCC3C2C1,-4.65,5
+173,Iodomethane,CI,ACYCLIC::CI,-1.0,5
+174,cycloheximide,CC1CC(C)C(=O)C(C1)C(O)CC2CC(=O)NC(=O)C2 ,SCAFFOLD::O=C1CC(CCC2CCCCC2=O)CC(=O)N1,-1.13,2
+176,isophorone,CC1=CC(=O)CC(C)(C)C1 ,SCAFFOLD::O=C1C=CCCC1,-1.06,2
+178,5-Nonanone,CCCCC(=O)CCCC,ACYCLIC::CCCCC(=O)CCCC,-2.58,3
+179,Glutethimide,CCC1(CCC(=O)NC1=O)c2ccccc2 ,SCAFFOLD::O=C1CCC(c2ccccc2)C(=O)N1,-2.3369999999999997,5
+180,3-Methylpentane,CCC(C)CC,ACYCLIC::CCC(C)CC,-3.68,1
+181,Etofenprox,CCOc1ccc(cc1)C(C)(C)COCc3cccc(Oc2ccccc2)c3,SCAFFOLD::c1ccc(CCOCc2cccc(Oc3ccccc3)c2)cc1,-8.6,2
+182,Methaqualone,Cc1ccccc1n3c(C)nc2ccccc2c3=O,SCAFFOLD::O=c1c2ccccc2ncn1-c1ccccc1,-2.925,3
+183,Chloroacetonitrile,ClCC#N,ACYCLIC::N#CCCl,-0.092,5
+184,Trichloronate,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-5.752000000000001,1
+186,Pyridazine,c1ccnnc1,SCAFFOLD::c1ccnnc1,1.1,1
+187,"1,2,3,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-4.63,1
+188,Diosgenin,C1C(O)CCC2(C)CC3CCC4(C)C5(C)CC6OCC(C)CC6OC5CC4C3C=C21,SCAFFOLD::C1=C2CCCCC2CC2CCC3C4CC5OCCCC5OC4CC3C12,-7.32,5
+189,o-Aminophenol,Nc1ccccc1O,SCAFFOLD::c1ccccc1,-0.72,1
+190,Ethyl nonanoate,CCCCCCCCC(=O)OCC,ACYCLIC::CCCCCCCCC(=O)OCC,-3.8,1
+191,metalaxyl,COCC(=O)N(C(C)C(=O)OC)c1c(C)cccc1C ,SCAFFOLD::c1ccccc1,-1.601,1
+192,Propoxur,CNC(=O)Oc1ccccc1OC(C)C,SCAFFOLD::c1ccccc1,-2.05,1
+193,2-Chlorobutane,CCC(C)Cl,ACYCLIC::CCC(C)Cl,-1.96,4
+195,Oxadiazon,CC(C)Oc1cc(c(Cl)cc1Cl)n2nc(oc2=O)C(C)(C)C,SCAFFOLD::O=c1ocnn1-c1ccccc1,-5.696000000000001,3
+196,1-Hexyne ,CCCCC#C,ACYCLIC::C#CCCCC,-2.36,1
+197,1-Nonyne ,CCCCCCCC#C,ACYCLIC::C#CCCCCCCC,-4.24,4
+198,2-Chlorotoluene,Cc1ccccc1Cl,SCAFFOLD::c1ccccc1,-3.52,1
+199,Diisopropyl ether ,CC(C)OC(C)C,ACYCLIC::CC(C)OC(C)C,-1.1,1
+200,Dapsone,Nc1ccc(cc1)S(=O)(=O)c2ccc(N)cc2,SCAFFOLD::O=S(=O)(c1ccccc1)c1ccccc1,-3.094,4
+201,Methyl hydrazine,CNN,ACYCLIC::CNN,1.34,4
+202,Propyne,CC#C,ACYCLIC::C#CC,-0.41,1
+203,Phoxim,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,SCAFFOLD::c1ccccc1,-4.862,1
+204,Propetamphos,CCNP(=S)(OC)OC(=CC(=O)OC(C)C)C,ACYCLIC::CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,-3.408,4
+205,Acrolein,C=CC=O,ACYCLIC::C=CC=O,0.57,2
+206,Hypoxanthine,O=c1[nH]cnc2nc[nH]c12 ,SCAFFOLD::O=c1[nH]cnc2nc[nH]c12,-2.296,4
+207,6-hydroxyquinoline,Oc2ccc1ncccc1c2 ,SCAFFOLD::c1ccc2ncccc2c1,-2.16,1
+208,Fluorobenzene,Fc1ccccc1,SCAFFOLD::c1ccccc1,-1.8,1
+209,1-Chloropropane,CCCCl,ACYCLIC::CCCCl,-1.47,4
+210,Ethyl acetate,CCOC(=O)C,ACYCLIC::CCOC(C)=O,-0.04,5
+211,"2,2-Dimethylpentane",CCCC(C)(C)C,ACYCLIC::CCCC(C)(C)C,-4.36,2
+212,Pentamethylbenzene,Cc1cc(C)c(C)c(C)c1C,SCAFFOLD::c1ccccc1,-4.0,1
+213,eucalyptol,CC12CCC(CC1)C(C)(C)O2 ,SCAFFOLD::C1CC2CCC1CO2,-1.64,1
+214,dibutyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,ACYCLIC::CCCCOC(=O)CCCCCCCCC(=O)OCCCC,-3.8960000000000004,5
+217,Carvone,CC(=C)C1CC=C(C)C(=O)C1,SCAFFOLD::O=C1C=CCCC1,-2.06,2
+218,Carbophenthion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-5.736000000000001,1
+219,"Etoposide (148-167,25mg/ml)",COc1cc(cc(OC)c1O)C6C2C(COC2=O)C(OC4OC3COC(C)OC3C(O)C4O)c7cc5OCOc5cc67,SCAFFOLD::O=C1OCC2C(OC3CCC4OCOCC4O3)c3cc4c(cc3C(c3ccccc3)C12)OCO4,-3.571,3
+220,Perylene,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,SCAFFOLD::c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,-8.804,4
+221,"2,4-Dinitrotoluene",Cc1ccc(cc1N(=O)=O)N(=O)=O,SCAFFOLD::c1ccccc1,-2.82,1
+223,Formetanate,CNC(=O)Oc1cccc(N=CN(C)C)c1,SCAFFOLD::c1ccccc1,-2.34,1
+225,nevirapine,Cc3ccnc4N(C1CC1)c2ncccc2C(=O)Nc34 ,SCAFFOLD::O=C1Nc2cccnc2N(C2CC2)c2ncccc21,-3.19,1
+226,Isazofos,CCOP(=S)(OCC)Oc1nc(Cl)n(n1)C(C)C,SCAFFOLD::c1nc[nH]n1,-3.658,1
+227,"2-Methyl-1,3-Butadiene ",CC(=C)C=C,ACYCLIC::C=CC(=C)C,-2.03,2
+228,linalool,CC(C)=CCCC(O)(C)C=C,ACYCLIC::C=CC(C)(O)CCC=C(C)C,-1.99,4
+229,Fenthion,COP(=S)(OC)Oc1ccc(SC)c(C)c1,SCAFFOLD::c1ccccc1,-4.57,1
+232,Epiandrosterone,CC34CCC1C(CCC2CC(O)CCC12C)C3CCC4=O,SCAFFOLD::O=C1CCC2C1CCC1C3CCCCC3CCC21,-4.16,2
+233,mannitol,OCC(O)C(O)C(O)C(O)CO ,ACYCLIC::OCC(O)C(O)C(O)C(O)CO,0.06,2
+236,Phenylthiourea,NC(=S)Nc1ccccc1,SCAFFOLD::c1ccccc1,-1.77,1
+237,4-Heptanone,CCCC(=O)CCC,ACYCLIC::CCCC(=O)CCC,-1.3,3
+238,"3,3-Dimethyl-2-butanone",CC(=O)C(C)(C)C,ACYCLIC::CC(=O)C(C)(C)C,-0.72,4
+239,4-Chlorophenol ,Oc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-0.7,1
+240,Cyclohexanone,O=C1CCCCC1,SCAFFOLD::O=C1CCCCC1,-0.6,3
+241,m-Methylaniline,Cc1cccc(N)c1,SCAFFOLD::c1ccccc1,-0.85,1
+242,Trichloroacetonitrile,ClC(Cl)(Cl)C#N,ACYCLIC::N#CC(Cl)(Cl)Cl,-2.168,3
+243,norflurazon,CNc2cnn(c1cccc(c1)C(F)(F)F)c(=O)c2Cl,SCAFFOLD::O=c1cccnn1-c1ccccc1,-4.046,5
+244,2-Decanone,CCCCCCCCC(=O)C,ACYCLIC::CCCCCCCCC(C)=O,-3.3,2
+246,Benzocaine,CCOC(=O)c1ccc(N)cc1,SCAFFOLD::c1ccccc1,-2.616,1
+247,"1,2,4-Trichlorobenzene",Clc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.59,1
+248,Triazolam,Cc3nnc4CN=C(c1ccccc1Cl)c2cc(Cl)ccc2n34,SCAFFOLD::c1ccc(C2=NCc3nncn3-c3ccccc32)cc1,-4.09,4
+249,"1,2-Benzenediol",Oc1ccccc1O,SCAFFOLD::c1ccccc1,0.62,1
+250,Reverse Transcriptase inhibitor 1,CCN2c1ncccc1N(C)C(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-2.62,5
+251,Dimethyl sulfide,CSC,ACYCLIC::CSC,-0.45,1
+252,2-Bromotoluene,Cc1ccccc1Br,SCAFFOLD::c1ccccc1,-2.23,1
+253,O-Ethyl carbamate,CCOC(=O)N,ACYCLIC::CCOC(N)=O,0.85,1
+254,megestrol acetate,CC(=O)OC3(CCC4C2C=C(C)C1=CC(=O)CCC1(C)C2CCC34C)C(C)=O ,SCAFFOLD::O=C1C=C2C=CC3C4CCCC4CCC3C2CC1,-5.35,5
+255,"2,4-Dimethyl-3-pentanol",CC(C)C(O)C(C)C,ACYCLIC::CC(C)C(O)C(C)C,-1.22,4
+257,N-Ethylaniline,CCNc1ccccc1,SCAFFOLD::c1ccccc1,-1.7,1
+260,Dialifor,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,SCAFFOLD::O=C1NC(=O)c2ccccc21,-6.34,4
+262,TEFLUBENZURON,Fc1cccc(F)c1C(=O)NC(=O)Nc2cc(Cl)c(F)c(Cl)c2F ,SCAFFOLD::O=C(NC(=O)c1ccccc1)Nc1ccccc1,-7.28,5
+264,Monuron,CN(C)C(=O)Nc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-2.89,1
+265,Flutriafol,OC(Cn1cncn1)(c2ccc(F)cc2)c3ccccc3F,SCAFFOLD::c1ccc(C(Cn2cncn2)c2ccccc2)cc1,-3.37,2
+267,1-Bromobutane,CCCCBr,ACYCLIC::CCCCBr,-2.37,3
+268,"1,2,4,5-Tetrabromobenzene",Brc1cc(Br)c(Br)cc1Br,SCAFFOLD::c1ccccc1,-6.98,1
+269,4-Methyl-2-pentanone,CC(C)CC(=O)C,ACYCLIC::CC(=O)CC(C)C,-0.74,5
+271,4-Chloroanisole,COc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-2.78,1
+274,Fenitrothion,COP(=S)(OC)Oc1ccc(N(=O)=O)c(C)c1,SCAFFOLD::c1ccccc1,-4.04,1
+276,Sorbitol,OCC(O)C(O)C(O)C(O)CO,ACYCLIC::OCC(O)C(O)C(O)C(O)CO,1.09,2
+277,Ethanethiol,CCS,ACYCLIC::CCS,-0.6,3
+278,"1,1,2-Trichloroethane",ClCC(Cl)Cl,ACYCLIC::ClCC(Cl)Cl,-1.48,2
+279,Pyrolan,CN(C)C(=O)Oc1cc(C)nn1c2ccccc2,SCAFFOLD::c1ccc(-n2cccn2)cc1,-2.09,2
+280,o-Hydroxybenzamide,NC(=O)c1ccccc1O,SCAFFOLD::c1ccccc1,-1.82,1
+281,o-Nitrotoluene,Cc1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-2.33,1
+283,2-Ethyltoluene,CCc1ccccc1C,SCAFFOLD::c1ccccc1,-3.21,1
+284,1-Chloroheptane,CCCCCCCCl,ACYCLIC::CCCCCCCCl,-4.0,3
+286,Bibenzyl ,C(Cc1ccccc1)c2ccccc2,SCAFFOLD::c1ccc(CCc2ccccc2)cc1,-4.62,4
+287,"1,1,2,2-Tetrachloroethane",ClC(Cl)C(Cl)Cl,ACYCLIC::ClC(Cl)C(Cl)Cl,-1.74,5
+288,RTI 23,CCN2c1cc(OC)cc(C)c1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2ccccc2Nc2ncccc21,-5.153,3
+289,2-Methylphenanthrene,Cc1ccc2c(ccc3ccccc32)c1,SCAFFOLD::c1ccc2c(c1)ccc1ccccc12,-5.84,1
+290,dibutylphthalate,CCCCOC(=O)c1ccccc1C(=O)OCCCC ,SCAFFOLD::c1ccccc1,-4.4,1
+291,tetrachloroguaiacol,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl ,SCAFFOLD::c1ccccc1,-4.02,1
+292,Dimecron,CCN(CC)C(=O)C(=CCOP(=O)(OC)OC)Cl,ACYCLIC::CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC,0.523,3
+293,Equilin,CC34CCC1C(=CCc2cc(O)ccc12)C3CCC4=O,SCAFFOLD::O=C1CCC2C3=CCc4ccccc4C3CCC12,-5.282,4
+294,Chlorimuron-ethyl (ph 7),CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c2nc(Cl)cc(OC)n2,SCAFFOLD::O=S(=O)(NNc1ncccn1)c1ccccc1,-4.5760000000000005,1
+295,p-Nitroanisole,COc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.41,1
+296,1-Chlorohexane,CCCCCCCl,ACYCLIC::CCCCCCCl,-3.12,4
+298,Raffinose,OCC1OC(CO)(OC2OC(COC3OC(CO)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C1O,SCAFFOLD::C1CCC(OCC2CCCC(OC3CCCO3)O2)OC1,-0.41,1
+299,hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,ACYCLIC::CCCCCCCCCCCCCCCCCCCCCCCCCC,-8.334,1
+300,RTI 5,CCN2c1ccccc1N(C)C(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2ccccc2Nc2ncccc21,-3.324,3
+301,"1,1-Dichloroethane",CC(Cl)Cl,ACYCLIC::CC(Cl)Cl,-1.29,5
+302,Sulfanilamide,Nc1ccc(cc1)S(N)(=O)=O,SCAFFOLD::c1ccccc1,-1.34,1
+303,Isopropalin,CCCN(CCC)c1c(cc(cc1N(=O)=O)C(C)C)N(=O)=O,SCAFFOLD::c1ccccc1,-6.49,1
+305,Isofenphos,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,SCAFFOLD::c1ccccc1,-4.194,1
+306,"1,2,3-Trichlorobenzene",Clc1cccc(Cl)c1Cl,SCAFFOLD::c1ccccc1,-4.0,1
+307,Tetrachloromethane,ClC(Cl)(Cl)Cl,ACYCLIC::ClC(Cl)(Cl)Cl,-2.31,3
+308,"3,4-Dichloronitrobenzene",O=N(=O)c1cc(Cl)c(Cl)cc1,SCAFFOLD::c1ccccc1,-3.2,1
+309,Cyclooctanol,OC1CCCCCCC1,SCAFFOLD::C1CCCCCCC1,-1.29,3
+311,Dulcin,CCOc1ccc(NC(N)=O)cc1,SCAFFOLD::c1ccccc1,-2.17,1
+313,"1,7-phenantroline",c1cnc2c(c1)ccc3ncccc23,SCAFFOLD::c1cnc2c(c1)ccc1ncccc12,-2.68,5
+315,Anethole,COc1ccc(C=CC)cc1,SCAFFOLD::c1ccccc1,-3.13,1
+316,1-Hexadecanol,CCCCCCCCCCCCCCCCO,ACYCLIC::CCCCCCCCCCCCCCCCO,-7.0,5
+318,adenine,Nc1ncnc2nc[nH]c12 ,SCAFFOLD::c1ncc2[nH]cnc2n1,-2.12,1
+320,Ancymidol,COc1ccc(cc1)C(O)(C2CC2)c3cncnc3 ,SCAFFOLD::c1ccc(C(c2cncnc2)C2CC2)cc1,-2.596,4
+321,Benzo(b)fluoranthene,c1ccc2c(c1)c3cccc4c3c2cc5ccccc54,SCAFFOLD::c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,-8.23,1
+322,Carbanilide,O=C(Nc1ccccc1)Nc2ccccc2,SCAFFOLD::O=C(Nc1ccccc1)Nc1ccccc1,-3.15,4
+323,phenobarbital,CCC1(C(=O)NC(=O)NC1=O)c2ccccc2 ,SCAFFOLD::O=C1NC(=O)C(c2ccccc2)C(=O)N1,-2.322,2
+325,Isoproturon,CC(C)c1ccc(NC(=O)N(C)C)cc1,SCAFFOLD::c1ccccc1,-3.536,1
+326,Azintamide,CCN(CC)C(=O)CSc1ccc(Cl)nn1,SCAFFOLD::c1ccnnc1,-1.716,1
+327,"2,2-Dimethyl-1-butanol",CCC(C)(C)CO,ACYCLIC::CCC(C)(C)CO,-1.04,1
+328,Ethyl pentanoate,CCCOC(=O)CCC,ACYCLIC::CCCOC(=O)CCC,-1.75,5
+329,"2,4,6-Trinitrotoluene",Cc1c(cc(cc1N(=O)=O)N(=O)=O)N(=O)=O,SCAFFOLD::c1ccccc1,-3.22,1
+330,Bensulide,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-4.2,1
+331,Cycloheptane,C1CCCCCC1,SCAFFOLD::C1CCCCCC1,-3.51,2
+332,Propyl formate,CCCOC=O,ACYCLIC::CCCOC=O,-0.49,1
+333,2-Isopropyltoluene,CC(C)c1ccccc1C,SCAFFOLD::c1ccccc1,-3.76,1
+334,m-Chloroaniline,Nc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-1.37,1
+335,"2,4-Dimethylpentane",CC(C)CC(C)C,ACYCLIC::CC(C)CC(C)C,-4.26,1
+336,Dibenzofurane,o1c2ccccc2c3ccccc13,SCAFFOLD::c1ccc2c(c1)oc1ccccc12,-4.6,3
+337,ethofumesate,CCOC2Oc1ccc(OS(C)(=O)=O)cc1C2(C)C,SCAFFOLD::c1ccc2c(c1)CCO2,-3.42,2
+338,Fluometuron,CN(C)C(=O)Nc1cccc(c1)C(F)(F)F,SCAFFOLD::c1ccccc1,-3.43,1
+339,Acridine,c3ccc2nc1ccccc1cc2c3,SCAFFOLD::c1ccc2nc3ccccc3cc2c1,-3.67,5
+340,Cortisone,CC12CC(=O)C3C(CCC4=CC(=O)CCC34C)C2CCC1(O)C(=O)CO,SCAFFOLD::O=C1C=C2CCC3C4CCCC4CC(=O)C3C2CC1,-3.11,1
+341,glucose,OCC1OC(O)C(O)C(O)C1O,SCAFFOLD::C1CCOCC1,0.74,2
+342,3-Methylphenol,Cc1cccc(O)c1,SCAFFOLD::c1ccccc1,-0.68,1
+343,Indapamide,CC2Cc1ccccc1N2NC(=O)c3ccc(Cl)c(c3)S(N)(=O)=O ,SCAFFOLD::O=C(NN1CCc2ccccc21)c1ccccc1,-3.5860000000000003,2
+344,Lovastatin,CCC(C)C(=O)OC2CC(C)C=C3C=CC(C)C(CCC1CC(O)CC(=O)O1)C23 ,SCAFFOLD::O=C1CCCC(CCC2CC=CC3=CCCCC32)O1,-6.005,4
+345,"1,4-Dinitrobenzene",O=N(=O)c1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-3.39,1
+346,Reposal,CCC1(C(=O)NC(=O)NC1=O)C2=CCC3CCC2C3,SCAFFOLD::O=C1NC(=O)C(C2=CCC3CCC2C3)C(=O)N1,-2.696,1
+347,Ethyl decanoate,CCCCCCCCCC(=O)OCC,ACYCLIC::CCCCCCCCCC(=O)OCC,-4.1,4
+348,Fenuron,CN(C)C(=O)Nc1ccccc1,SCAFFOLD::c1ccccc1,-1.6,1
+349,Ethyl propyl ether,CCCOCC,ACYCLIC::CCCOCC,-0.66,4
+350,2-Propanol,CC(C)O,ACYCLIC::CC(C)O,0.43,5
+352,Chlorodibromethane,ClC(Br)Br,ACYCLIC::ClC(Br)Br,-1.9,3
+353,Hexestrol,CCC(C(CC)c1ccc(O)cc1)c2ccc(O)cc2,SCAFFOLD::c1ccc(CCc2ccccc2)cc1,-4.43,4
+354,Malathion,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,ACYCLIC::CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,-3.37,2
+355,Benzylchloride,ClCc1ccccc1,SCAFFOLD::c1ccccc1,-2.39,1
+357,Chlorbromuron,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.924,1
+359,Methyl hexanoate,CCCCCC(=O)OC,ACYCLIC::CCCCCC(=O)OC,-1.87,1
+360,Dimefuron,CN(C)C(=O)Nc1ccc(c(Cl)c1)n2nc(oc2=O)C(C)(C)C,SCAFFOLD::O=c1ocnn1-c1ccccc1,-4.328,3
+361,p-Fluoroacetanilide,CC(=O)Nc1ccc(F)cc1,SCAFFOLD::c1ccccc1,-1.78,1
+362,alachlor,CCc1cccc(CC)c1N(COC)C(=O)CCl ,SCAFFOLD::c1ccccc1,-3.26,1
+363,Cyclohexene,C1CCC=CC1,SCAFFOLD::C1=CCCCC1,-2.59,2
+365,Pyrimidine,c1cncnc1,SCAFFOLD::c1cncnc1,1.1,1
+366,p-Chloronitrobenzene,Clc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.92,1
+367,Methyl propionate,CCC(=O)OC,ACYCLIC::CCC(=O)OC,-0.14,3
+368,o-Chloronitrobenzene,Clc1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-2.55,1
+369,Neburon,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-4.77,1
+370,Buthidazole,CN1CC(O)N(C1=O)c2nnc(s2)C(C)(C)C,SCAFFOLD::O=C1NCCN1c1nncs1,-1.8769999999999998,3
+371,Nitrobenzene,O=N(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-1.8,1
+372,Iodobenzene,Ic1ccccc1,SCAFFOLD::c1ccccc1,-3.01,1
+373,Metolazone,CC2Nc1cc(Cl)c(cc1C(=O)N2c3ccccc3C)S(N)(=O)=O ,SCAFFOLD::O=C1c2ccccc2NCN1c1ccccc1,-3.78,1
+374,Methocarbamol,COc1ccccc1OCC(O)COC(N)=O,SCAFFOLD::c1ccccc1,-0.985,1
+375,butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC ,SCAFFOLD::c1ccccc1,-4.19,1
+376,"2,3-Dichlorophenol",Oc1cccc(Cl)c1Cl,SCAFFOLD::c1ccccc1,-1.3,1
+377,Propyl butyrate,CCCC(=O)OC,ACYCLIC::CCCC(=O)OC,-1.92,2
+378,Propanil,CCC(=O)Nc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.0,1
+379,Triamterene,Nc3nc(N)c2nc(c1ccccc1)c(N)nc2n3,SCAFFOLD::c1ccc(-c2cnc3ncncc3n2)cc1,-2.404,4
+380,Ethyl hexanoate,CCCCCC(=O)OCC,ACYCLIC::CCCCCC(=O)OCC,-2.35,5
+381,chloralose,OCC(O)C2OC1OC(OC1C2O)C(Cl)(Cl)Cl ,SCAFFOLD::C1CC2OCOC2O1,-1.84,5
+382,Amitraz,CN(C=Nc1ccc(C)cc1C)C=Nc2ccc(C)cc2C,SCAFFOLD::C(=Nc1ccccc1)NC=Nc1ccccc1,-5.47,4
+384,1-Octene ,CCCCCCC=C,ACYCLIC::C=CCCCCCC,-4.44,3
+385,p-Methylaniline ,Cc1ccc(N)cc1,SCAFFOLD::c1ccccc1,-1.21,1
+386,aminothiazole,Nc1nccs1 ,SCAFFOLD::c1cscn1,-0.36,5
+387,Metolcarb,c1ccccc1(OC(=O)NC),SCAFFOLD::c1ccccc1,-1.8030000000000002,1
+388,3-Hexanol,CCCC(O)CC,ACYCLIC::CCCC(O)CC,-0.8,4
+391,"1,2,3-Trimethylbenzene ",Cc1cccc(C)c1C,SCAFFOLD::c1ccccc1,-3.2,1
+392,Aminocarb,CNC(=O)Oc1ccc(N(C)C)c(C)c1,SCAFFOLD::c1ccccc1,-2.36,1
+393,2-Nonanol,CCCCCCCC(C)O,ACYCLIC::CCCCCCCC(C)O,-2.74,1
+394,Methyldymron,CN(C(=O)NC(C)(C)c1ccccc1)c2ccccc2,SCAFFOLD::O=C(NCc1ccccc1)Nc1ccccc1,-3.35,5
+395,3-Hexanone,CCCC(=O)CC,ACYCLIC::CCCC(=O)CC,-0.83,3
+396,bromoxynil,Oc1c(Br)cc(C#N)cc1Br ,SCAFFOLD::c1ccccc1,-3.33,1
+398,Mefenacet,CN(C(=O)COc1nc2ccccc2s1)c3ccccc3,SCAFFOLD::O=C(COc1nc2ccccc2s1)Nc1ccccc1,-4.873,2
+399,5-hydroxyquinoline,Oc1cccc2ncccc12 ,SCAFFOLD::c1ccc2ncccc2c1,-2.54,1
+400,Carboxin,CC1=C(SCCO1)C(=O)Nc2ccccc2,SCAFFOLD::O=C(Nc1ccccc1)C1=COCCS1,-3.14,4
+402,Pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-4.28,1
+403,Bromochloromethane,ClCBr,ACYCLIC::ClCBr,-0.89,4
+406,benzylurea,NC(=O)NCc1ccccc1 ,SCAFFOLD::c1ccccc1,-0.95,1
+407,Chlortoluron,CN(C)C(=O)Nc1ccc(C)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.483,1
+408,Linuron,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.592,1
+409,Cycloheptanol,OC1CCCCCC1,SCAFFOLD::C1CCCCCC1,-0.88,2
+410,Thiamphenicol,CS(=O)(=O)c1ccc(cc1)C(O)C(CO)NC(=O)C(Cl)Cl ,SCAFFOLD::c1ccccc1,-2.154,1
+411,thiopental,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O ,SCAFFOLD::O=C1CC(=O)NC(=S)N1,-3.36,5
+412,acetazolamide,CC(=O)Nc1nnc(s1)S(N)(=O)=O ,SCAFFOLD::c1nncs1,-2.36,2
+413,p-Nitrophenol,Oc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-0.74,1
+414,Aldrin,ClC1=C(Cl)C2(Cl)C3C4CC(C=C4)C3C1(Cl)C2(Cl)Cl,SCAFFOLD::C1=CC2CC1C1C3C=CC(C3)C21,-6.307,5
+415,Tetrahydrofurane ,C1CCOC1,SCAFFOLD::C1CCOC1,0.49,3
+416,o-Nitroaniline,Nc1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-1.96,1
+418,phenylbutazone,CCCCC1C(=O)N(N(C1=O)c2ccccc2)c3ccccc3 ,SCAFFOLD::O=C1CC(=O)N(c2ccccc2)N1c1ccccc1,-3.81,3
+419,"2,6-Dinitrotoluene",Cc1c(cccc1N(=O)=O)N(=O)=O,SCAFFOLD::c1ccccc1,-3.0,1
+422,captafol,ClC(Cl)C(Cl)(Cl)SN2C(=O)C1CC=CCC1C2=O ,SCAFFOLD::O=C1NC(=O)C2CC=CCC12,-5.4,3
+423,"1,2,4-tribromobenzene",c1(Br)c(Br)cc(Br)cc1,SCAFFOLD::c1ccccc1,-4.5,1
+426,Carvacrol,c1(O)c(C)ccc(C(C)C)c1,SCAFFOLD::c1ccccc1,-2.08,1
+427,rhodanine,C1SC(=S)NC1(=O),SCAFFOLD::O=C1CSC(=S)N1,-1.77,5
+428,Morin,Oc1ccc(c(O)c1)c3oc2cc(O)cc(O)c2c(=O)c3O ,SCAFFOLD::O=c1cc(-c2ccccc2)oc2ccccc12,-3.083,5
+429,Kepone,ClC1(C(=O)C2(Cl)C3(Cl)C14Cl)C5(Cl)C2(Cl)C3(Cl)C(Cl)(Cl)C45Cl,SCAFFOLD::O=C1C2C3C4CC5C3C1C5C42,-5.2589999999999995,3
+430,Disulfiram,CCN(CC)C(=S)SSC(=S)N(CC)CC,ACYCLIC::CCN(CC)C(=S)SSC(=S)N(CC)CC,-4.86,2
+432,Dienochlor,ClC1=C(Cl)C(Cl)(C(=C1Cl)Cl)C2(Cl)C(=C(Cl)C(=C2Cl)Cl)Cl,SCAFFOLD::C1=CC(C2C=CC=C2)C=C1,-7.278,1
+433,chlordimeform,CN(C)C=Nc1ccc(Cl)cc1C,SCAFFOLD::c1ccccc1,-2.86,1
+434,Equilenin,CC34CCc1c(ccc2cc(O)ccc12)C3CCC4=O,SCAFFOLD::O=C1CCC2c3ccc4ccccc4c3CCC12,-5.24,4
+435,1-Octanol,CCCCCCCCO,ACYCLIC::CCCCCCCCO,-2.39,3
+436,Diethyl sulfide,CCSCC,ACYCLIC::CCSCC,-1.34,2
+437,"1,2-Dichloroethane",ClCCCl,ACYCLIC::ClCCCl,-1.06,3
+438,2-Chloro-2-methylbutane,CCC(C)(C)Cl,ACYCLIC::CCC(C)(C)Cl,-2.51,5
+439,1-Chloro-2-bromoethane,ClCCBr,ACYCLIC::ClCCBr,-1.32,4
+440,p-Nitroaniline,Nc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.37,1
+441,Lactose,OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(O)C(O)C1O,SCAFFOLD::C1CCC(OC2CCCOC2)OC1,-0.244,3
+442,RTI 2,CCN2c1ncccc1N(CC)C(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-2.86,5
+443,Chlorobenzene,Clc1ccccc1,SCAFFOLD::c1ccccc1,-2.38,1
+445,p-Bromoiodobenzene,Brc1ccc(I)cc1,SCAFFOLD::c1ccccc1,-4.56,1
+446,3-Methyl-3-pentanol,CCC(C)(O)CC,ACYCLIC::CCC(C)(O)CC,-0.36,1
+447,Pentylbenzene,CCCCCc1ccccc1,SCAFFOLD::c1ccccc1,-4.64,1
+448,allantoin,NC(=O)NC1NC(=O)NC1=O ,SCAFFOLD::O=C1CNC(=O)N1,-1.6,1
+453,RTI 19,CCN2c1ccccc1N(C)C(=O)c3ccccc23 ,SCAFFOLD::O=C1Nc2ccccc2Nc2ccccc21,-4.749,3
+454,2-Hexanol,CCCCC(C)O,ACYCLIC::CCCCC(C)O,-0.89,1
+456,Etomidate,CCOC(=O)c1cncn1C(C)c2ccccc2,SCAFFOLD::c1ccc(Cn2ccnc2)cc1,-4.735,4
+457,"3,4-Dichlorophenol",Oc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-1.25,1
+459,Benzoxazole,c2ccc1ocnc1c2,SCAFFOLD::c1ccc2ocnc2c1,-1.16,1
+460,1-Pentanol,CCCCCO,ACYCLIC::CCCCCO,-0.6,4
+461,"N,N-Diethylaniline",CCN(CC)c1ccccc1,SCAFFOLD::c1ccccc1,-3.03,1
+462,"1,3-Difluorobenzene",Fc1cccc(F)c1,SCAFFOLD::c1ccccc1,-2.0,1
+463,3-chloropropionitrile,ClCCC#N ,ACYCLIC::N#CCCCl,-0.29,4
+464,t-Pentylbenzene,CC(C)(C)Cc1ccccc1,SCAFFOLD::c1ccccc1,-4.15,1
+465,5-Ethyl-5-phenylbarbital,O=C1NC(=O)NC(=O)C1(CC)c1ccccc1,SCAFFOLD::O=C1NC(=O)C(c2ccccc2)C(=O)N1,-2.322,2
+466,o-Chloroiodobenzene,Clc1ccccc1I,SCAFFOLD::c1ccccc1,-3.54,1
+467,Benzotriazole,c2ccc1[nH]nnc1c2,SCAFFOLD::c1ccc2[nH]nnc2c1,-0.78,5
+468,Carbofuran,CNC(=O)Oc1cccc2CC(C)(C)Oc12,SCAFFOLD::c1ccc2c(c1)CCO2,-2.8,2
+469,"2,6-Dimethylphenol",Cc1cccc(C)c1O,SCAFFOLD::c1ccccc1,-1.29,1
+470,3-Methyl-2-butanol,CC(C)C(C)O,ACYCLIC::CC(C)C(C)O,-0.18,5
+472,Methyl decanoate,CCCCCCCCCC(=O)OC,ACYCLIC::CCCCCCCCCC(=O)OC,-4.69,4
+473,Dicapthon,COP(=S)(OC)Oc1ccc(cc1Cl)N(=O)=O,SCAFFOLD::c1ccccc1,-4.31,1
+475,Iodoethane,CCI,ACYCLIC::CCI,-1.6,4
+476,Pirimicarb,CN(C)C(=O)Oc1nc(nc(C)c1C)N(C)C,SCAFFOLD::c1cncnc1,-1.95,1
+477,1-Bromohexane,CCCCCCBr,ACYCLIC::CCCCCCBr,-3.81,2
+478,2-Methylpentane,CCCC(C)C,ACYCLIC::CCCC(C)C,-3.74,1
+479,Tetrafluthrin,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,SCAFFOLD::O=C(OCc1ccccc1)C1CC1,-7.321000000000001,4
+480,Metolachlor,CCc1cccc(C)c1N(C(C)COC)C(=O)CCl ,SCAFFOLD::c1ccccc1,-2.73,1
+481,nifuroxime,ON=Cc1ccc(o1)N(=O)=O ,SCAFFOLD::c1ccoc1,-2.19,2
+482,Fluvalinate,CC(C)C(Nc1ccc(cc1Cl)C(F)(F)F)C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2,SCAFFOLD::O=C(CNc1ccccc1)OCc1cccc(Oc2ccccc2)c1,-8.003,5
+483,Amitrole,Nc1nc[nH]n1,SCAFFOLD::c1nc[nH]n1,0.522,1
+484,Tribromomethane,BrC(Br)Br,ACYCLIC::BrC(Br)Br,-1.91,5
+485,Trichlorfon,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,ACYCLIC::COP(=O)(OC)C(O)C(Cl)(Cl)Cl,-0.22,1
+486,Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc12,SCAFFOLD::O=c1[nH]c2ccccc2o1,-5.233,4
+487,Phenylmethanol,OCc1ccccc1,SCAFFOLD::c1ccccc1,-0.4,1
+488,Coumatetralyl,O=c2c(C3CCCc4ccccc43)c(O)c1ccccc1o2 ,SCAFFOLD::O=c1oc2ccccc2cc1C1CCCc2ccccc21,-2.84,5
+489,4-Bromophenol,Oc1ccc(Br)cc1,SCAFFOLD::c1ccccc1,-1.09,1
+490,2-Bromopropane,CC(C)Br,ACYCLIC::CC(C)Br,-1.59,3
+491,"2,2,4-Trimethylpentane",CC(C)CC(C)(C)C,ACYCLIC::CC(C)CC(C)(C)C,-4.74,2
+492,"1,3,5-Trinitrobenzene",O=N(=O)c1cc(cc(c1)N(=O)=O)N(=O)=O,SCAFFOLD::c1ccccc1,-2.89,1
+494,Propane,CCC,ACYCLIC::CCC,-1.94,2
+495,Minoxidil,Nc1cc(nc(N)n1=O)N2CCCCC2 ,SCAFFOLD::c1cc(N2CCCCC2)nc[nH+]1,-1.989,2
+496,1-aminoacridine,Nc2cccc3nc1ccccc1cc23 ,SCAFFOLD::c1ccc2nc3ccccc3cc2c1,-4.22,5
+497,Benzo(k)fluoranthene,c1ccc2cc3c4cccc5cccc(c3cc2c1)c45,SCAFFOLD::c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,-8.49,1
+499,Acenapthene,C1Cc2cccc3cccc1c23,SCAFFOLD::c1cc2c3c(cccc3c1)CC2,-4.63,5
+500,Dialifos,CCOP(=S)(OCC)SC(CCl)N2C(=O)c1ccccc1C2=O,SCAFFOLD::O=C1NC(=O)c2ccccc21,-6.34,4
+501,"1,4-Dibromobenzene",Brc1ccc(Br)cc1,SCAFFOLD::c1ccccc1,-4.07,1
+502,Methazole,Cn2c(=O)on(c1ccc(Cl)c(Cl)c1)c2=O,SCAFFOLD::O=c1[nH]c(=O)n(-c2ccccc2)o1,-2.82,2
+504,pyracarbolid,CC1=C(CCCO1)C(=O)Nc2ccccc2 ,SCAFFOLD::O=C(Nc1ccccc1)C1=COCCC1,-2.56,1
+505,Ethyl vinyl ether,CCOC=C,ACYCLIC::C=COCC,-0.85,5
+506,1-Butyne,CCC#C,ACYCLIC::C#CCC,-1.24,3
+508,3-Methyl-3-heptanol,CCCCC(C)(O)CC,ACYCLIC::CCCCC(C)(O)CC,-1.6,1
+509,"1,4-Dichlorobenzene",Clc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-3.27,1
+512,3-methylindole,Cc1c[nH]c2ccccc12 ,SCAFFOLD::c1ccc2[nH]ccc2c1,-2.42,2
+515,isocarbamid,C1N(C(=O)NCC(C)C)C(=O)NC1,SCAFFOLD::O=C1NCCN1,-2.15,5
+516,Acetonitrile,CC#N,ACYCLIC::CC#N,0.26,2
+517,Fenoxycarb,CCOC(=O)NCCOc2ccc(Oc1ccccc1)cc2,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-4.7,2
+518,acetyl sulfisoxazole,CC(=O)N(S(=O)c1ccc(N)cc1)c2onc(C)c2C ,SCAFFOLD::O=S(Nc1ccno1)c1ccccc1,-3.59,3
+519,"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,ACYCLIC::ClCC(Cl)(Cl)Cl,-2.18,4
+520,1-Butanol,CCCCO,ACYCLIC::CCCCO,0.0,5
+521,Siduron,CC1CCCCC1NC(=O)Nc2ccccc2,SCAFFOLD::O=C(Nc1ccccc1)NC1CCCCC1,-4.11,3
+522,"1,3,5-Trichlorobenzene",Clc1cc(Cl)cc(Cl)c1,SCAFFOLD::c1ccccc1,-4.48,1
+523,Furfural,O=Cc1ccco1,SCAFFOLD::c1ccoc1,-0.1,2
+525,piperonal,O=Cc2ccc1OCOc1c2 ,SCAFFOLD::c1ccc2c(c1)OCO2,-1.63,4
+526,2-Methylpropene,CC(=C)C,ACYCLIC::C=C(C)C,-2.33,2
+527,Benzaldehyde,O=Cc1ccccc1,SCAFFOLD::c1ccccc1,-1.19,1
+528,"2,3-Dimethyl-1,3-Butadiene",CC(=C)C(=C)C,ACYCLIC::C=C(C)C(=C)C,-2.4,1
+529,Benfuracarb,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2CC(C)(C)Oc21)C(C)C,SCAFFOLD::c1ccc2c(c1)CCO2,-4.71,2
+530,RTI 10,O2c1ccccc1N(C)C(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2ccccc2Oc2ncccc21,-3.6719999999999997,4
+531,Fluorene ,C1c2ccccc2c3ccccc13,SCAFFOLD::c1ccc2c(c1)Cc1ccccc1-2,-5.0,3
+533,sulfaguanidine,NC(=N)NS(=O)(=O)c1ccc(N)cc1 ,SCAFFOLD::c1ccccc1,-1.99,1
+534,Methylparaben,COC(=O)c1ccc(O)cc1,SCAFFOLD::c1ccccc1,-1.827,1
+535,2-Methyltetrahydrofurane,CC1CCCO1,SCAFFOLD::C1CCOC1,0.11,3
+536,Santonin,CC3C2CCC1(C)C=CC(=O)C(=C1C2OC3=O)C,SCAFFOLD::O=C1C=CC2CCC3CC(=O)OC3C2=C1,-3.09,2
+537,Salicin,OCC2OC(Oc1ccccc1CO)C(O)C(O)C2O,SCAFFOLD::c1ccc(OC2CCCCO2)cc1,-0.85,3
+538,1-Iodopropane,CCCI,ACYCLIC::CCCI,-2.29,5
+540,1-Propanol,CCCO,ACYCLIC::CCCO,0.62,4
+542,2-Pentanol,CCCC(C)O,ACYCLIC::CCCC(C)O,-0.29,4
+543,benzoin,OC(C(=O)c1ccccc1)c2ccccc2,SCAFFOLD::O=C(Cc1ccccc1)c1ccccc1,-2.85,3
+544,"2,4-Dimethylphenol",Cc1ccc(O)c(C)c1,SCAFFOLD::c1ccccc1,-1.19,1
+545,m-Chloronitrobenzene ,Clc1cccc(c1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.77,1
+546,ampyrone,Cc2c(N)c(=O)n(c1ccccc1)n2C,SCAFFOLD::O=c1cc[nH]n1-c1ccccc1,-0.624,3
+548,"Hexachloro-1,3-butadiene",ClC(=C(Cl)C(=C(Cl)Cl)Cl)Cl,ACYCLIC::ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,-4.92,1
+550,3-Methyl-2-pentanol,CCC(C)CCO,ACYCLIC::CCC(C)CCO,-0.71,2
+552,Danazol,CC23Cc1cnoc1C=C2CCC4C3CCC5(C)C4CCC5(O)C#C,SCAFFOLD::C1=C2CCC3C4CCCC4CCC3C2Cc2cnoc21,-5.507000000000001,2
+555,"Digoxin (L1=41,8mg/mL, L2=68,2mg/mL, Z=40,1mg/mL)",CC1OC(CC(O)C1O)OC2C(O)CC(OC2C)OC8C(O)CC(OC7CCC3(C)C(CCC4C3CC(O)C5(C)C(CCC45O)C6=CC(=O)OC6)C7)OC8C ,SCAFFOLD::O=C1C=C(C2CCC3C2CCC2C4CCC(OC5CCC(OC6CCC(OC7CCCCO7)CO6)CO5)CC4CCC23)CO1,-4.081,1
+556,Benzyltrifluoride,FC(F)(F)c1ccccc1,SCAFFOLD::c1ccccc1,-2.51,1
+557,Dihexyl phthalate,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,SCAFFOLD::c1ccccc1,-6.144,1
+558,Dibenzothiophene,c1ccc2c(c1)sc3ccccc23,SCAFFOLD::c1ccc2c(c1)sc1ccccc12,-4.38,2
+561,Warfarin,CC(=O)CC(c1ccccc1)c3c(O)c2ccccc2oc3=O ,SCAFFOLD::O=c1oc2ccccc2cc1Cc1ccccc1,-3.8930000000000002,3
+562,hydrobenzoin,c1ccccc1C(O)C(O)c2ccccc2,SCAFFOLD::c1ccc(CCc2ccccc2)cc1,-1.93,4
+563,Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,SCAFFOLD::c1ccccc1,-1.66,1
+564,Ethyl octanoate,CCCCCCCC(=O)OCC,ACYCLIC::CCCCCCCC(=O)OCC,-3.39,4
+565,Diethyldisulfide,CCSSCC,ACYCLIC::CCSSCC,-2.42,2
+566,"1,2-Diethoxyethane ",CCOCCOCC,ACYCLIC::CCOCCOCC,-0.77,5
+567,"1,2,4,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-5.56,1
+569,1-Heptene,CCCCCC=C,ACYCLIC::C=CCCCCC,-3.73,3
+570,Ethirimol,CCCCc1c(C)nc(NCC)[nH]c1=O,SCAFFOLD::O=c1ccnc[nH]1,-3.028,4
+572,o-Chloroaniline,Nc1ccccc1Cl,SCAFFOLD::c1ccccc1,-1.52,1
+573,3-Chloroanisole,COc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-2.78,1
+574,Pebulate,CCCCN(CC)C(=O)SCCC,ACYCLIC::CCCCN(CC)C(=O)SCCC,-3.53,1
+575,Butyl acetate,CCCCOC=O,ACYCLIC::CCCCOC=O,-1.37,2
+577,Bromodichloromethane,BrC(Cl)Cl,ACYCLIC::ClC(Cl)Br,-1.54,2
+578,adrenosterone,CC34CC(=O)C1C(CCC2=CC(=O)CCC12C)C3CCC4(=O) ,SCAFFOLD::O=C1C=C2CCC3C4CCC(=O)C4CC(=O)C3C2CC1,-3.48,3
+579,p-terphenyl,c1ccc(cc1)c2ccc(cc2)c3ccccc3,SCAFFOLD::c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,-7.11,2
+580,p-Hydroxybenzaldehyde ,Oc1ccc(C=O)cc1,SCAFFOLD::c1ccccc1,-0.96,1
+581,Bromomethane,CBr,ACYCLIC::CBr,-0.79,4
+582,Perfluidone,Cc1cc(ccc1NS(=O)(=O)C(F)(F)F)S(=O)(=O)c2ccccc2,SCAFFOLD::O=S(=O)(c1ccccc1)c1ccccc1,-3.8,4
+583,Coumachlor,CC(=O)CC(c1ccc(Cl)cc1)c2c(O)c3ccccc3oc2=O,SCAFFOLD::O=c1oc2ccccc2cc1Cc1ccccc1,-5.8389999999999995,3
+585,5-methylcytosine,Nc1c(C)c[nH]c(=O)n1 ,SCAFFOLD::O=c1nccc[nH]1,-1.4580000000000002,4
+587,benodanil,c1c(NC(=O)c2ccccc2(I))cccc1,SCAFFOLD::O=C(Nc1ccccc1)c1ccccc1,-4.21,1
+588,Riboflavin,Cc3cc2nc1c(=O)[nH]c(=O)nc1n(CC(O)C(O)C(O)CO)c2cc3C,SCAFFOLD::O=c1nc2[nH]c3ccccc3nc-2c(=O)[nH]1,-3.685,3
+589,o-Fluorobromobenzene,Fc1ccccc1Br,SCAFFOLD::c1ccccc1,-2.7,1
+590,"2,4-Dichlorophenol ",Oc1ccc(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-1.55,1
+592,piroxicam,CN2C(=C(O)c1ccccc1S2(=O)=O)C(=O)Nc3ccccn3 ,SCAFFOLD::O=C(Nc1ccccn1)C1=Cc2ccccc2S(=O)(=O)N1,-4.16,4
+595,o-Toluidine,Cc1ccccc1N,SCAFFOLD::c1ccccc1,-2.21,1
+596,Estragole,c1(OC)ccc(CC=C)cc1,SCAFFOLD::c1ccccc1,-2.92,1
+597,karbutilate,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1 ,SCAFFOLD::c1ccccc1,-2.93,1
+598,3-Methyl-1-Butene,CC(C)C=C,ACYCLIC::C=CC(C)C,-2.73,4
+600,Ethane,CC,ACYCLIC::CC,-1.36,2
+601,"1,2-Dichlorobenzene",Clc1ccccc1Cl,SCAFFOLD::c1ccccc1,-3.05,1
+604,Methoxsalen,COc2c1occc1cc3ccc(=O)oc23 ,SCAFFOLD::O=c1ccc2cc3ccoc3cc2o1,-3.6639999999999997,3
+605,Acetamide,CC(=O)N,ACYCLIC::CC(N)=O,1.58,5
+608,"3,3-Dimethyl-2-butanol",CC(O)C(C)(C)C,ACYCLIC::CC(O)C(C)(C)C,-0.62,1
+609,Methyl pentanoate,CCCC(=O)OCC,ACYCLIC::CCCC(=O)OCC,-1.36,3
+610,Menadione,CC2=CC(=O)c1ccccc1C2=O ,SCAFFOLD::O=C1C=CC(=O)c2ccccc21,-3.03,1
+611,Phenanthrene,c1ccc2c(c1)ccc3ccccc32,SCAFFOLD::c1ccc2c(c1)ccc1ccccc12,-5.26,1
+613,1-Nonanol,CCCCCCCCCO,ACYCLIC::CCCCCCCCCO,-3.01,2
+614,Dibromomethane,BrCBr,ACYCLIC::BrCBr,-1.17,1
+618,nitroglycerin,O=N(=O)OCC(CON(=O)=O)ON(=O)=O ,ACYCLIC::O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],-2.22,1
+619,m-Nitroaniline,Nc1cccc(c1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.19,1
+620,1-Chlorobutane,CCCCCl,ACYCLIC::CCCCCl,-2.03,3
+621,triforine,ClC(Cl)(Cl)C(NC=O)N1C=CN(C=C1)C(NC=O)C(Cl)(Cl)Cl ,SCAFFOLD::C1=CNC=CN1,-4.19,1
+622,Fluridone,Cn2cc(c1ccccc1)c(=O)c(c2)c3cccc(c3)C(F)(F)F,SCAFFOLD::O=c1c(-c2ccccc2)c[nH]cc1-c1ccccc1,-4.445,2
+623,6-aminochrysene,Nc3cc2c1ccccc1ccc2c4ccccc34 ,SCAFFOLD::c1ccc2c(c1)ccc1c3ccccc3ccc21,-6.2,1
+624,Estrone,CC12CCC3C(CCc4cc(O)ccc34)C2CCC1=O,SCAFFOLD::O=C1CCC2C1CCC1c3ccccc3CCC12,-3.955,5
+625,RTI 17,CCN2c1ccccc1N(C)C(=S)c3cccnc23 ,SCAFFOLD::S=C1Nc2ccccc2Nc2ncccc21,-4.706,2
+626,"1,2-Propylene oxide",CC1CO1,SCAFFOLD::C1CO1,-0.59,2
+628,"1,3-diethylthiourea",CCNC(=S)NCC,ACYCLIC::CCNC(=S)NCC,-1.46,1
+629,"2,3,5-Trichlorophenol",Oc1cc(Cl)cc(Cl)c1Cl,SCAFFOLD::c1ccccc1,-2.67,1
+630,Propyl propanoate,CCCCC(=O)OC,ACYCLIC::CCCCC(=O)OC,-1.34,4
+631,Aniline ,Nc1ccccc1,SCAFFOLD::c1ccccc1,-0.41,1
+633,hydrochlorothiazide,NS(=O)(=O)c2cc1c(NCNS1(=O)=O)cc2Cl ,SCAFFOLD::O=S1(=O)NCNc2ccccc21,-2.63,5
+635,Ethyl butyrate,CCCCCOC(=O)CC,ACYCLIC::CCCCCOC(=O)CC,-1.28,5
+637,Benzo(a)pyrene,c1ccc2c(c1)cc3ccc4cccc5ccc2c3c45,SCAFFOLD::c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,-8.699,2
+638,Bromoethane,CCBr,ACYCLIC::CCBr,-1.09,2
+639,3-Hexyne,CCC#CCC,ACYCLIC::CCC#CCC,-1.99,2
+640,Digitoxin,CC1OC(CC(O)C1O)OC2C(O)CC(OC2C)OC8C(O)CC(OC7CCC3(C)C(CCC4C3CCC5(C)C(CCC45O)C6=CC(=O)OC6)C7)OC8C ,SCAFFOLD::O=C1C=C(C2CCC3C2CCC2C4CCC(OC5CCC(OC6CCC(OC7CCCCO7)CO6)CO5)CC4CCC23)CO1,-5.292999999999999,1
+641,2-Methyl-1-Butene,CCC(=C)C,ACYCLIC::C=C(C)CC,-2.73,2
+642,8-quinolinol,Oc1cccc2cccnc12 ,SCAFFOLD::c1ccc2ncccc2c1,-2.42,1
+643,"1,2,3,4-Tetrahydronapthalene",C1CCc2ccccc2C1,SCAFFOLD::c1ccc2c(c1)CCCC2,-4.37,5
+644,phenolphthalein,Oc1ccc(cc1)C2(OC(=O)c3ccccc23)c4ccc(O)cc4 ,SCAFFOLD::O=C1OC(c2ccccc2)(c2ccccc2)c2ccccc21,-2.9,1
+645,"1,3,5-Tribromobenzene",Brc1cc(Br)cc(Br)c1,SCAFFOLD::c1ccccc1,-5.6,1
+646,Ronnel,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-5.72,1
+647,methylthiouracil,Cc1cc(=O)[nH]c(=S)[nH]1,SCAFFOLD::O=c1cc[nH]c(=S)[nH]1,-2.436,5
+648,Eugenol,COc1cc(CC=C)ccc1O,SCAFFOLD::c1ccccc1,-1.56,1
+650,Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34,SCAFFOLD::c1cc2ccc3cccc4ccc(c1)c2c34,-6.176,4
+651,"1,1-Diethoxyethane ",CCOC(C)OCC,ACYCLIC::CCOC(C)OCC,-0.43,2
+652,Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,SCAFFOLD::O=C1CCON1Cc1ccccc1,-2.338,4
+653,2-Butoxyethanol,CCCCOCCO,ACYCLIC::CCCCOCCO,-0.42,2
+654,Quintozene,Clc1c(Cl)c(Cl)c(N(=O)=O)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-5.82,1
+655,Androsterone,CC12CCC(O)CC1CCC3C2CCC4(C)C3CCC4=O,SCAFFOLD::O=C1CCC2C1CCC1C3CCCCC3CCC21,-4.402,2
+656,Flurochloridone,FC(F)(F)c1cccc(c1)N2CC(CCl)C(Cl)C2=O,SCAFFOLD::O=C1CCCN1c1ccccc1,-4.047,1
+657,Quinoline,c1ccc2ncccc2c1,SCAFFOLD::c1ccc2ncccc2c1,-1.3,1
+658,methyl gallate,COC(=O)c1cc(O)c(O)c(O)c1 ,SCAFFOLD::c1ccccc1,-1.24,1
+659,fluconazole,OC(Cn1cncn1)(Cn2cncn2)c3ccc(F)cc3F ,SCAFFOLD::c1ccc(C(Cn2cncn2)Cn2cncn2)cc1,-1.8,2
+660,Chlorzoxazone,Clc2ccc1oc(=O)[nH]c1c2,SCAFFOLD::O=c1[nH]c2ccccc2o1,-2.8310000000000004,4
+662,alloxan,O=C1NC(=O)C(=O)C(=O)N1 ,SCAFFOLD::O=C1NC(=O)C(=O)C(=O)N1,-1.25,4
+663,"1,3-Dichloropropane",ClCCCCl,ACYCLIC::ClCCCCl,-1.62,2
+664,m-Fluorobromobenzene,Fc1cccc(Br)c1,SCAFFOLD::c1ccccc1,-2.67,1
+665,p-Chlorobromobenzene,Clc1ccc(Br)cc1,SCAFFOLD::c1ccccc1,-3.63,1
+666,"2,3-Dimethylbutane",CC(C)C(C)C,ACYCLIC::CC(C)C(C)C,-3.65,4
+667,1-Butene,CCC=C,ACYCLIC::C=CCC,-1.94,4
+669,cytosine,Nc1cc[nH]c(=O)n1 ,SCAFFOLD::O=c1nccc[nH]1,-1.155,4
+670,"1,1,2-Trichlorotrifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,ACYCLIC::FC(F)(Cl)C(F)(Cl)Cl,-3.04,2
+671,Propionitrile,CCC#N,ACYCLIC::CCC#N,0.28,4
+673,o-Nitroanisole,COc1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-1.96,1
+674,Prasterone,CC34CCC1C(CC=C2CC(O)CCC12C)C3CCC4=O,SCAFFOLD::O=C1CCC2C1CCC1C3CCCCC3=CCC21,-4.12,5
+675,Procymidone,CC12CC2(C)C(=O)N(C1=O)c3cc(Cl)cc(Cl)c3,SCAFFOLD::O=C1C2CC2C(=O)N1c1ccccc1,-4.8,2
+676,Benzo[ghi]perylene,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,SCAFFOLD::c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,-9.017999999999999,5
+677,Dinoseb,CCC(C)c1cc(cc(N(=O)=O)c1O)N(=O)=O ,SCAFFOLD::c1ccccc1,-3.38,1
+678,meconin,c1c(OC)c(OC)C2C(=O)OCC2c1,SCAFFOLD::O=C1OCC2C=CC=CC12,-1.899,2
+679,Glycerol,OCC(O)CO,ACYCLIC::OCC(O)CO,1.12,2
+680,Guaiacol,COc1ccccc1O ,SCAFFOLD::c1ccccc1,-1.96,1
+683,Antipyrene,Cc1cc(=O)n(c2ccccc2)n1C,SCAFFOLD::O=c1cc[nH]n1-c1ccccc1,0.715,3
+684,Methyl butyl ether ,CCCCOC,ACYCLIC::CCCCOC,-0.99,4
+687,"N,N-Dimethylacetamide",CN(C)C(=O)C,ACYCLIC::CC(=O)N(C)C,1.11,3
+689,Ethylene,C=C,ACYCLIC::C=C,-0.4,2
+690,"3,3-Dimethyl-1-butanol",CC(C)(C)CCO,ACYCLIC::CC(C)(C)CCO,-0.5,1
+692,"2,3,4-Trichlorophenol",Oc1ccc(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-2.67,1
+693,Anisole,COc1ccccc1,SCAFFOLD::c1ccccc1,-1.85,1
+696,Difenoxuron,COc2ccc(Oc1ccc(NC(=O)N(C)C)cc1)cc2,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-4.16,2
+697,4-Ethyltoluene,CCc1ccc(C)cc1,SCAFFOLD::c1ccccc1,-3.11,1
+698,Diisopropylsulfide,CC(C)SC(C)C,ACYCLIC::CC(C)SC(C)C,-2.24,1
+699,"1,3-Dinitrobenzene",O=N(=O)c1cccc(c1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.29,1
+700,Ethion,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,ACYCLIC::CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,-5.54,3
+702,cortisone acetate,CC(=O)OCC(=O)C3(O)CCC4C2CCC1=CC(=O)CCC1(C)C2C(=O)CC34C ,SCAFFOLD::O=C1C=C2CCC3C4CCCC4CC(=O)C3C2CC1,-4.21,1
+703,Metronidazole,Cc1ncc(N(=O)=O)n1CCO,SCAFFOLD::c1c[nH]cn1,-1.22,2
+704,p-Chloroaniline,Nc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-1.66,1
+705,"2,2-Dimethylpentanol",CCCC(C)(C)CO,ACYCLIC::CCCC(C)(C)CO,-1.52,4
+706,Furane,c1ccoc1,SCAFFOLD::c1ccoc1,-0.82,2
+708,Norea,CN(C)C(=O)NC1CC2CC1C3CCCC23,SCAFFOLD::C1CC2C3CCC(C3)C2C1,-3.1710000000000003,1
+709,t-Butylbenzene ,CC(C)(C)c1ccccc1,SCAFFOLD::c1ccccc1,-3.66,1
+710,kebuzone,CC(=O)CCC1C(=O)N(N(C1=O)c2ccccc2)c3ccccc3,SCAFFOLD::O=C1CC(=O)N(c2ccccc2)N1c1ccccc1,-3.27,3
+713,Isopropyl acetate,CC(C)OC(=O)C,ACYCLIC::CC(=O)OC(C)C,-0.55,4
+714,Bromobenzene,Brc1ccccc1,SCAFFOLD::c1ccccc1,-2.55,1
+715,Ethyl-p-hydroxybenzoate ,CCOC(=O)c1ccc(O)cc1,SCAFFOLD::c1ccccc1,-2.35,1
+718,Coronene,c1cc2ccc3ccc4ccc5ccc6ccc1c7c2c3c4c5c67,SCAFFOLD::c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,-9.332,5
+719,allopurinol,O=c1[nH]cnc2[nH]ncc12 ,SCAFFOLD::O=c1[nH]cnc2[nH]ncc12,-2.266,4
+720,Chloroethylene,ClC=C,ACYCLIC::C=CCl,-1.75,2
+722,Tetrabromomethane,BrC(Br)(Br)Br,ACYCLIC::BrC(Br)(Br)Br,-3.14,1
+723,RTI 22,CCN2c1cc(N(C)C)cc(C)c1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2ccccc2Nc2ncccc21,-4.871,3
+724,phthalimide,O=C1NC(=O)c2ccccc12 ,SCAFFOLD::O=C1NC(=O)c2ccccc21,-2.61,4
+725,Fenarimol,OC(c1ccc(Cl)cc1)(c2cncnc2)c3ccccc3Cl,SCAFFOLD::c1ccc(C(c2ccccc2)c2cncnc2)cc1,-4.38,5
+726,Methyl benzoate ,COC(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-1.85,1
+728,oxyphenbutazone,CCCCC1C(=O)N(N(C1=O)c2ccc(O)cc2)c3ccccc3 ,SCAFFOLD::O=C1CC(=O)N(c2ccccc2)N1c1ccccc1,-3.73,3
+730,Quinethazone,CCC2NC(=O)c1cc(c(Cl)cc1N2)S(N)(=O)=O,SCAFFOLD::O=C1NCNc2ccccc21,-3.29,3
+731,Diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,SCAFFOLD::c1ccccc1,-3.8,1
+732,Cyclopentene ,C1CC=CC1,SCAFFOLD::C1=CCCC1,-2.1,4
+733,alloxantin,C1(=O)NC(=O)NC(=O)C1(O)C2(O)C(=O)NC(=O)NC2(=O),SCAFFOLD::O=C1NC(=O)C(C2C(=O)NC(=O)NC2=O)C(=O)N1,-1.99,4
+734,Nonane,CCCCCCCCC,ACYCLIC::CCCCCCCCC,-5.88,2
+735,2-Chlorophenol,Oc1ccccc1Cl,SCAFFOLD::c1ccccc1,-1.06,1
+736,5-Methylchrysene,c1cccc2c3c(C)cc4ccccc4c3ccc12,SCAFFOLD::c1ccc2c(c1)ccc1c3ccccc3ccc21,-6.59,1
+737,Phenetole,CCOc1ccccc1,SCAFFOLD::c1ccccc1,-2.33,1
+738,ethyl cinnamate,CCOC(=O)C=Cc1ccccc1,SCAFFOLD::c1ccccc1,-3.0,1
+741,p-Toluenesulfonamide ,Cc1ccc(cc1)S(=O)(=O)N,SCAFFOLD::c1ccccc1,-1.74,1
+742,Chlorbufam,CC(OC(=O)Nc1cccc(Cl)c1)C#C,SCAFFOLD::c1ccccc1,-2.617,1
+743,2-Methylheptane,CCCCCC(C)C,ACYCLIC::CCCCCC(C)C,-5.08,4
+745,Apazone,CCCC1C(=O)N3N(C1=O)c2cc(C)ccc2N=C3N(C)C ,SCAFFOLD::O=C1CC(=O)N2c3ccccc3N=CN12,-3.5380000000000003,4
+747,2-Methyl-3-pentanol,CCC(O)C(C)C,ACYCLIC::CCC(O)C(C)C,-0.7,1
+748,fensulfothion,CCOP(=S)(OCC)Oc1ccc(cc1)S(C)=O ,SCAFFOLD::c1ccccc1,-2.3,1
+749,borneol,CC1(C)C2CCC1(C)C(O)C2,SCAFFOLD::C1CC2CCC1C2,-2.32,3
+754,Trimazosin,COc2cc1c(N)nc(nc1c(OC)c2OC)N3CCN(CC3)C(=O)OCC(C)(C)O ,SCAFFOLD::c1ccc2nc(N3CCNCC3)ncc2c1,-3.638,4
+755,Cholanthrene,C1Cc2c3c1cccc3cc4c2ccc5ccccc54,SCAFFOLD::c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,-7.85,3
+756,Medrogestone,CC(=O)C3(C)CCC4C2C=C(C)C1=CC(=O)CCC1(C)C2CCC34C,SCAFFOLD::O=C1C=C2C=CC3C4CCCC4CCC3C2CC1,-5.27,5
+757,2-Heptanone,CCCCCC(=O)C,ACYCLIC::CCCCCC(C)=O,-1.45,2
+758,Acephate,COP(=O)(NC(C)=O)SC ,ACYCLIC::COP(=O)(NC(C)=O)SC,0.54,5
+759,DEF,CCCCSP(=O)(SCCCC)SCCCC,ACYCLIC::CCCCSP(=O)(SCCCC)SCCCC,-5.14,5
+760,phthalamide,c1cC2C(=O)NC(=O)C2cc1,SCAFFOLD::O=C1NC(=O)C2C=CC=CC12,-2.932,4
+761,Trichlomethiazide,NS(=O)(=O)c2cc1c(NC(NS1(=O)=O)C(Cl)Cl)cc2Cl ,SCAFFOLD::O=S1(=O)NCNc2ccccc21,-2.68,5
+762,2-Methy-2-Butene,CC=C(C)C,ACYCLIC::CC=C(C)C,-2.56,1
+763,"1,2,4-Trimethylbenzene",Cc1ccc(C)c(C)c1,SCAFFOLD::c1ccccc1,-3.31,1
+764,"2,4,5-Trichlorophenol ",Oc1cc(Cl)c(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-2.21,1
+765,phenanthridine,c1ccc2c(c1)cnc3ccccc23 ,SCAFFOLD::c1ccc2c(c1)cnc1ccccc12,-2.78,2
+766,3-Methyl-3-hexanol,CCCC(C)(O)CC,ACYCLIC::CCCC(C)(O)CC,-0.98,5
+767,Octane,CCCCCCCC,ACYCLIC::CCCCCCCC,-5.24,3
+769,Phenylhydrazine,NNc1ccccc1,SCAFFOLD::c1ccccc1,0.07,1
+770,Propionaldehyde,CCC=O,ACYCLIC::CCC=O,0.58,3
+771,Cyclooctane,C1CCCCCCC1,SCAFFOLD::C1CCCCCCC1,-4.15,3
+773,Trichloromethane,ClC(Cl)Cl,ACYCLIC::ClC(Cl)Cl,-1.17,3
+774,thiouracil,Sc1nccc(=O)[nH]1 ,SCAFFOLD::O=c1ccnc[nH]1,-2.273,4
+775,Pencycuron,Clc1ccc(CN(C2CCCC2)C(=O)Nc3ccccc3)cc1,SCAFFOLD::O=C(Nc1ccccc1)N(Cc1ccccc1)C1CCCC1,-5.915,4
+776,1-Methylcyclohexene ,CC1=CCCCC1,SCAFFOLD::C1=CCCCC1,-3.27,2
+777,2-Ethylhexanal,CCCCC(CC)C=O,ACYCLIC::CCCCC(C=O)CC,-2.13,1
+778,Khellin,COc2c1occc1c(OC)c3c(=O)cc(C)oc23 ,SCAFFOLD::O=c1ccoc2cc3occc3cc12,-3.0210000000000004,5
+780,Benzo(j)fluoranthene,c1ccc2c3c(ccc2c1)c4cccc5cccc3c45,SCAFFOLD::c1ccc2c3c(ccc2c1)-c1cccc2cccc-3c12,-8.0,3
+781,2-Ethylbutanal,CCC(CC)C=O,ACYCLIC::CCC(C=O)CC,-1.52,3
+782,Dipropyl ether,CCCOCCC,ACYCLIC::CCCOCCC,-1.62,1
+783,1-Tetradecanol,CCCCCCCCCCCCCCO,ACYCLIC::CCCCCCCCCCCCCCO,-5.84,5
+784,"2,3,6-Trichlorophenol",Oc1c(Cl)ccc(Cl)c1Cl,SCAFFOLD::c1ccccc1,-2.64,1
+785,Urea,NC(=O)N,ACYCLIC::NC(N)=O,0.96,2
+786,1-Pentyne,CCCC#C,ACYCLIC::C#CCCC,-1.64,5
+787,"1,3-Dibromobenzene",Brc1cccc(Br)c1,SCAFFOLD::c1ccccc1,-3.54,1
+788,1-Octadecanol,CCCCCCCCCCCCCCCCCCO,ACYCLIC::CCCCCCCCCCCCCCCCCCO,-8.4,4
+789,Acetanilide,CC(=O)Nc1ccccc1,SCAFFOLD::c1ccccc1,-1.33,1
+790,hematein,c1cc(O)c(O)c2OCC3(O)CC4=CC(=O)C(O)=CC4=C3c21,SCAFFOLD::O=C1C=CC2=C3c4ccccc4OCC3CC2=C1,-2.7,2
+792,hydroxychlordene,OC1C=CC2C1C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl ,SCAFFOLD::C1=CC2C3C=CC(C3)C2C1,-5.46,2
+793,Isopentyl formate,CC(C)CCOC=O,ACYCLIC::CC(C)CCOC=O,-1.52,1
+794,Acetophenone,CC(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-1.28,1
+795,biquinoline,c2ccc1nc(ccc1c2)c4ccc3ccccc3n4 ,SCAFFOLD::c1ccc2nc(-c3ccc4ccccc4n3)ccc2c1,-5.4,3
+796,Triethyl phosphate,CCOP(=O)(OCC)OCC,ACYCLIC::CCOP(=O)(OCC)OCC,0.43,4
+797,D-fenchone,CC2(C)C1CCC(C)(C1)C2=O,SCAFFOLD::O=C1CC2CCC1C2,-1.85,1
+799,Chlordene,ClC2=C(Cl)C3(Cl)C1C=CCC1C2(Cl)C3(Cl)Cl ,SCAFFOLD::C1=CC2C3C=CC(C3)C2C1,-5.64,2
+800,2-Nitropropane,CC(C)N(=O)=O,ACYCLIC::CC(C)[N+](=O)[O-],-0.62,1
+801,Carbazole,c1ccc2c(c1)[nH]c3ccccc32,SCAFFOLD::c1ccc2c(c1)[nH]c1ccccc12,-5.27,4
+802,Erythritol,OCC(O)C(O)CO,ACYCLIC::OCC(O)C(O)CO,0.7,5
+803,Risocaine,CCCOC(=O)c1ccc(N)cc1,SCAFFOLD::c1ccccc1,-2.452,1
+804,Azodrin,CNC(=O)C=C(C)OP(=O)(OC)OC,ACYCLIC::CNC(=O)C=C(C)OP(=O)(OC)OC,0.6509999999999999,4
+805,Succinimide,O=C1CCC(=O)N1,SCAFFOLD::O=C1CCC(=O)N1,0.3,1
+806,"2,3-Dimethylpentane",CCC(C)C(C)C,ACYCLIC::CCC(C)C(C)C,-4.28,3
+807,bupirimate,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C ,SCAFFOLD::c1cncnc1,-4.16,1
+808,RTI 16,CCN2c1ncccc1N(C)C(=S)c3cccnc23 ,SCAFFOLD::S=C1Nc2cccnc2Nc2ncccc21,-4.6339999999999995,3
+809,RTI 9,O2c1ccccc1N(CC)C(=O)c3ccccc23 ,SCAFFOLD::O=C1Nc2ccccc2Oc2ccccc21,-3.68,5
+810,Tetrahydropyran ,C1CCOCC1,SCAFFOLD::C1CCOCC1,-0.03,2
+811,1-Heptyne,CCCCCC#C,ACYCLIC::C#CCCCCC,-3.01,1
+812,osthole,c1cc2ccc(OC)c(CC=C(C)(C))c2oc1=O ,SCAFFOLD::O=c1ccc2ccccc2o1,-4.314,5
+813,3-Methylcholanthrene,c1cc(C)cc2c1c3cc4cccc5CCc(c45)c3cc2,SCAFFOLD::c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,-7.92,3
+814,Ethyl benzoate ,CCOC(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-2.32,1
+815,1-Chloro-2-methylpropane,ClCC(C)C,ACYCLIC::CC(C)CCl,-2.0,1
+816,Ethinyl estradiol,CC34CCC1C(CCc2cc(O)ccc12)C3CCC4(O)C#C ,SCAFFOLD::c1ccc2c(c1)CCC1C2CCC2CCCC21,-4.3,1
+817,methyl laurate,CCCCCCCCCCCC(=O)OC,ACYCLIC::CCCCCCCCCCCC(=O)OC,-4.69,3
+818,Di-n-propylsulfide,CCCSCCC,ACYCLIC::CCCSCCC,-2.58,3
+819,Napthacene,c1ccc2cc3cc4ccccc4cc3cc2c1,SCAFFOLD::c1ccc2cc3cc4ccccc4cc3cc2c1,-8.6,2
+820,1-Bromopentane,CCCCCBr,ACYCLIC::CCCCCBr,-3.08,1
+821,trans-2-Heptene ,CCCC/C=C/C,ACYCLIC::C/C=C/CCCC,-3.82,5
+822,Metranidazole,Cc1ncc(N(=O)=O)n1CCO ,SCAFFOLD::c1c[nH]cn1,-1.26,2
+826,"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,ACYCLIC::CC(Cl)(Cl)Cl,-2.0,4
+827,Monolinuron,CON(C)C(=O)Nc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-2.57,1
+828,Cyclohexyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCC1)C(=O)N2,SCAFFOLD::O=C1NC(=O)C2(CCCCC2)C(=O)N1,-3.06,3
+829,dimetan,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1 ,SCAFFOLD::O=C1C=CCCC1,-0.85,2
+830,4-Bromotoluene,Cc1ccc(Br)cc1,SCAFFOLD::c1ccccc1,-3.19,1
+831,Diethyl ether ,CCOCC,ACYCLIC::CCOCC,-0.09,4
+832,Rovral,CC(C)NC(=O)N1CC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2,SCAFFOLD::O=C1CNC(=O)N1c1ccccc1,-4.376,2
+833,Benfluralin,CCCCN(CC)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,SCAFFOLD::c1ccccc1,-5.53,1
+834,"2,4,6-Trimethylphenol",Cc1cc(C)c(O)c(C)c1,SCAFFOLD::c1ccccc1,-2.05,1
+835,Benzene ,c1ccccc1,SCAFFOLD::c1ccccc1,-1.64,1
+836,p-Chloroiodobenzene,Clc1ccc(I)cc1,SCAFFOLD::c1ccccc1,-4.03,1
+837,Metoxuron,COc1ccc(NC(=O)N(C)C)cc1Cl,SCAFFOLD::c1ccccc1,-2.5639999999999996,1
+838,propachlor,CC(C)N(C(=O)CCl)c1ccccc1 ,SCAFFOLD::c1ccccc1,-2.48,1
+839,Styrene,C=Cc1ccccc1,SCAFFOLD::c1ccccc1,-2.82,1
+840,Dimethoxymethane,COCOC,ACYCLIC::COCOC,0.48,5
+841,o-Xylene ,Cc1ccccc1C,SCAFFOLD::c1ccccc1,-2.8,1
+842,Butan-2-ol,CCC(C)O,ACYCLIC::CCC(C)O,0.47,2
+843,"1,4-Benzenediol",Oc1ccc(O)cc1,SCAFFOLD::c1ccccc1,-0.17,1
+844,estriol,CC34CCC1C(CCc2cc(O)ccc12)C3CC(O)C4O ,SCAFFOLD::c1ccc2c(c1)CCC1C2CCC2CCCC21,-4.955,1
+845,Benzo(b)fluorene,C1c2ccccc2c3cc4ccccc4cc13,SCAFFOLD::c1ccc2c(c1)Cc1cc3ccccc3cc1-2,-8.04,3
+846,hydantoin,O=C1CNC(=O)N1 ,SCAFFOLD::O=C1CNC(=O)N1,-0.4,1
+847,4-hexylresorcinol,c1(O)cc(O)ccc1CCCCCC,SCAFFOLD::c1ccccc1,-2.59,1
+848,allicin,C=CCS(=O)SCC=C,ACYCLIC::C=CCSS(=O)CC=C,-0.83,4
+849,Coumaphos,CCOP(=S)(OCC)Oc2ccc1oc(=O)c(Cl)c(C)c1c2,SCAFFOLD::O=c1ccc2ccccc2o1,-5.382000000000001,5
+850,"5,6-Dimethylchrysene",Cc1c(C)c2c3ccccc3ccc2c4ccccc14,SCAFFOLD::c1ccc2c(c1)ccc1c3ccccc3ccc21,-7.01,1
+852,uric acid,O=c2[nH]c(=O)c1[nH]c(=O)[nH]c1[nH]2 ,SCAFFOLD::O=c1[nH]c(=O)c2[nH]c(=O)[nH]c2[nH]1,-3.93,4
+853,"2,3,4,6-Tetrachlorophenol",Oc1c(Cl)cc(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-3.1,1
+854,"1,3-Dichlorobenzene",Clc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-3.04,1
+856,Isobutyl formate,CC(C)COC=O,ACYCLIC::CC(C)COC=O,-1.01,1
+857,thioanisole,c1ccccc1SC,SCAFFOLD::c1ccccc1,-2.39,1
+858,RTI 13,CCN2c1nc(C)cc(C(F)(F)F)c1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-4.207,5
+859,Hexane ,CCCCCC,ACYCLIC::CCCCCC,-3.84,2
+861,Bendroflumethiazide,NS(=O)(=O)c3cc2c(NC(Cc1ccccc1)NS2(=O)=O)cc3C(F)(F)F,SCAFFOLD::O=S1(=O)NC(Cc2ccccc2)Nc2ccccc21,-3.59,3
+863,Vinclozolin,CC1(OC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2)C=C,SCAFFOLD::O=C1COC(=O)N1c1ccccc1,-4.925,1
+865,Triphenylene,c1ccc2c(c1)c3ccccc3c4ccccc24,SCAFFOLD::c1ccc2c(c1)c1ccccc1c1ccccc21,-6.726,5
+866,Dienestrol,CC=C(C(=CC)c1ccc(O)cc1)c2ccc(O)cc2,SCAFFOLD::C=C(C(=C)c1ccccc1)c1ccccc1,-4.95,5
+867,Di(2-ethylhexyl)-phthalate,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,SCAFFOLD::c1ccccc1,-6.96,1
+869,Naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,ACYCLIC::COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,-2.28,3
+873,"2,4-Dimethyl-2-pentanol ",CC(C)CC(C)(C)O,ACYCLIC::CC(C)CC(C)(C)O,-0.92,3
+874,Cycloheptyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCCC1)C(=O)N2 ,SCAFFOLD::O=C1NC(=O)C2(CCCCCC2)C(=O)N1,-3.168,2
+875,Fructose,OCC1OC(O)(CO)C(O)C1O,SCAFFOLD::C1CCOC1,0.64,3
+876,"3,5-Dimethylphenol",Cc1cc(C)cc(O)c1,SCAFFOLD::c1ccccc1,-1.4,1
+877,Barban,ClCC#CCOC(=O)Nc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-4.37,1
+878,p-Chloroacetanilide,CC(=O)Nc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-2.843,1
+880,"2,2-Dimethylbutane",CCC(C)(C)C,ACYCLIC::CCC(C)(C)C,-3.55,5
+881,N-Methylaniline ,CNc1ccccc1,SCAFFOLD::c1ccccc1,-1.28,1
+882,"1,4-Pentadiene ",C=CCC=C,ACYCLIC::C=CCC=C,-2.09,1
+884,DNOC,Cc1cc(cc(N(=O)=O)c1O)N(=O)=O,SCAFFOLD::c1ccccc1,-1.456,1
+886,3-Chlorophenol,Oc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-0.7,1
+887,m-Chlorobromobenzene,Clc1cccc(Br)c1,SCAFFOLD::c1ccccc1,-3.21,1
+888,chlorothiazide,NS(=O)(=O)c2cc1c(N=CNS1(=O)=O)cc2Cl ,SCAFFOLD::O=S1(=O)NC=Nc2ccccc21,-3.05,3
+890,2-Phenoxyethanol,OCCOc1ccccc1,SCAFFOLD::c1ccccc1,-0.7,1
+892,3-Octanol,CCCCCC(O)CC,ACYCLIC::CCCCCC(O)CC,-1.98,5
+893,Flumetralin,CCN(Cc1c(F)cccc1Cl)c2c(cc(cc2N(=O)=O)C(F)(F)F)N(=O)=O,SCAFFOLD::c1ccc(CNc2ccccc2)cc1,-6.78,5
+895,2-Methylpentanol,CCCC(C)CO,ACYCLIC::CCCC(C)CO,-1.11,4
+896,2-Methyl-2-hexanol,CCCCC(C)(C)O,ACYCLIC::CCCCC(C)(C)O,-1.08,3
+897,Ethylbenzene,CCc1ccccc1,SCAFFOLD::c1ccccc1,-2.77,1
+899,Heptachlor,ClC1C=CC2C1C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,SCAFFOLD::C1=CC2C3C=CC(C3)C2C1,-6.317,2
+902,Methoprene,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,ACYCLIC::COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,-5.19,4
+903,Ethyl propionate,CCOC(=O)CC,ACYCLIC::CCOC(=O)CC,-0.66,4
+905,Buturon,CC(C#C)N(C)C(=O)Nc1ccc(Cl)cc1,SCAFFOLD::c1ccccc1,-3.9,1
+909,2-cyanoguanidine,NC(N)=NC#N ,ACYCLIC::N#CN=C(N)N,-0.31,3
+910,Chloropicrin,ClC(Cl)(Cl)N(=O)=O,ACYCLIC::O=[N+]([O-])C(Cl)(Cl)Cl,-2.0,5
+912,p-Methoxybenzaldehyde,COc1ccc(C=O)cc1,SCAFFOLD::c1ccccc1,-1.49,1
+913,4-Nitroacetanilide,CC(=O)Nc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.6919999999999997,1
+914,Ethyl heptanoate,CCCCCCC(=O)OCC,ACYCLIC::CCCCCCC(=O)OCC,-2.74,4
+915,p-Hydroxyacetanilide,CC(=O)Nc1ccc(O)cc1,SCAFFOLD::c1ccccc1,-1.03,1
+916,indazole,c2ccc1[nH]ncc1c2 ,SCAFFOLD::c1ccc2[nH]ncc2c1,-2.16,5
+917,triamcinolone acetonide,CC5(C)OC4CC3C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC3(C)C4(O5)C(=O)CO ,SCAFFOLD::O=C1C=CC2C(=C1)CCC1C2CCC2C1CC1OCOC12,-4.31,4
+918,guanine,Nc2nc1[nH]cnc1c(=O)[nH]2 ,SCAFFOLD::O=c1[nH]cnc2[nH]cnc12,-3.583,1
+919,Methyl acetate,COC(=O)C,ACYCLIC::COC(C)=O,0.46,2
+920,Stanolone,CC34CCC1C(CCC2CC(=O)CCC12C)C3CCC4O ,SCAFFOLD::O=C1CCC2C(CCC3C4CCCC4CCC23)C1,-4.743,4
+921,1-Hexene-3-ol,CCCC(O)C=C,ACYCLIC::C=CC(O)CCC,-0.59,3
+922,norbormide,OC(C1=CC2C5C(C1C2=C(c3ccccc3)c4ccccn4)C(=O)NC5=O)(c6ccccc6)c7ccccn7 ,SCAFFOLD::O=C1NC(=O)C2C3C(C(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,-3.931,2
+923,Dibutyl ether ,CCCCOCCCC,ACYCLIC::CCCCOCCCC,-1.85,2
+924,1-Dodecanol,CCCCCCCCCCCCO,ACYCLIC::CCCCCCCCCCCCO,-4.8,5
+925,RTI 6,CCN2c1nc(N(C)(CCO))ccc1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-3.36,5
+926,2-Methyl-2-pentanol,CCCC(C)(C)O,ACYCLIC::CCCC(C)(C)O,-0.49,5
+927,Flucytosine,Nc1nc(=O)[nH]cc1F,SCAFFOLD::O=c1nccc[nH]1,-0.972,4
+928,stadacaine,CCCCOc1ccc(C(=O)OCC)c(c1)N(CC)CC ,SCAFFOLD::c1ccccc1,-3.84,1
+929,2-Methyl-2-heptanol,CCCCCC(C)(C)O,ACYCLIC::CCCCCC(C)(C)O,-1.72,3
+930,Hexamethylbenzene,Cc1c(C)c(C)c(C)c(C)c1C,SCAFFOLD::c1ccccc1,-5.23,1
+931,Thymol,CC(C)c1ccc(C)cc1O,SCAFFOLD::c1ccccc1,-2.22,1
+933,Parathion,CCOP(=S)(OCC)Oc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-4.66,1
+934,Methane,C,ACYCLIC::C,-0.9,4
+935,indoline,c2ccc1NCCc1c2 ,SCAFFOLD::c1ccc2c(c1)CCN2,-1.04,5
+937,3-Methyl-2-pentanone,CCC(C)C(=O)C,ACYCLIC::CCC(C)C(C)=O,-0.67,4
+938,isoguanine,Nc1nc(O)nc2nc[nH]c12 ,SCAFFOLD::c1ncc2[nH]cnc2n1,-3.4010000000000002,1
+939,bromadiolone,OC(CC(c1ccccc1)c3c(O)c2ccccc2oc3=O)c4ccc(cc4)c5ccc(Br)cc5 ,SCAFFOLD::O=c1oc2ccccc2cc1C(CCc1ccc(-c2ccccc2)cc1)c1ccccc1,-4.445,5
+940,Nitromethane,CN(=O)=O,ACYCLIC::C[N+](=O)[O-],0.26,5
+941,Triallate,CC(C)N(C(C)C)C(=O)SCC(Cl)=C(Cl)Cl,ACYCLIC::CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,-4.88,1
+942,"1,5-Hexadiene ",C=CCCC=C,ACYCLIC::C=CCCC=C,-2.68,4
+943,Indole,c2ccc1[nH]ccc1c2,SCAFFOLD::c1ccc2[nH]ccc2c1,-1.52,2
+944,Androstenedione,CC34CCC1C(CCC2=CC(=O)CCC12C)C3CCC4=O,SCAFFOLD::O=C1C=C2CCC3C4CCC(=O)C4CCC3C2CC1,-3.69,1
+945,1-Hexene,CCCCC=C,ACYCLIC::C=CCCCC,-3.23,3
+946,Xipamide,Cc1cccc(C)c1NC(=O)c2cc(c(Cl)cc2O)S(N)(=O)=O,SCAFFOLD::O=C(Nc1ccccc1)c1ccccc1,-3.79,1
+948,2-Nonanone,CCCCCCCC(=O)C,ACYCLIC::CCCCCCCC(C)=O,-2.58,4
+949,Mebendazole,COC(=O)Nc2nc1ccc(cc1[nH]2)C(=O)c3ccccc3,SCAFFOLD::O=C(c1ccccc1)c1ccc2nc[nH]c2c1,-3.88,5
+950,Chloropham,CC(C)OC(=O)Nc1cccc(Cl)c1,SCAFFOLD::c1ccccc1,-3.38,1
+951,RTI 12,CCN2c1nc(Cl)ccc1N(C)C(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-4.114,5
+953,Ethyne,C#C,ACYCLIC::C#C,0.29,2
+955,"1,4-Cyclohexadiene",C1C=CCC=C1,SCAFFOLD::C1=CCC=CC1,-2.06,2
+956,Mecarbam,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,ACYCLIC::CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,-2.5180000000000002,1
+957,1-Phenylethanol,CC(O)c1ccccc1,SCAFFOLD::c1ccccc1,-0.92,1
+958,"1,2-Dichloropropane",CC(Cl)CCl,ACYCLIC::CC(Cl)CCl,-1.6,1
+959,2-Ethyl-2-hexanal,CCCC=C(CC)C=O,ACYCLIC::CCCC=C(C=O)CC,-2.46,1
+960,Disulfoton,CCOP(=S)(OCC)SCCSCC,ACYCLIC::CCOP(=S)(OCC)SCCSCC,-4.23,5
+963,difluron,Fc1cccc(F)c1C(=O)NC(=O)Nc2ccc(Cl)cc2,SCAFFOLD::O=C(NC(=O)c1ccccc1)Nc1ccccc1,-6.02,5
+964,Triclosan,Oc1cc(Cl)ccc1Oc2ccc(Cl)cc2Cl,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-4.46,2
+965,diisooctyl phthalate,c1(C(=O)OCCCCCC(C)(C))c(C(=O)OCCCCCC(C)(C))cccc1,SCAFFOLD::c1ccccc1,-6.6370000000000005,1
+967,"1,3,5-Trimethylbenzene ",Cc1cc(C)cc(C)c1,SCAFFOLD::c1ccccc1,-3.4,1
+968,dioctyl phthalate,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC ,SCAFFOLD::c1ccccc1,-5.115,1
+969,1-Pentadecanol,CCCCCCCCCCCCCCCO,ACYCLIC::CCCCCCCCCCCCCCCO,-6.35,3
+972,2-Iodopropane,CC(C)I,ACYCLIC::CC(C)I,-2.09,1
+973,"1,2-Dinitrobenzene",O=N(=O)c1ccccc1N(=O)=O,SCAFFOLD::c1ccccc1,-3.1,1
+974,3-Methyl-2-butanone,CC(C)C(=O)C,ACYCLIC::CC(=O)C(C)C,-0.12,2
+975,Hexadecane,CCCCCCCCCCCCCCCC,ACYCLIC::CCCCCCCCCCCCCCCC,-8.4,3
+976,"1,8-Cineole",CC12CCC(CC1)C(C)(C)O2,SCAFFOLD::C1CC2CCC1CO2,-1.74,1
+977,Tricyclazole,Cc2cccc3sc1nncn1c23 ,SCAFFOLD::c1ccc2c(c1)sc1nncn12,-2.07,4
+978,2-Octanone,CCCCCCC(=O)C,ACYCLIC::CCCCCCC(C)=O,-2.05,1
+979,Methyl nonanoate,CCCCCCCCC(=O)OC,ACYCLIC::CCCCCCCCC(=O)OC,-3.38,3
+980,"1,4-Difluorobenzene",Fc1ccc(F)cc1,SCAFFOLD::c1ccccc1,-1.97,1
+981,Thalidomide,O=C1N(C2CCC(=O)NC2=O)C(=O)c3ccccc13,SCAFFOLD::O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,-2.676,2
+982,Trifluralin,CCCN(CCC)c1c(cc(cc1N(=O)=O)C(F)(F)F)N(=O)=O,SCAFFOLD::c1ccccc1,-5.68,1
+983,Ethanol,CCO,ACYCLIC::CCO,1.1,1
+984,Cyclopentyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCC1)C(=O)N2,SCAFFOLD::O=C1NC(=O)C2(CCCC2)C(=O)N1,-2.349,4
+985,Carbetamide,c1c(NC(=O)OC(C)C(=O)NCC)cccc1,SCAFFOLD::c1ccccc1,-1.83,1
+987,Cycluron,CN(C)C(=O)NC1CCCCCCC1,SCAFFOLD::C1CCCCCCC1,-2.218,3
+988,Mirex,ClC1(C2(Cl)C3(Cl)C4(Cl)C5(Cl)C1(Cl)C3(Cl)Cl)C5(Cl)C(Cl)(Cl)C24Cl,SCAFFOLD::C1C2C3C4CC5C3C1C5C24,-6.8,3
+989,1-Bromooctane,CCCCCCCCBr,ACYCLIC::CCCCCCCCBr,-5.06,2
+990,Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc12,SCAFFOLD::c1ccc2[nH]cnc2c1,-4.883,5
+991,aminopyrine,CN(C)c2c(C)n(C)n(c1ccccc1)c2=O ,SCAFFOLD::O=c1cc[nH]n1-c1ccccc1,-0.364,3
+992,3-Pentanol,CCC(O)CC,ACYCLIC::CCC(O)CC,-0.24,3
+993,p-Nitrotoluene,Cc1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.49,1
+994,4-Methylpentanol,CC(C)CCCO,ACYCLIC::CC(C)CCCO,-1.14,5
+997,Pyrazon,Nc2cnn(c1ccccc1)c(=O)c2Cl,SCAFFOLD::O=c1cccnn1-c1ccccc1,-2.878,5
+998,2-Methylbutan-2-ol,CCC(C)(C)O,ACYCLIC::CCC(C)(C)O,0.15,3
+999,p-Cresol,Cc1ccc(O)cc1,SCAFFOLD::c1ccccc1,-0.73,1
+1000,Ethyl formate,CCOC=O,ACYCLIC::CCOC=O,0.15,3
+1001,"N,N-Dimethylaniline",CN(C)c1ccccc1,SCAFFOLD::c1ccccc1,-1.92,1
+1002,Decalin,C1CCC2CCCCC2C1,SCAFFOLD::C1CCC2CCCCC2C1,-5.19,5
+1003,Butanethiol ,CCCCS,ACYCLIC::CCCCS,-2.18,1
+1004,Benzo(e)pyrene,c1ccc2c(c1)c3cccc4ccc5cccc2c5c43,SCAFFOLD::c1ccc2c(c1)c1cccc3ccc4cccc2c4c31,-7.8,1
+1005,Tetrachloroethylene,ClC(=C(Cl)Cl)Cl,ACYCLIC::ClC(Cl)=C(Cl)Cl,-2.54,5
+1006,3-Pentanone,CCC(=O)CC,ACYCLIC::CCC(=O)CC,-0.28,3
+1007,Acrylonitrile,C=CC#N,ACYCLIC::C=CC#N,0.15,2
+1009,2-Hexanone,CCCCC(=O)C,ACYCLIC::CCCCC(C)=O,-0.8,3
+1011,3-Methylheptane,CCCCC(C)CC,ACYCLIC::CCCCC(C)CC,-5.16,3
+1012,"1,2-Dibromoethane",BrCCBr,ACYCLIC::BrCCBr,-1.68,2
+1013,Isoprocarb,CNC(=O)Oc1ccccc1C(C)C,SCAFFOLD::c1ccccc1,-2.863,1
+1014,Niridazole,O=C1NCCN1c2ncc(s2)N(=O)=O,SCAFFOLD::O=C1NCCN1c1nccs1,-3.22,3
+1015,Benzo(a)fluorene,C1c2ccccc2c3ccc4ccccc4c13,SCAFFOLD::c1ccc2c(c1)Cc1c-2ccc2ccccc12,-6.68,1
+1016,2-Chloroanisole,COc1ccccc1Cl,SCAFFOLD::c1ccccc1,-2.46,1
+1017,Bromophos,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,SCAFFOLD::c1ccccc1,-6.09,1
+1018,Quinonamid,ClC(Cl)CC(=O)NC2=C(Cl)C(=O)c1ccccc1C2=O,SCAFFOLD::O=C1C=CC(=O)c2ccccc21,-5.03,1
+1020,Methyl acrylate,COC(=O)C=C,ACYCLIC::C=CC(=O)OC,-0.22,3
+1021,Chloroxuron,CN(C)C(=O)Nc2ccc(Oc1ccc(Cl)cc1)cc2,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-4.89,2
+1022,Azobenzene,N(=Nc1ccccc1)c2ccccc2,SCAFFOLD::c1ccc(N=Nc2ccccc2)cc1,-4.45,4
+1023,4-Isopropyltoluene,CC(C)c1ccc(C)cc1,SCAFFOLD::c1ccccc1,-3.77,1
+1024,"2,6-Dichlorophenol",Oc1c(Cl)cccc1Cl,SCAFFOLD::c1ccccc1,-1.79,1
+1025,Sucrose,OCC2OC(OC1(CO)OC(CO)C(O)C1O)C(O)C(O)C2O ,SCAFFOLD::C1CCC(OC2CCCO2)OC1,0.79,4
+1027,Dyphylline,Cn2c(=O)n(C)c1ncn(CC(O)CO)c1c2=O,SCAFFOLD::O=c1[nH]c(=O)c2[nH]cnc2[nH]1,-0.17,5
+1028,Chloramphenicol,OCC(NC(=O)C(Cl)Cl)C(O)c1ccc(cc1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.1109999999999998,1
+1029,3-Ethyl-3-pentanol,CCC(O)(CC)CC,ACYCLIC::CCC(O)(CC)CC,-0.85,2
+1030,Epitostanol,CC45CCC2C(CCC3CC1SC1CC23C)C4CCC5O,SCAFFOLD::C1CC2CCC3C4CC5SC5CC4CCC3C2C1,-5.41,3
+1031,"1,2-Dibromobenzene",Brc1ccccc1Br,SCAFFOLD::c1ccccc1,-3.5,1
+1032,"2,4,6-Trichlorophenol",Oc1c(Cl)cc(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-2.34,1
+1033,oryzalin,CCCN(CCC)c1c(cc(cc1N(=O)=O)S(N)(=O)=O)N(=O)=O,SCAFFOLD::c1ccccc1,-5.16,1
+1034,RTI 20,C2c1ccccc1N(CCF)C(=O)c3ccccc23 ,SCAFFOLD::O=C1Nc2ccccc2Cc2ccccc21,-4.7989999999999995,4
+1035,"2,4-Dimethyl-3-pentanone",CC(C)C(=O)C(C)C,ACYCLIC::CC(C)C(=O)C(C)C,-1.3,2
+1037,gentisin,c1c(O)C2C(=O)C3cc(O)ccC3OC2cc1(OC),SCAFFOLD::O=C1C2C=CC=CC2OC2C=CC=CC12,-2.943,3
+1038,Caffeine,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,SCAFFOLD::O=c1[nH]c(=O)c2[nH]cnc2[nH]1,-0.8759999999999999,5
+1039,Spironolactone,CC(=O)SC4CC1=CC(=O)CCC1(C)C5CCC2(C)C(CCC23CCC(=O)O3)C45,SCAFFOLD::O=C1C=C2CCC3C(CCC4C3CCC43CCC(=O)O3)C2CC1,-4.173,2
+1040,"3,4-Dimethylphenol",Cc1ccc(O)cc1C,SCAFFOLD::c1ccccc1,-1.38,1
+1041,Diphenyl ether ,O(c1ccccc1)c2ccccc2,SCAFFOLD::c1ccc(Oc2ccccc2)cc1,-3.96,2
+1044,Thiophenol ,Sc1ccccc1,SCAFFOLD::c1ccccc1,-2.12,1
+1045,XMC,CNC(=O)Oc1cc(C)cc(C)c1,SCAFFOLD::c1ccccc1,-2.5810000000000004,1
+1046,Chlordane,ClC1CC2C(C1Cl)C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,SCAFFOLD::C1=CC2CC1C1CCCC21,-6.86,5
+1047,Dimethyldisulfide,CSSC,ACYCLIC::CSSC,-1.44,5
+1048,Benzamide,NC(=O)c1ccccc1,SCAFFOLD::c1ccccc1,-0.96,1
+1049,o-Chlorobromobenzene,Clc1ccccc1Br,SCAFFOLD::c1ccccc1,-3.19,1
+1050,Monotropitoside,COC(=O)c1ccccc1OC2OC(COC3OCC(O)C(O)C3O)C(O)C(O)C2O,SCAFFOLD::c1ccc(OC2CCCC(COC3CCCCO3)O2)cc1,-0.742,1
+1051,3-Heptanol ,CCCCC(O)CC,ACYCLIC::CCCCC(O)CC,-1.47,4
+1052,RTI 15,CCN2c1nc(C)cc(C)c1NC(=O)c3cccnc23 ,SCAFFOLD::O=C1Nc2cccnc2Nc2ncccc21,-4.553999999999999,5
+1053,"3,5-Dichlorophenol",Oc1cc(Cl)cc(Cl)c1,SCAFFOLD::c1ccccc1,-1.34,1
+1054,1-Methylphenanthrene,Cc1cccc2c1ccc3ccccc32,SCAFFOLD::c1ccc2c(c1)ccc1ccccc12,-5.85,1
+1055,2-Ethyl-1-hexanol,CCCCC(CC)CO,ACYCLIC::CCCCC(CC)CO,-2.11,3
+1056,Diallate,CC(C)N(C(C)C)C(=O)SCC(=CCl)Cl,ACYCLIC::CC(C)N(C(=O)SCC(Cl)=CCl)C(C)C,-4.2860000000000005,1
+1057,Toluene ,Cc1ccccc1,SCAFFOLD::c1ccccc1,-2.21,1
+1059,Cycloheptene,C1CCC=CCC1,SCAFFOLD::C1=CCCCCC1,-3.18,2
+1060,Thiram,CN(C)C(=S)SSC(=S)N(C)C ,ACYCLIC::CN(C)C(=S)SSC(=S)N(C)C,-3.9,4
+1061,Griseofulvin,COC1=CC(=O)CC(C)C13Oc2c(Cl)c(OC)cc(OC)c2C3=O,SCAFFOLD::O=C1C=CC2(CC1)Oc1ccccc1C2=O,-3.2460000000000004,5
+1062,1-Decanol,CCCCCCCCCCO,ACYCLIC::CCCCCCCCCCO,-3.63,5
+1063,"3,3-Dimethylpentane",CCC(C)(C)CC,ACYCLIC::CCC(C)(C)CC,-4.23,4
+1064,vamidothion,CNC(=O)C(C)SCCSP(=O)(OC)(OC),ACYCLIC::CNC(=O)C(C)SCCSP(=O)(OC)OC,1.1440000000000001,1
+1065,"2,3,4,5-Tetrachlorophenol",Oc1cc(Cl)c(Cl)c(Cl)c1Cl,SCAFFOLD::c1ccccc1,-3.15,1
+1066,Butyraldehyde,CCCC=O,ACYCLIC::CCCC=O,-0.01,4
+1068,Butane,CCCC,ACYCLIC::CCCC,-2.57,5
+1069,o-Methoxyphenol,COc1ccccc1O,SCAFFOLD::c1ccccc1,-1.96,1
+1071,Pentachloroethane,ClC(Cl)C(Cl)(Cl)Cl,ACYCLIC::ClC(Cl)C(Cl)(Cl)Cl,-2.6,2
+1072,Diethyl phthalate ,CCOC(=O)c1ccccc1C(=O)OCC,SCAFFOLD::c1ccccc1,-2.35,1
+1073,2-Methylpropan-1-ol,CC(C)CO,ACYCLIC::CC(C)CO,0.1,3
+1074,Isobutylbenzene,CC(C)Cc1ccccc1,SCAFFOLD::c1ccccc1,-4.12,1
+1075,Diiodomethane,ICI,ACYCLIC::ICI,-2.34,4
+1076,4-Heptanol,CCCC(O)CCC,ACYCLIC::CCCC(O)CCC,-1.4,4
+1077,Pentyl acetate,CCCCCOC(=O)C,ACYCLIC::CCCCCOC(C)=O,-1.89,3
+1078,"2,3,5,6-Tetrachlorophenol",Oc1c(Cl)c(Cl)cc(Cl)c1Cl,SCAFFOLD::c1ccccc1,-3.37,1
+1079,Propylbenzene ,CCCc1ccccc1,SCAFFOLD::c1ccccc1,-3.37,1
+1080,"1,2-Dichlorotetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,ACYCLIC::FC(F)(Cl)C(F)(F)Cl,-2.74,1
+1081,2-butenal,CC=CC=O,ACYCLIC::CC=CC=O,0.32,5
+1082,tetramethylurea,CN(C)C(=O)N(C)C ,ACYCLIC::CN(C)C(=O)N(C)C,0.94,3
+1083,"1,2,4,5-Tetramethylbenzene",Cc1cc(C)c(C)cc1C,SCAFFOLD::c1ccccc1,-4.59,1
+1085,Ditalimfos,CCOP(=S)(OCC)N2C(=O)c1ccccc1C2=O,SCAFFOLD::O=C1NC(=O)c2ccccc21,-3.35,4
+1086,salicylanilide,c1ccccc1NC(=O)c2c(O)cccc2,SCAFFOLD::O=C(Nc1ccccc1)c1ccccc1,-3.59,1
+1087,Sulfallate,CCN(CC)C(=S)SCC(Cl)=C,ACYCLIC::C=C(Cl)CSC(=S)N(CC)CC,-3.39,5
+1088,Chloroethane,ClCC,ACYCLIC::CCCl,-1.06,2
+1089,Mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,SCAFFOLD::c1ccccc1,-3.24,1
+1090,Piperine,O=C(C=CC=Cc2ccc1OCOc1c2)N3CCCCC3,SCAFFOLD::O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,-3.46,1
+1091,cis-2-Pentene,CC/C=C\C,ACYCLIC::C/C=C\CC,-2.54,2
+1092,thiofanox,CNC(=O)ON=C(CSC)C(C)(C)C ,ACYCLIC::CNC(=O)ON=C(CSC)C(C)(C)C,-1.62,1
+1093,Cyclooctyl-5-spirobarbituric acid,O=C2NC(=O)C1(CCCCCCC1)C(=O)N2,SCAFFOLD::O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,-2.9819999999999998,5
+1094,butacarb,c1(C(C)(C)C)cc(C(C)(C)C)cc(OC(=O)NC)c1,SCAFFOLD::c1ccccc1,-4.24,1
+1095,Eriodictyol,Oc2cc(O)c1C(=O)CC(Oc1c2)c3ccc(O)c(O)c3,SCAFFOLD::O=C1CC(c2ccccc2)Oc2ccccc21,-3.62,2
+1096,Benzophenone,O=C(c1ccccc1)c2ccccc2,SCAFFOLD::O=C(c1ccccc1)c1ccccc1,-3.12,3
+1097,Eicosane,CCCCCCCCCCCCCCCCCCCC,ACYCLIC::CCCCCCCCCCCCCCCCCCCC,-8.172,2
+1098,hydrazobenzene,N(Nc1ccccc1)c2ccccc2 ,SCAFFOLD::c1ccc(NNc2ccccc2)cc1,-2.92,2
+1099,2-Ethyl-1-butanol,CCC(CC)CO,ACYCLIC::CCC(CC)CO,-1.17,4
+1101,"cis 1,2-Dichloroethylene",Cl\C=C/Cl,ACYCLIC::Cl/C=C\Cl,-1.3,1
+1103,4-Methyl-2-pentanol,CC(C)CC(C)O,ACYCLIC::CC(C)CC(C)O,-0.8,2
+1104,RTI 11,O2c1ccc(N)cc1N(C)C(=O)c3cc(C)ccc23 ,SCAFFOLD::O=C1Nc2ccccc2Oc2ccccc21,-3.928,5
+1105,"2,2-Dimethylpropanol",CC(C)(C)CO,ACYCLIC::CC(C)(C)CO,-0.4,2
+1106,Triadimefon,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n2cncn2,SCAFFOLD::c1ccc(OCn2cncn2)cc1,-3.61,5
+1107,Isocarboxazid,Cc1cc(no1)C(=O)NNCc2ccccc2,SCAFFOLD::O=C(NNCc1ccccc1)c1ccon1,-2.461,4
+1108,Propylene,CC=C,ACYCLIC::C=CC,-1.08,2
+1110,Desmedipham,CCOC(=O)Nc2cccc(OC(=O)Nc1ccccc1)c2 ,SCAFFOLD::O=C(Nc1ccccc1)Oc1ccccc1,-4.632,3
+1111,Anthraquinone,O=C1c2ccccc2C(=O)c3ccccc13,SCAFFOLD::O=C1c2ccccc2C(=O)c2ccccc21,-5.19,5
+1112,2-Octanol,CCCCCCC(C)O,ACYCLIC::CCCCCCC(C)O,-2.09,5
+1113,Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,SCAFFOLD::O=C(Nc1ccccc1)C1=COCCS1(=O)=O,-2.281,5
+1114,Butylbenzene,CCCCc1ccccc1,SCAFFOLD::c1ccccc1,-4.06,1
+1115,parabanic acid,O=C1NC(=O)C(=O)N1 ,SCAFFOLD::O=C1NC(=O)C(=O)N1,-0.4,2
+1116,Abate,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,SCAFFOLD::c1ccc(Sc2ccccc2)cc1,-6.237,4
+1117,Chlorthalidone,NS(=O)(=O)c1cc(ccc1Cl)C2(O)NC(=O)c3ccccc23,SCAFFOLD::O=C1NC(c2ccccc2)c2ccccc21,-3.451,4
+1118,Isobutyl acetate,CC(C)COC(=O)C,ACYCLIC::CC(=O)OCC(C)C,-1.21,5
+1119,"2,2,3-Trimethylbutane",CC(C)C(C)(C)C,ACYCLIC::CC(C)C(C)(C)C,-4.36,4
+1121,Phthalonitrile,N#Cc1ccccc1C#N,SCAFFOLD::c1ccccc1,-2.38,1
+1122,m-Nitrotoluene,Cc1cccc(c1)N(=O)=O,SCAFFOLD::c1ccccc1,-2.44,1
+1123,halothane,FC(F)(F)C(Cl)Br ,ACYCLIC::FC(F)(F)C(Cl)Br,-1.71,2
+1125,Thiometon,CCSCCSP(=S)(OC)OC,ACYCLIC::CCSCCSP(=S)(OC)OC,-3.091,3
+1126,2-Methylbutane,CCC(C)C,ACYCLIC::CCC(C)C,-3.18,5
+1127,Stirofos,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,SCAFFOLD::c1ccccc1,-4.522,1
