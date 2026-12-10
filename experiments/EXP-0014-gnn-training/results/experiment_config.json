@@ -1,0 +1,50 @@
+{
+    "experiment": "EXP-0014",
+    "title": "Molecular GNN Training Baseline",
+    "dataset": "ESOL / Delaney",
+    "records": 1128,
+    "target": "measured log solubility in mols per litre",
+    "split_seed": 42,
+    "split_source": "experiments/EXP-0007-scaffold-split-robustness/final_split_manifest.csv",
+    "split_counts_used": {
+        "train": 902,
+        "validation": 113
+    },
+    "test_set_used": false,
+    "test_split_loaded": false,
+    "torch_seed": 42,
+    "device": "cpu",
+    "architecture": {
+        "model": "MolecularGNN",
+        "node_dim": 9,
+        "edge_dim": 6,
+        "hidden_dim": 64,
+        "num_layers": 2,
+        "dropout": 0.1,
+        "message_aggregation": "sum at destination node",
+        "pooling": "global mean",
+        "trainable_parameters": 53441
+    },
+    "optimisation": {
+        "optimiser": "Adam",
+        "learning_rate": 0.001,
+        "loss": "MSELoss",
+        "batch_size": 16,
+        "epochs": 150,
+        "shuffle_train": true
+    },
+    "target_standardisation": {
+        "fitted_on": "train split only",
+        "mean": -2.8106784903322515,
+        "std": 1.9494919357752423,
+        "metrics_reported_in": "original log solubility units"
+    },
+    "selection_metric": "Validation MAE",
+    "best_epoch": 124,
+    "best_validation_metrics": {
+        "MAE": 0.7494034767150879,
+        "RMSE": 0.9473286715891008,
+        "R2": 0.8883963823318481
+    },
+    "torch_version": "2.15.0+cpu"
+}
