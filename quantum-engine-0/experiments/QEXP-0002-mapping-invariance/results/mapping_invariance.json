@@ -1,0 +1,661 @@
+{
+    "experiment": "QEXP-0002",
+    "title": "Fermion-to-qubit mapping and tapering invariance",
+    "generated_utc": "2026-12-10T23:05:01.566400+00:00",
+    "frozen_reference": {
+        "source": "quantum-engine-0/experiments/QEXP-0001-h2-reference/results/reference_energies.json",
+        "generated_utc": "2026-12-10T22:40:13.532824+00:00",
+        "energy_hartree_fock": -1.1169989968863736,
+        "energy_exact_ground_state": -1.137306035961688,
+        "qubits": 4,
+        "hamiltonian_terms": 15,
+        "geometry": {
+            "label": "H2 (d=0.735 angstrom)",
+            "symbols": [
+                "H",
+                "H"
+            ],
+            "coordinates": [
+                [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0.0,
+                    0.0,
+                    0.735
+                ]
+            ],
+            "unit": "angstrom",
+            "charge": 0,
+            "multiplicity": 1,
+            "n_atoms": 2,
+            "n_electrons": 2,
+            "bond_length": 0.735,
+            "angstrom_to_bohr": 1.8897261254578281
+        }
+    },
+    "mappings": {
+        "jordan_wigner": {
+            "mapping": "jordan_wigner",
+            "display": "Jordan-Wigner",
+            "structure": {
+                "qubits": 4,
+                "term_count": 15,
+                "max_pauli_weight": 4,
+                "mean_pauli_weight": 2.1333333333333333,
+                "weight_histogram": {
+                    "0": 1,
+                    "1": 4,
+                    "2": 6,
+                    "4": 4
+                },
+                "pauli_words": [
+                    "IIII",
+                    "IIIZ",
+                    "IIZI",
+                    "IIZZ",
+                    "IZII",
+                    "IZIZ",
+                    "IZZI",
+                    "XXYY",
+                    "XYYX",
+                    "YXXY",
+                    "YYXX",
+                    "ZIII",
+                    "ZIIZ",
+                    "ZIZI",
+                    "ZZII"
+                ],
+                "coefficients": [
+                    -0.09057899474955908,
+                    0.17218393291955242,
+                    0.17218393291955245,
+                    0.1689275390552607,
+                    -0.22575348779150983,
+                    0.1209126325147317,
+                    0.16614543231452022,
+                    0.045232799799788496,
+                    -0.045232799799788496,
+                    -0.045232799799788496,
+                    0.045232799799788496,
+                    -0.22575348779150983,
+                    0.16614543231452022,
+                    0.1209126325147317,
+                    0.17464342988855303
+                ],
+                "mapping": "jordan_wigner",
+                "mapping_display": "Jordan-Wigner",
+                "basis": "sto-3g",
+                "method": "dhf"
+            },
+            "spectrum": [
+                -1.137306035961688,
+                -0.5363700794992865,
+                -0.5363700794992863,
+                -0.5246155632929499,
+                -0.5246155632929499,
+                -0.5246155632929497,
+                -0.44066275142195627,
+                -0.44066275142195627,
+                -0.1627531648946417,
+                0.24807298025625352,
+                0.24807298025625352,
+                0.36664387166675283,
+                0.36664387166675305,
+                0.4950577250331899,
+                0.7199689941088436,
+                0.9342472135966733
+            ],
+            "energy_dense_numpy": -1.137306035961688,
+            "energy_sparse_scipy": -1.1373060359616853,
+            "dense_sparse_difference": 2.6645352591003757e-15,
+            "energy_vs_frozen": {
+                "value": -1.137306035961688,
+                "frozen_reference": -1.137306035961688,
+                "absolute_error": 0.0,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "hermiticity": {
+                "max_adjoint_deviation": 0.0,
+                "tolerance": 1e-12,
+                "is_hermitian": true
+            },
+            "max_coefficient_imaginary_part": 0.0,
+            "hf_bitstring": [
+                1,
+                1,
+                0,
+                0
+            ],
+            "hf_expectation": -1.1169989968863734,
+            "hf_vs_frozen": {
+                "value": -1.1169989968863734,
+                "frozen_reference": -1.1169989968863736,
+                "absolute_error": 2.220446049250313e-16,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "ground_state_particle_number": 1.9999999999999998,
+            "particle_number_error": 2.220446049250313e-16
+        },
+        "parity": {
+            "mapping": "parity",
+            "display": "Parity",
+            "structure": {
+                "qubits": 4,
+                "term_count": 15,
+                "max_pauli_weight": 4,
+                "mean_pauli_weight": 2.2666666666666666,
+                "weight_histogram": {
+                    "0": 1,
+                    "1": 2,
+                    "2": 6,
+                    "3": 4,
+                    "4": 2
+                },
+                "pauli_words": [
+                    "IIII",
+                    "IIZZ",
+                    "IZII",
+                    "IZIZ",
+                    "IZZI",
+                    "XZXI",
+                    "XZXZ",
+                    "YIYI",
+                    "YIYZ",
+                    "ZIII",
+                    "ZIZI",
+                    "ZIZZ",
+                    "ZZII",
+                    "ZZZI",
+                    "ZZZZ"
+                ],
+                "coefficients": [
+                    -0.09057899474955908,
+                    0.17218393291955242,
+                    -0.22575348779150983,
+                    0.1209126325147317,
+                    0.17218393291955245,
+                    0.1689275390552607,
+                    0.045232799799788496,
+                    0.045232799799788496,
+                    0.045232799799788496,
+                    0.045232799799788496,
+                    -0.22575348779150983,
+                    0.16614543231452022,
+                    0.1209126325147317,
+                    0.16614543231452022,
+                    0.17464342988855303
+                ],
+                "mapping": "parity",
+                "mapping_display": "Parity",
+                "basis": "sto-3g",
+                "method": "dhf"
+            },
+            "spectrum": [
+                -1.137306035961688,
+                -0.5363700794992863,
+                -0.5363700794992863,
+                -0.5246155632929499,
+                -0.5246155632929499,
+                -0.5246155632929497,
+                -0.44066275142195627,
+                -0.4406627514219562,
+                -0.16275316489464173,
+                0.24807298025625346,
+                0.24807298025625357,
+                0.36664387166675294,
+                0.36664387166675294,
+                0.49505772503318995,
+                0.7199689941088436,
+                0.9342472135966733
+            ],
+            "energy_dense_numpy": -1.137306035961688,
+            "energy_sparse_scipy": -1.1373060359616873,
+            "dense_sparse_difference": 6.661338147750939e-16,
+            "energy_vs_frozen": {
+                "value": -1.137306035961688,
+                "frozen_reference": -1.137306035961688,
+                "absolute_error": 0.0,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "hermiticity": {
+                "max_adjoint_deviation": 0.0,
+                "tolerance": 1e-12,
+                "is_hermitian": true
+            },
+            "max_coefficient_imaginary_part": 0.0,
+            "hf_bitstring": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "hf_expectation": -1.1169989968863736,
+            "hf_vs_frozen": {
+                "value": -1.1169989968863736,
+                "frozen_reference": -1.1169989968863736,
+                "absolute_error": 0.0,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "ground_state_particle_number": 1.9999999999999996,
+            "particle_number_error": 4.440892098500626e-16
+        },
+        "bravyi_kitaev": {
+            "mapping": "bravyi_kitaev",
+            "display": "Bravyi-Kitaev",
+            "structure": {
+                "qubits": 4,
+                "term_count": 15,
+                "max_pauli_weight": 4,
+                "mean_pauli_weight": 2.4,
+                "weight_histogram": {
+                    "0": 1,
+                    "1": 3,
+                    "2": 3,
+                    "3": 5,
+                    "4": 3
+                },
+                "pauli_words": [
+                    "IIII",
+                    "IIZI",
+                    "IZII",
+                    "IZIZ",
+                    "IZZZ",
+                    "XZXI",
+                    "XZXZ",
+                    "YZYI",
+                    "YZYZ",
+                    "ZIII",
+                    "ZIZI",
+                    "ZIZZ",
+                    "ZZII",
+                    "ZZZI",
+                    "ZZZZ"
+                ],
+                "coefficients": [
+                    -0.09057899474955908,
+                    0.17218393291955242,
+                    0.17218393291955245,
+                    0.1689275390552607,
+                    -0.22575348779150983,
+                    0.1209126325147317,
+                    0.045232799799788496,
+                    0.045232799799788496,
+                    0.16614543231452022,
+                    0.045232799799788496,
+                    0.045232799799788496,
+                    -0.22575348779150983,
+                    0.16614543231452022,
+                    0.1209126325147317,
+                    0.17464342988855303
+                ],
+                "mapping": "bravyi_kitaev",
+                "mapping_display": "Bravyi-Kitaev",
+                "basis": "sto-3g",
+                "method": "dhf"
+            },
+            "spectrum": [
+                -1.1373060359616878,
+                -0.5363700794992865,
+                -0.5363700794992863,
+                -0.5246155632929499,
+                -0.5246155632929499,
+                -0.5246155632929497,
+                -0.44066275142195627,
+                -0.44066275142195627,
+                -0.1627531648946417,
+                0.24807298025625352,
+                0.24807298025625357,
+                0.36664387166675283,
+                0.36664387166675305,
+                0.49505772503318984,
+                0.7199689941088436,
+                0.9342472135966733
+            ],
+            "energy_dense_numpy": -1.1373060359616878,
+            "energy_sparse_scipy": -1.137306035961689,
+            "dense_sparse_difference": 1.3322676295501878e-15,
+            "energy_vs_frozen": {
+                "value": -1.1373060359616878,
+                "frozen_reference": -1.137306035961688,
+                "absolute_error": 2.220446049250313e-16,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "hermiticity": {
+                "max_adjoint_deviation": 0.0,
+                "tolerance": 1e-12,
+                "is_hermitian": true
+            },
+            "max_coefficient_imaginary_part": 0.0,
+            "hf_bitstring": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "hf_expectation": -1.1169989968863734,
+            "hf_vs_frozen": {
+                "value": -1.1169989968863734,
+                "frozen_reference": -1.1169989968863736,
+                "absolute_error": 2.220446049250313e-16,
+                "tolerance": 1e-09,
+                "agrees": true
+            },
+            "ground_state_particle_number": 2.0,
+            "particle_number_error": 0.0
+        }
+    },
+    "spectrum_comparisons": {
+        "jordan_wigner": {
+            "comparable": true,
+            "reason": "",
+            "max_absolute_difference": 0.0,
+            "tolerance": 1e-09,
+            "agrees": true
+        },
+        "parity": {
+            "comparable": true,
+            "reason": "",
+            "max_absolute_difference": 2.220446049250313e-16,
+            "tolerance": 1e-09,
+            "agrees": true
+        },
+        "bravyi_kitaev": {
+            "comparable": true,
+            "reason": "",
+            "max_absolute_difference": 2.220446049250313e-16,
+            "tolerance": 1e-09,
+            "agrees": true
+        }
+    },
+    "structural_differences": {
+        "identical_qubit_counts": true,
+        "identical_term_counts": true,
+        "identical_max_weights": true,
+        "pauli_word_sets_differ": {
+            "jordan_wigner_vs_parity": true,
+            "jordan_wigner_vs_bravyi_kitaev": true,
+            "parity_vs_bravyi_kitaev": true
+        },
+        "words_unique_to_jordan_wigner": [
+            "IIIZ",
+            "IIZI",
+            "XXYY",
+            "XYYX",
+            "YXXY",
+            "YYXX",
+            "ZIIZ"
+        ],
+        "words_unique_to_parity": [
+            "XZXI",
+            "XZXZ",
+            "YIYI",
+            "YIYZ",
+            "ZIZZ",
+            "ZZZI",
+            "ZZZZ"
+        ],
+        "mean_pauli_weights": {
+            "jordan_wigner": 2.1333333333333333,
+            "parity": 2.2666666666666666,
+            "bravyi_kitaev": 2.4
+        }
+    },
+    "tapering": {
+        "untapered_qubits": 4,
+        "symmetry_generators": [
+            "Z(0) @ Z(1)",
+            "Z(0) @ Z(2)",
+            "Z(0) @ Z(3)"
+        ],
+        "paulix_ops": [
+            "X(1)",
+            "X(2)",
+            "X(3)"
+        ],
+        "generator_count": 3,
+        "sector_selection_method": "qml.qchem.optimal_sector(H, generators, active_electrons=2): chooses the eigenvalue sector of the Z2 symmetry generators that contains the Hartree-Fock state, i.e. the physical 2-electron sector. This is an assumption about which sector is physical, not a variational result, so the wrong-sector control below is what demonstrates the selection is real.",
+        "optimal": {
+            "sector": [
+                1,
+                -1,
+                -1
+            ],
+            "qubits": 1,
+            "term_count": 3,
+            "ground_energy": -1.1373060359616876,
+            "spectrum": [
+                -1.1373060359616876,
+                0.4950577250331898
+            ]
+        },
+        "wrong_sector_control": {
+            "sector": [
+                -1,
+                1,
+                1
+            ],
+            "qubits": 1,
+            "term_count": 2,
+            "ground_energy": -0.5363700794992863,
+            "spectrum": [
+                -0.5363700794992863,
+                0.36664387166675266
+            ]
+        },
+        "sector_energy_separation": 0.6009359564624013,
+        "optimal_vs_frozen": {
+            "value": -1.1373060359616876,
+            "frozen_reference": -1.137306035961688,
+            "absolute_error": 4.440892098500626e-16,
+            "tolerance": 1e-09,
+            "agrees": true
+        },
+        "wrong_sector_is_higher": true
+    },
+    "negative_control": {
+        "corruption_delta": 0.001,
+        "coefficients_tested": 15,
+        "detected_by_energy_check": 15,
+        "detected_by_coefficient_check": 15,
+        "all_detected": true,
+        "energy_shift_min": 0.00022109733813957533,
+        "energy_shift_max": 0.001000000000000334,
+        "energy_shift_median": 0.0009751495372909424,
+        "example": {
+            "coefficient_index": 0,
+            "energy_shift": 0.0009999999999998899,
+            "detected_by_energy_check": true,
+            "detected_by_coefficient_check": true
+        },
+        "detections": [
+            {
+                "coefficient_index": 0,
+                "energy_shift": 0.0009999999999998899,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 1,
+                "energy_shift": 0.0009751495372909424,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 2,
+                "energy_shift": 0.0009751495372909424,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 3,
+                "energy_shift": 0.0009999999999998899,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 4,
+                "energy_shift": 0.0009750893275595196,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 5,
+                "energy_shift": 0.001000000000000334,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 6,
+                "energy_shift": 0.001000000000000334,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 7,
+                "energy_shift": 0.00022226234526723232,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 8,
+                "energy_shift": 0.00022109733813957533,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 9,
+                "energy_shift": 0.00022109733813957533,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 10,
+                "energy_shift": 0.00022226234526723232,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 11,
+                "energy_shift": 0.0009750893275595196,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 12,
+                "energy_shift": 0.0009999999999998899,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 13,
+                "energy_shift": 0.0009999999999998899,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            },
+            {
+                "coefficient_index": 14,
+                "energy_shift": 0.0009999999999998899,
+                "detected_by_energy_check": true,
+                "detected_by_coefficient_check": true
+            }
+        ]
+    },
+    "determinism_repeats": [
+        {
+            "repeat": 1,
+            "jordan_wigner": -1.137306035961688,
+            "parity": -1.137306035961688,
+            "bravyi_kitaev": -1.1373060359616878
+        },
+        {
+            "repeat": 2,
+            "jordan_wigner": -1.137306035961688,
+            "parity": -1.137306035961688,
+            "bravyi_kitaev": -1.1373060359616878
+        },
+        {
+            "repeat": 3,
+            "jordan_wigner": -1.137306035961688,
+            "parity": -1.137306035961688,
+            "bravyi_kitaev": -1.1373060359616878
+        }
+    ],
+    "checks": [
+        {
+            "check": 1,
+            "name": "Each mapping reproduces the frozen E0 (numpy and scipy)",
+            "passed": true,
+            "detail": "worst |E0 - frozen| = 2.220e-16 Ha, worst numpy/scipy gap = 2.665e-15 Ha, tolerance 1e-09"
+        },
+        {
+            "check": 2,
+            "name": "Full eigenvalue spectra identical across all three mappings",
+            "passed": true,
+            "detail": "16 eigenvalues per mapping; worst element-wise difference vs jordan_wigner = 2.220e-16 Ha, tolerance 1e-09"
+        },
+        {
+            "check": 3,
+            "name": "All coefficients real and H equals its adjoint",
+            "passed": true,
+            "detail": "worst |H - H+| = 0.000e+00, worst |Im(coefficient)| = 0.000e+00, tolerance 1e-12"
+        },
+        {
+            "check": 4,
+            "name": "<HF|H|HF> equals frozen E_HF using each mapping's own bitstring",
+            "passed": true,
+            "detail": "worst |<HF|H|HF> - frozen E_HF| = 2.220e-16 Ha; bitstrings: Jordan-Wigner [1, 1, 0, 0], Parity [1, 0, 0, 0], Bravyi-Kitaev [1, 0, 0, 0]"
+        },
+        {
+            "check": 5,
+            "name": "Mapped number operator gives 2 electrons in the ground state",
+            "passed": true,
+            "detail": "worst |N - 2| = 4.441e-16; values: Jordan-Wigner 2.000000000000, Parity 2.000000000000, Bravyi-Kitaev 2.000000000000"
+        },
+        {
+            "check": 6,
+            "name": "Z2 tapering preserves E0 and the wrong sector is higher",
+            "passed": true,
+            "detail": "4 -> 1 qubit(s), 3 terms, sector [1, -1, -1]; E0 = -1.137306035962 Ha (|error| = 4.441e-16); wrong sector [-1, 1, 1] gives -0.536370079499 Ha, higher by 0.600936 Ha"
+        },
+        {
+            "check": 7,
+            "name": "Deliberate coefficient corruption is detected",
+            "passed": true,
+            "detail": "delta = 1e-03 applied to each of 15 coefficients in turn; energy check caught 15/15, coefficient check caught 15/15; |dE0| from 2.211e-04 to 1.000e-03 Ha"
+        },
+        {
+            "check": 8,
+            "name": "Bitwise determinism over 3 runs",
+            "passed": true,
+            "detail": "distinct E0 values per mapping: jordan_wigner=1, parity=1, bravyi_kitaev=1"
+        }
+    ],
+    "all_checks_passed": true,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+    },
+    "resources": {
+        "wall_seconds": 0.4544519000919536,
+        "process_rss_peak_sampled_mb": 170.51171875,
+        "process_rss_end_mb": 168.72265625,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.7934989929199219,
+            "percent_used": 89.7
+        }
+    }
+}

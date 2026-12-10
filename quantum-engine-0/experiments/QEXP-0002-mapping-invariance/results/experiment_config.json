@@ -1,0 +1,75 @@
+{
+    "experiment": "QEXP-0002",
+    "title": "Fermion-to-qubit mapping and tapering invariance",
+    "generated_utc": "2026-12-10T23:05:01.566400+00:00",
+    "engine": "quantum-engine-0",
+    "molecule": "H2",
+    "geometry": {
+        "label": "H2 (d=0.735 angstrom)",
+        "symbols": [
+            "H",
+            "H"
+        ],
+        "coordinates": [
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.735
+            ]
+        ],
+        "unit": "angstrom",
+        "charge": 0,
+        "multiplicity": 1,
+        "n_atoms": 2,
+        "n_electrons": 2,
+        "bond_length": 0.735,
+        "angstrom_to_bohr": 1.8897261254578281
+    },
+    "basis": "sto-3g",
+    "method": "dhf",
+    "mappings_tested": [
+        "jordan_wigner",
+        "parity",
+        "bravyi_kitaev"
+    ],
+    "reference_mapping": "jordan_wigner",
+    "electrons": 2,
+    "spin_orbitals": 4,
+    "frozen_reference_source": "quantum-engine-0/experiments/QEXP-0001-h2-reference/results/reference_energies.json",
+    "frozen_reference_recomputed": false,
+    "tolerances": {
+        "energy": 1e-09,
+        "hermiticity": 1e-12,
+        "sector": 1e-08
+    },
+    "corruption_delta": 0.001,
+    "determinism_repeats": 3,
+    "vqe_used": false,
+    "shots": null,
+    "quantum_hardware_used": false,
+    "cross_validated_with_pyscf": false,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+    },
+    "resources": {
+        "wall_seconds": 0.4544519000919536,
+        "process_rss_peak_sampled_mb": 170.51171875,
+        "process_rss_end_mb": 168.72265625,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.7934989929199219,
+            "percent_used": 89.7
+        }
+    }
+}
