@@ -214,14 +214,6 @@ class MolecularSplitDataset(Dataset):
 
         print("Building molecular graphs...")
 
-        for row in merged.itertuples(index=False):
-
-            smiles = row.smiles_raw
-            target = getattr(row, TARGET_COLUMN.replace(" ", "_"), None)
-
-            # Access the original target by column name
-            # using the merged dataframe position below.
-
         for _, row in merged.iterrows():
 
             smiles = row["smiles_raw"]
