@@ -138,6 +138,9 @@ not a broken run: the hardware-efficient ansatz leaves the 2-electron singlet
 sector in 29 of 60 runs, exactly the failure mode rule 3 above exists to
 catch. See `experiments/QEXP-0003-statevector-vqe/QEXP-0003_REPORT.md`.
 
+Pass `--report-only` to rebuild the report from `results/vqe_results.json`
+without repeating the sweep, so a prose correction cannot move a number.
+
 ### Running QEXP-0004
 
 QEXP-0004 loads the frozen reference from QEXP-0001 and the converged

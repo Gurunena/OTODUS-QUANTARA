@@ -1143,15 +1143,30 @@ The offenders fall into two groups that must not be conflated:
   optimum. Their ⟨S²⟩ is the same order as their energy error.
 
 The UCCSD-style ansatz conserved ⟨N⟩ to machine precision in all {uccsd_lbfgs['runs'] + uccsd_adam['runs']} of its
-runs. It does **not** structurally enforce the singlet: its two single
-excitations carry independent amplitudes, and θ(0→2) ≠ θ(1→3) is an open-shell
-state that is not a spin eigenfunction. At the H2 optimum both amplitudes go
-to the same value, so the residual vanishes on convergence. That is why the
-only {len(uccsd_offenders)} UCCSD-style offenders are Adam runs, and specifically the ones
-ranked {', '.join(str(rank) for rank in uccsd_offender_ranks)} by residual energy error out of all {len(uccsd_errors)} UCCSD-style runs:
-the symmetry residual tracks how far short of the optimum the optimiser
-stopped, not a defect in the circuit. Every L-BFGS-B run, which converges to
-machine precision, is a clean singlet.
+runs. It does **not** enforce the singlet, and the reason is a defect in the
+circuit rather than in the optimiser: the single excitations are built from
+`qml.SingleExcitation`, which is a bare Givens rotation on the two wires it
+is given. That is the Jordan-Wigner image of a fermionic excitation only when
+those wires are adjacent. Here 0→2 and 1→3 each skip an intervening
+spin-orbital, and the Z parity string on it is missing, so the state is not a
+spin eigenfunction at any point where the single amplitudes are non-zero.
+`qml.FermionicSingleExcitation` includes that string.
+
+The contamination scales with the size of the single amplitudes, and for H2 at
+equilibrium those go to zero at the optimum — Brillouin's theorem — so the
+residual shrinks as the optimiser converges. That is why the only {len(uccsd_offenders)}
+UCCSD-style offenders are Adam runs, and specifically the ones ranked
+{', '.join(str(rank) for rank in uccsd_offender_ranks)} by residual energy error out of all {len(uccsd_errors)} UCCSD-style runs: the
+residual tracks how far short of the optimum the optimiser stopped. Every
+L-BFGS-B run, which converges to machine precision, is a clean singlet.
+
+**Correction.** An earlier version of this report attributed the residual to
+the two single excitations carrying *independent* amplitudes, implying that
+tying them would fix it. QEXP-0004 measured that directly and it is wrong:
+tying the amplitudes while keeping the bare `SingleExcitation` gate leaves
+⟨S²⟩ of order 1e-1. Spin purity needs the parity string as well. None of the
+energies or counts in this report change — the residual really does track
+distance from the optimum — but the stated cause did.
 
 | Run | ⟨N⟩ | ⟨S²⟩ | E (Ha) | \\|ΔE\\| | Classification |
 |---|---:|---:|---:|---:|---|
@@ -1277,6 +1292,9 @@ are stuck there identically. The UCCSD-style ansatz has no such problem: at
 .venv\\Scripts\\python.exe quantum-engine-0/experiments/QEXP-0003-statevector-vqe/scripts/run_qexp0003.py
 .venv\\Scripts\\python.exe quantum-engine-0/tests/test_qexp0003.py
 ```
+
+`--report-only` rebuilds this report from `results/vqe_results.json` without
+repeating the sweep, so a change to the prose cannot alter the numbers.
 """
 
     path.write_text(report, encoding="utf-8")
@@ -1287,7 +1305,34 @@ are stuck there identically. The UCCSD-style ansatz has no such problem: at
 # ---------------------------------------------------------------------------
 
 
+def regenerate_report() -> int:
+    """Rebuild the report from the saved artifacts, running no experiments.
+
+    Added so that a correction to the report's prose cannot silently change
+    its numbers: every figure comes from `results/vqe_results.json` as the
+    sweep that produced it left them.
+    """
+
+    with open(RESULTS_DIR / "vqe_results.json", encoding="utf-8") as handle:
+        record = json.load(handle)
+
+    with open(
+        RESULTS_DIR / "experiment_config.json", encoding="utf-8"
+    ) as handle:
+        config = json.load(handle)
+
+    write_report(record, config, EXPERIMENT_DIR / "QEXP-0003_REPORT.md")
+
+    print(f"report regenerated from {RESULTS_DIR / 'vqe_results.json'}")
+    print(f"generated_utc preserved: {record['generated_utc']}")
+
+    return 0 if record["all_checks_passed"] else 1
+
+
 def main() -> int:
+
+    if "--report-only" in sys.argv:
+        return regenerate_report()
 
     start = time.perf_counter()
 
