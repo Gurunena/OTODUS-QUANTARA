@@ -1,0 +1,140 @@
+{
+    "experiment": "QEXP-0004",
+    "title": "Finite-shot VQE for H2: noise vs cost",
+    "generated_utc": "2026-12-11T12:30:01.840172+00:00",
+    "engine": "quantum-engine-0",
+    "molecule": "H2",
+    "geometry": {
+        "label": "H2 (d=0.735 angstrom)",
+        "symbols": [
+            "H",
+            "H"
+        ],
+        "coordinates": [
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.735
+            ]
+        ],
+        "unit": "angstrom",
+        "charge": 0,
+        "multiplicity": 1,
+        "n_atoms": 2,
+        "n_electrons": 2,
+        "bond_length": 0.735,
+        "angstrom_to_bohr": 1.8897261254578281
+    },
+    "basis": "sto-3g",
+    "method": "dhf",
+    "mapping": "jordan_wigner",
+    "qubits": 4,
+    "electrons": 2,
+    "hf_state": [
+        1,
+        1,
+        0,
+        0
+    ],
+    "device": "lightning.qubit",
+    "hamiltonian_terms": 15,
+    "pauli_terms": 14,
+    "measurement_groups": 5,
+    "grouping": "qubit-wise commuting (rlf)",
+    "shot_allocation": "uniform across groups",
+    "shot_noise": true,
+    "hardware_noise_model": null,
+    "exact_statevector_preparation": true,
+    "quantum_hardware_used": false,
+    "quantum_advantage_claimed": false,
+    "cross_validated_with_pyscf": false,
+    "ansatze": [
+        "uccsd_tied",
+        "uccsd_style"
+    ],
+    "optimizers": {
+        "adam": {
+            "stepsize": 0.1,
+            "iterations": 60,
+            "gradient": "parameter-shift (four-term for excitations)"
+        },
+        "spsa": {
+            "iterations": 300,
+            "a": 0.2,
+            "c": 0.1,
+            "alpha": 0.602,
+            "gamma": 0.101
+        },
+        "l-bfgs-b": {
+            "iterations": 100,
+            "role": "documented failure case",
+            "shots": 10000
+        }
+    },
+    "shot_settings": [
+        null,
+        1000,
+        10000,
+        100000
+    ],
+    "seeds": [
+        42,
+        7,
+        21,
+        123,
+        2024,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        31,
+        77,
+        101,
+        199,
+        256,
+        512,
+        777,
+        999,
+        1337
+    ],
+    "initialisation": "small_random",
+    "experiment_b_repeats": 200,
+    "tolerances": {
+        "chemical_accuracy": 0.0016,
+        "sector": 1e-06,
+        "exact_agreement": 1e-10,
+        "variance_agreement": 0.2,
+        "unbiased_sigma": 3.0
+    },
+    "frozen_reference_source": "quantum-engine-0/experiments/QEXP-0001-h2-reference/results/reference_energies.json",
+    "frozen_reference_recomputed": false,
+    "qexp0003_source": "quantum-engine-0/experiments/QEXP-0003-statevector-vqe/results/vqe_results.json",
+    "test_set_used": false,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2"
+    },
+    "resources": {
+        "wall_seconds": 21778.6660347,
+        "process_rss_peak_sampled_mb": 126.13671875,
+        "process_rss_end_mb": 126.13671875,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.81292724609375,
+            "percent_used": 89.5
+        }
+    }
+}

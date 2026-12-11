@@ -1,0 +1,76 @@
+construction,description,theta_double,theta_single,particle_number,total_spin_z,total_spin_squared
+uccsd_style,"unequal amplitudes, no parity string",0.0,0.0,2.0,0.0,0.0
+uccsd_style,"unequal amplitudes, no parity string",0.0,0.1,2.0000000000000004,0.0,0.008078153605939295
+uccsd_style,"unequal amplitudes, no parity string",0.0,0.225,1.9999999999999998,0.0,0.040448801417112636
+uccsd_style,"unequal amplitudes, no parity string",0.0,0.4,1.9999999999999998,0.0,0.12409713542955253
+uccsd_style,"unequal amplitudes, no parity string",0.0,0.7,2.0,0.0,0.34709154581085533
+uccsd_style,"unequal amplitudes, no parity string",0.1,0.0,2.0,0.0,0.0
+uccsd_style,"unequal amplitudes, no parity string",0.1,0.1,2.0000000000000004,0.0,0.00888462328061811
+uccsd_style,"unequal amplitudes, no parity string",0.1,0.225,2.0000000000000004,0.0,0.04448694346185206
+uccsd_style,"unequal amplitudes, no parity string",0.1,0.4,2.0,0.0,0.13648617645556893
+uccsd_style,"unequal amplitudes, no parity string",0.1,0.7,2.0,0.0,0.3817428807183821
+uccsd_style,"unequal amplitudes, no parity string",0.225,0.0,2.0,0.0,0.0
+uccsd_style,"unequal amplitudes, no parity string",0.225,0.1,2.0,0.0,0.009880441069701852
+uccsd_style,"unequal amplitudes, no parity string",0.225,0.225,1.9999999999999998,0.0,0.04947318635387403
+uccsd_style,"unequal amplitudes, no parity string",0.225,0.4,2.0,0.0,0.15178399586621052
+uccsd_style,"unequal amplitudes, no parity string",0.225,0.7,2.0,0.0,0.42452987792339925
+uccsd_style,"unequal amplitudes, no parity string",0.4,0.0,2.0,0.0,0.0
+uccsd_style,"unequal amplitudes, no parity string",0.4,0.1,2.0000000000000004,0.0,0.011223934792078824
+uccsd_style,"unequal amplitudes, no parity string",0.4,0.225,1.9999999999999998,0.0,0.05620030661333643
+uccsd_style,"unequal amplitudes, no parity string",0.4,0.4,1.9999999999999998,0.0,0.17242283619378096
+uccsd_style,"unequal amplitudes, no parity string",0.4,0.7,2.0,0.0,0.48225536020986565
+uccsd_style,"unequal amplitudes, no parity string",0.7,0.0,2.0,0.0,0.0
+uccsd_style,"unequal amplitudes, no parity string",0.7,0.1,1.9999999999999998,0.0,0.013282243039108322
+uccsd_style,"unequal amplitudes, no parity string",0.7,0.225,1.9999999999999998,0.0,0.06650663471758159
+uccsd_style,"unequal amplitudes, no parity string",0.7,0.4,2.0,0.0,0.20404270500880137
+uccsd_style,"unequal amplitudes, no parity string",0.7,0.7,2.0,0.0,0.5706940587128796
+uccsd_tied_plain,"tied amplitudes, no parity string",0.0,0.0,2.0,0.0,0.0
+uccsd_tied_plain,"tied amplitudes, no parity string",0.0,0.1,2.0000000000000004,0.0,0.009966711079379185
+uccsd_tied_plain,"tied amplitudes, no parity string",0.0,0.225,1.9999999999999998,0.0,0.04977644882366154
+uccsd_tied_plain,"tied amplitudes, no parity string",0.0,0.4,2.0,0.0,0.15164664532641728
+uccsd_tied_plain,"tied amplitudes, no parity string",0.0,0.7,2.0,0.0,0.41501642854987947
+uccsd_tied_plain,"tied amplitudes, no parity string",0.1,0.0,2.0,0.0,0.0
+uccsd_tied_plain,"tied amplitudes, no parity string",0.1,0.1,2.0000000000000004,0.0,0.010961721899165408
+uccsd_tied_plain,"tied amplitudes, no parity string",0.1,0.225,1.9999999999999998,0.0,0.054745801778273664
+uccsd_tied_plain,"tied amplitudes, no parity string",0.1,0.4,2.0000000000000004,0.0,0.16678604805238328
+uccsd_tied_plain,"tied amplitudes, no parity string",0.1,0.7,2.0,0.0,0.45644893657657815
+uccsd_tied_plain,"tied amplitudes, no parity string",0.225,0.0,2.0,0.0,0.0
+uccsd_tied_plain,"tied amplitudes, no parity string",0.225,0.1,2.0000000000000004,0.0,0.012190347730717636
+uccsd_tied_plain,"tied amplitudes, no parity string",0.225,0.225,2.0,0.0,0.06088189124054566
+uccsd_tied_plain,"tied amplitudes, no parity string",0.225,0.4,1.9999999999999991,0.0,0.18547997669467728
+uccsd_tied_plain,"tied amplitudes, no parity string",0.225,0.7,1.9999999999999996,0.0,0.5076092341485524
+uccsd_tied_plain,"tied amplitudes, no parity string",0.4,0.0,2.0,0.0,0.0
+uccsd_tied_plain,"tied amplitudes, no parity string",0.4,0.1,2.0000000000000004,0.0,0.013847931186180287
+uccsd_tied_plain,"tied amplitudes, no parity string",0.4,0.225,2.0,0.0,0.06916031101058319
+uccsd_tied_plain,"tied amplitudes, no parity string",0.4,0.4,2.0,0.0,0.2107006305660985
+uccsd_tied_plain,"tied amplitudes, no parity string",0.4,0.7,2.0,0.0,0.5766314381866301
+uccsd_tied_plain,"tied amplitudes, no parity string",0.7,0.0,2.0,0.0,0.0
+uccsd_tied_plain,"tied amplitudes, no parity string",0.7,0.1,2.0,0.0,0.016387442640303118
+uccsd_tied_plain,"tied amplitudes, no parity string",0.7,0.225,1.9999999999999996,0.0,0.08184331756374605
+uccsd_tied_plain,"tied amplitudes, no parity string",0.7,0.4,2.0,0.0,0.24934009645595626
+uccsd_tied_plain,"tied amplitudes, no parity string",0.7,0.7,1.9999999999999996,0.0,0.6823773523159292
+uccsd_tied,"tied amplitudes, parity string",0.0,0.0,2.0,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.0,0.1,2.000000000000001,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.0,0.225,1.9999999999999998,0.0,1.5407439555097887e-33
+uccsd_tied,"tied amplitudes, parity string",0.0,0.4,2.0000000000000004,0.0,6.162975822039155e-33
+uccsd_tied,"tied amplitudes, parity string",0.0,0.7,1.9999999999999978,0.0,3.0814879110195774e-32
+uccsd_tied,"tied amplitudes, parity string",0.1,0.0,1.9999999999999998,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.1,0.1,1.9999999999999998,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.1,0.225,2.0000000000000004,0.0,1.5407439555097887e-33
+uccsd_tied,"tied amplitudes, parity string",0.1,0.4,2.0,0.0,7.703719777548943e-34
+uccsd_tied,"tied amplitudes, parity string",0.1,0.7,1.9999999999999987,0.0,3.0814879110195774e-33
+uccsd_tied,"tied amplitudes, parity string",0.225,0.0,2.0,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.225,0.1,1.9999999999999998,0.0,4.81482486096809e-35
+uccsd_tied,"tied amplitudes, parity string",0.225,0.225,1.9999999999999996,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.225,0.4,2.000000000000001,0.0,7.703719777548943e-34
+uccsd_tied,"tied amplitudes, parity string",0.225,0.7,1.999999999999999,0.0,3.0814879110195774e-33
+uccsd_tied,"tied amplitudes, parity string",0.4,0.0,2.0,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.4,0.1,2.0,0.0,5.7777898331617076e-34
+uccsd_tied,"tied amplitudes, parity string",0.4,0.225,2.0000000000000004,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.4,0.4,2.0000000000000004,0.0,7.703719777548943e-34
+uccsd_tied,"tied amplitudes, parity string",0.4,0.7,1.9999999999999987,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.7,0.0,1.9999999999999991,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.7,0.1,2.0,0.0,1.925929944387236e-34
+uccsd_tied,"tied amplitudes, parity string",0.7,0.225,2.0,0.0,0.0
+uccsd_tied,"tied amplitudes, parity string",0.7,0.4,2.0000000000000004,0.0,6.162975822039155e-33
+uccsd_tied,"tied amplitudes, parity string",0.7,0.7,1.9999999999999982,0.0,3.0814879110195774e-33

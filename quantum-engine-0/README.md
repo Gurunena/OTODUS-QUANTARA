@@ -97,7 +97,7 @@ Empty directories carry a `.gitkeep` so the structure is tracked.
 | QEXP-0001 | H2 electronic structure and reference energy validation | Completed |
 | QEXP-0002 | Fermion-to-qubit mapping and tapering invariance | Completed |
 | QEXP-0003 | Statevector VQE for H2 vs the frozen reference | Completed — check 1 failed and is reported |
-| QEXP-0004 | Shot-noise VQE | Planned |
+| QEXP-0004 | Finite-shot VQE for H2: noise vs cost | Completed — check 4 failed and is reported |
 | QEXP-0005 | H2 dissociation curve | Planned |
 | QEXP-0006 | LiH feasibility and active-space study | Planned, gated on 0001-0005 |
 | QEXP-0007 | Consolidated benchmark report | Planned |
@@ -137,6 +137,35 @@ The script exits non-zero because check 1 fails. That is the recorded result,
 not a broken run: the hardware-efficient ansatz leaves the 2-electron singlet
 sector in 29 of 60 runs, exactly the failure mode rule 3 above exists to
 catch. See `experiments/QEXP-0003-statevector-vqe/QEXP-0003_REPORT.md`.
+
+### Running QEXP-0004
+
+QEXP-0004 loads the frozen reference from QEXP-0001 and the converged
+parameters from QEXP-0003, and refuses to run without either. The sweep is
+330 shot-based VQE runs plus 600 repeated energy estimates and takes about
+**6 hours** — the cost is per-tape execution overhead, five tapes per energy
+evaluation, not the sampling itself.
+
+```
+.venv\Scripts\python.exe quantum-engine-0/experiments/QEXP-0004-finite-shot-vqe/scripts/run_qexp0004.py
+.venv\Scripts\python.exe quantum-engine-0/tests/test_qexp0004.py
+```
+
+It also exits non-zero, because check 4 fails: the original 3-parameter
+`uccsd_style` ansatz leaves the singlet sector in 142 of 160 runs. The
+singlet-adapted `uccsd_tied` variant built in this experiment is in the
+sector in 160 of 160, so the failure is confined to the arm the brief asked
+to keep for comparison. See
+`experiments/QEXP-0004-finite-shot-vqe/QEXP-0004_REPORT.md`.
+
+Pass `--report-only` to rebuild the report and plot from
+`results/vqe_results.json` without rerunning the sweep. Everything derived is
+recomputed from the saved runs; the runs themselves are never resampled, so a
+prose or table correction cannot move a number.
+
+**QEXP-0004 is a noiseless-hardware shot-noise simulation.** Sampling error is
+the only error source; there is no decoherence, gate-error or readout-error
+model, and no quantum-advantage claim.
 
 ## Known gaps
 
