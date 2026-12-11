@@ -98,7 +98,7 @@ Empty directories carry a `.gitkeep` so the structure is tracked.
 | QEXP-0002 | Fermion-to-qubit mapping and tapering invariance | Completed |
 | QEXP-0003 | Statevector VQE for H2 vs the frozen reference | Completed — check 1 failed and is reported |
 | QEXP-0004 | Finite-shot VQE for H2: noise vs cost | Completed — check 4 failed and is reported |
-| QEXP-0005 | H2 dissociation curve | Planned |
+| QEXP-0005 | Noisy VQE for H2: how hardware noise changes the cost curve | Completed |
 | QEXP-0006 | LiH feasibility and active-space study | Planned, gated on 0001-0005 |
 | QEXP-0007 | Consolidated benchmark report | Planned |
 
@@ -169,6 +169,58 @@ prose or table correction cannot move a number.
 **QEXP-0004 is a noiseless-hardware shot-noise simulation.** Sampling error is
 the only error source; there is no decoherence, gate-error or readout-error
 model, and no quantum-advantage claim.
+
+### Running QEXP-0005
+
+QEXP-0005 loads the frozen reference from QEXP-0001 and refuses to run
+without it. It reuses the tied-amplitude UCCSD ansatz, the Pauli grouping,
+SPSA, Adam-with-parameter-shift and the run driver from QEXP-0003/0004
+unchanged, swapping in a noisy estimator through the driver's
+`estimator_factory` hook.
+
+```
+.venv\Scripts\python.exe quantum-engine-0/experiments/QEXP-0005-noisy-vqe/scripts/run_qexp0005.py
+.venv\Scripts\python.exe quantum-engine-0/tests/test_qexp0005.py
+```
+
+`--quick` runs a reduced grid for smoke-testing the pipeline only, and
+`--report-only` rebuilds the report and plot from saved artifacts.
+
+**QEXP-0005 uses a SIMULATED, synthetic noise model with illustrative error
+rates. It is not a calibrated model of any real device**, and no
+quantum-advantage or hardware-performance claim is made. Depolarising gate
+noise, symmetric readout bit-flip error and optional amplitude damping are
+modelled; crosstalk, leakage, coherent error, drift and connectivity limits
+are not.
+
+Predictions were fixed in advance in
+`experiments/QEXP-0005-noisy-vqe/PREREGISTRATION.md`, committed with the
+results. The headline finding is that noise does not make chemical accuracy
+more expensive, it makes it unreachable: the bias is systematic, so no shot
+budget removes it. Across the grid, 0 of 240 noisy runs ever *reported* an
+energy within 1.6e-3 Ha of E0, at any point in their optimisation.
+
+The optimiser nevertheless still finds good *parameters* over most of the
+grid, because a depolarising channel acts on the energy as an affine map with
+the same minimiser. That holds up to a ceiling: the same map shrinks the
+energy *contrast* by `(1 - e)`, which costs gradient resolution at a fixed
+shot budget, and at `p2 = 1e-2` it breaks down. Readout error is different in
+kind rather than degree. It scales a weight-`k` Pauli string by `(1 - 2r)^k`,
+so it reweights the Hamiltonian's coefficients and genuinely *moves* the
+minimiser. In all 4 matched pairs it damaged the parameters more than a
+depolarising setting carrying more reported bias.
+
+The two failure modes separate on optimiser choice: at the harshest
+depolarising setting Adam keeps 13/20 seeds against SPSA's 4/20, while at the
+harshest readout setting the two are 11/20 and 10/20. Mitigation follows the
+same split - readout inversion is exact in the analytic limit, ZNE by gate
+folding is only partial, and neither crosses over.
+
+Two caveats are recorded in the report rather than buried: the sweep took
+5.82 h against a pre-registered 0.65 h estimate, almost entirely because one
+cell of fourteen stalled under machine memory pressure; and the optional
+1,000-shot second arm was gated off by that budget, so the shot-count
+dependence under noise is untested.
 
 ## Known gaps
 

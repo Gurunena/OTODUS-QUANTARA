@@ -88,12 +88,28 @@ def run_shot_vqe(
     iterations: int,
     electrons: int = 2,
     stepsize: float = 0.1,
+    estimator_factory=None,
+    monitor_every: int = 0,
 ) -> dict:
     """Execute one finite-shot VQE configuration and return a full record.
 
     `shots_per_evaluation=None` runs the identical code path with an exact
     estimator, which is how the noise-free baseline stays comparable with the
     sampled runs instead of being a different program.
+
+    `estimator_factory`, if given, is called as
+    `factory(hamiltonian, apply_ansatz, qubits, shots_per_group, seed)` and
+    must return an object with the same `energy` / `energies` / `evaluations`
+    / `total_shots` interface as `ShotEnergyEstimator`. QEXP-0005 uses it to
+    swap in a noisy density-matrix estimator without forking this driver, so
+    both experiments share one optimisation path, one record schema and one
+    set of sector and variational checks.
+
+    `monitor_every`, if positive, additionally records the *noisy* energy at
+    the current parameters every N iterations. QEXP-0005's cost curve is
+    defined on the energy a run itself reports, which the optimiser's own
+    evaluations never land on, so it has to be measured - and it is charged
+    to the shot budget, because a device would pay for it too.
     """
 
     apply_gate_level, gate_kinds, free_to_gate, label = gate_level_ansatz(
@@ -140,9 +156,14 @@ def run_shot_vqe(
         shots_per_group = int(shots_per_evaluation) // groups
         device = shot_device(qubits, seed=seed)
 
-    estimator = ShotEnergyEstimator(
-        hamiltonian, apply_gate_level, qubits, device, shots_per_group
-    )
+    if estimator_factory is None:
+        estimator = ShotEnergyEstimator(
+            hamiltonian, apply_gate_level, qubits, device, shots_per_group
+        )
+    else:
+        estimator = estimator_factory(
+            hamiltonian, apply_gate_level, qubits, shots_per_group, seed
+        )
 
     start_parameters = np.asarray(
         initial_parameters(init_scheme, free_count, seed), dtype=float
@@ -154,12 +175,26 @@ def run_shot_vqe(
 
         energy = exact_energy(parameters)
 
+        iteration = len(trace)
+
+        noisy_here = None
+
+        if monitor_every and iteration % monitor_every == 0:
+            noisy_here = float(estimator.energy(
+                free_to_gate @ np.asarray(parameters, dtype=float)
+            ))
+
         trace.append({
-            "iteration": len(trace),
+            "iteration": iteration,
             "cumulative_shots": estimator.total_shots,
             "exact_energy": energy,
             "exact_absolute_error": abs(energy - reference_energy),
             "gradient_norm": gradient_norm,
+            "noisy_energy": noisy_here,
+            "noisy_absolute_error": (
+                None if noisy_here is None
+                else abs(noisy_here - reference_energy)
+            ),
         })
 
     record(-1, start_parameters, float("nan"))
@@ -235,6 +270,18 @@ def run_shot_vqe(
             crossing_iteration = entry["iteration"]
             break
 
+    # The same crossing judged by the energy the run itself reported, which
+    # is the only one a device could use. Needs monitor_every > 0.
+    noisy_crossing_shots = None
+    noisy_crossing_iteration = None
+
+    for entry in trace:
+        error = entry.get("noisy_absolute_error")
+        if error is not None and error < CHEMICAL_ACCURACY:
+            noisy_crossing_shots = entry["cumulative_shots"]
+            noisy_crossing_iteration = entry["iteration"]
+            break
+
     return {
         "ansatz": ansatz_name,
         "ansatz_label": label,
@@ -274,6 +321,9 @@ def run_shot_vqe(
         "margin_above_reference": variational["margin_above_reference"],
         "crossing_shots": crossing_shots,
         "crossing_iteration": crossing_iteration,
+        "noisy_crossing_shots": noisy_crossing_shots,
+        "noisy_crossing_iteration": noisy_crossing_iteration,
+        "monitor_every": monitor_every,
         "predicted_standard_error": predicted_error,
         "particle_number": sector["particle_number"],
         "particle_number_error": sector["particle_number_error"],
