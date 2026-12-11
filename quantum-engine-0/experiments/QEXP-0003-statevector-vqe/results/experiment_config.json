@@ -1,0 +1,157 @@
+{
+    "experiment": "QEXP-0003",
+    "title": "Statevector VQE for H2 against the frozen reference",
+    "generated_utc": "2026-12-11T01:10:52.163368+00:00",
+    "engine": "quantum-engine-0",
+    "molecule": "H2",
+    "geometry": {
+        "label": "H2 (d=0.735 angstrom)",
+        "symbols": [
+            "H",
+            "H"
+        ],
+        "coordinates": [
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.0,
+                0.0,
+                0.735
+            ]
+        ],
+        "unit": "angstrom",
+        "charge": 0,
+        "multiplicity": 1,
+        "n_atoms": 2,
+        "n_electrons": 2,
+        "bond_length": 0.735,
+        "angstrom_to_bohr": 1.8897261254578281
+    },
+    "basis": "sto-3g",
+    "method": "dhf",
+    "mapping": "jordan_wigner",
+    "qubits": 4,
+    "electrons": 2,
+    "hf_state": [
+        1,
+        1,
+        0,
+        0
+    ],
+    "device": "lightning.qubit",
+    "shots": null,
+    "exact_statevector": true,
+    "shot_noise": false,
+    "quantum_hardware_used": false,
+    "quantum_advantage_claimed": false,
+    "cross_validated_with_pyscf": false,
+    "ansatze": [
+        {
+            "experiment": "A",
+            "name": "uccsd_style",
+            "depth": 1
+        },
+        {
+            "experiment": "B",
+            "name": "hardware_efficient",
+            "depth": 1
+        },
+        {
+            "experiment": "B",
+            "name": "hardware_efficient",
+            "depth": 2
+        },
+        {
+            "experiment": "B",
+            "name": "hardware_efficient",
+            "depth": 3
+        }
+    ],
+    "optimizers": {
+        "adam": {
+            "stepsize": 0.1
+        },
+        "l-bfgs-b": {
+            "tol": 1e-08,
+            "jac": "qml.grad"
+        }
+    },
+    "initialisations": [
+        {
+            "scheme": "zero",
+            "seed": 0
+        },
+        {
+            "scheme": "small_random",
+            "seed": 42
+        },
+        {
+            "scheme": "small_random",
+            "seed": 7
+        },
+        {
+            "scheme": "small_random",
+            "seed": 21
+        },
+        {
+            "scheme": "small_random",
+            "seed": 123
+        },
+        {
+            "scheme": "small_random",
+            "seed": 2024
+        },
+        {
+            "scheme": "uniform_random",
+            "seed": 42
+        },
+        {
+            "scheme": "uniform_random",
+            "seed": 7
+        },
+        {
+            "scheme": "uniform_random",
+            "seed": 21
+        },
+        {
+            "scheme": "uniform_random",
+            "seed": 2024
+        }
+    ],
+    "tolerances": {
+        "optimizer_energy_change": 1e-08,
+        "chemical_accuracy": 0.0016,
+        "variational": 1e-09,
+        "sector": 1e-06,
+        "gradient_agreement": 1e-06,
+        "exact_threshold": 1e-08
+    },
+    "max_iterations": 2000,
+    "corruption_delta": 0.001,
+    "determinism_repeats": 3,
+    "frozen_reference_source": "quantum-engine-0/experiments/QEXP-0001-h2-reference/results/reference_energies.json",
+    "frozen_reference_recomputed": false,
+    "test_set_used": false,
+    "environment": {
+        "python": "3.12.10",
+        "python_implementation": "CPython",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "executable": "C:\\OTODUS-QUANTARA\\.venv\\Scripts\\python.exe",
+        "pennylane": "0.45.1",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1"
+    },
+    "resources": {
+        "wall_seconds": 65.46560100000352,
+        "process_rss_peak_sampled_mb": 164.7265625,
+        "process_rss_end_mb": 44.44921875,
+        "system_memory": {
+            "total_gb": 7.711223602294922,
+            "available_gb": 0.8343887329101562,
+            "percent_used": 89.2
+        }
+    }
+}

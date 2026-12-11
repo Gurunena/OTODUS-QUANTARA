@@ -96,7 +96,7 @@ Empty directories carry a `.gitkeep` so the structure is tracked.
 |---|---|---|
 | QEXP-0001 | H2 electronic structure and reference energy validation | Completed |
 | QEXP-0002 | Fermion-to-qubit mapping and tapering invariance | Completed |
-| QEXP-0003 | Statevector VQE | Planned |
+| QEXP-0003 | Statevector VQE for H2 vs the frozen reference | Completed — check 1 failed and is reported |
 | QEXP-0004 | Shot-noise VQE | Planned |
 | QEXP-0005 | H2 dissociation curve | Planned |
 | QEXP-0006 | LiH feasibility and active-space study | Planned, gated on 0001-0005 |
@@ -122,6 +122,21 @@ missing, so run QEXP-0001 first.
 .venv\Scripts\python.exe quantum-engine-0/experiments/QEXP-0002-mapping-invariance/scripts/run_qexp0002.py
 .venv\Scripts\python.exe quantum-engine-0/tests/test_qexp0002.py
 ```
+
+### Running QEXP-0003
+
+QEXP-0003 also loads the frozen reference from QEXP-0001 and refuses to run
+without it. The sweep is 80 VQE runs and takes about 70 s.
+
+```
+.venv\Scripts\python.exe quantum-engine-0/experiments/QEXP-0003-statevector-vqe/scripts/run_qexp0003.py
+.venv\Scripts\python.exe quantum-engine-0/tests/test_qexp0003.py
+```
+
+The script exits non-zero because check 1 fails. That is the recorded result,
+not a broken run: the hardware-efficient ansatz leaves the 2-electron singlet
+sector in 29 of 60 runs, exactly the failure mode rule 3 above exists to
+catch. See `experiments/QEXP-0003-statevector-vqe/QEXP-0003_REPORT.md`.
 
 ## Known gaps
 
