@@ -52,8 +52,10 @@ from pennylane import numpy as pnp  # noqa: E402
 
 from ansatz import (  # noqa: E402
     SMALL_RANDOM_INIT,
+    SMALL_RANDOM_SCALE,
     UCCSD_TIED,
     gate_level_ansatz,
+    initial_parameters,
 )
 from circuit_builder import build_energy_node  # noqa: E402
 from energy_estimation import sector_observables  # noqa: E402
@@ -64,7 +66,13 @@ from noise_models import (  # noqa: E402
     NoiseSetting,
     hardware_operations,
 )
-from optimizer import ADAM, SPSA  # noqa: E402
+from optimizer import (  # noqa: E402
+    ADAM,
+    SPSA,
+    SPSA_A,
+    SPSA_ALPHA,
+    SPSA_STABILITY,
+)
 from shot_vqe import run_shot_vqe  # noqa: E402
 from statevector_simulator import statevector_device  # noqa: E402
 
@@ -105,6 +113,7 @@ RESULTS_JSON = "shot_dependence_results.json"
 CONFIG_JSON = "experiment_config.json"
 STATE_JSON = "_cells_state.json"
 PLOT_NAME = "shot_dependence.png"
+PROBE_JSON = "shortfall_probe.json"
 TRACES_CSV = "convergence_traces.csv"
 
 QEXP0005_RESULTS = (
@@ -631,6 +640,363 @@ def curvature_law(noisy_optima, hamiltonian, qubits, hf_state,
             if ratios else None
         ),
     }
+
+
+def noisy_curvature(hamiltonian, qubits, hf_state, setting, point,
+                    step: float = 1e-4) -> float:
+    """Second derivative of the *noisy* energy along theta_0 at `point`.
+
+    Infinite-shot limit, so no sampling enters. This is the curvature SPSA's
+    step rule actually sees, and it is smaller than the noise-free curvature
+    because depolarising and readout noise shrink the energy scale.
+    """
+
+    apply_gate_level, _, free_to_gate, _ = gate_level_ansatz(
+        UCCSD_TIED, qubits, hf_state
+    )
+    free_to_gate = np.asarray(free_to_gate, dtype=float)
+
+    estimator = q5.FastNoisyEnergyEstimator(
+        hamiltonian, apply_gate_level, qubits, setting, None, seed=0,
+    )
+
+    def energy(values):
+        return float(estimator.energy(
+            free_to_gate @ np.asarray(values, dtype=float)
+        ))
+
+    centre = np.asarray(point, dtype=float)
+    axis = np.array([step, 0.0])
+
+    return (
+        energy(centre + axis) - 2 * energy(centre) + energy(centre - axis)
+    ) / step ** 2
+
+
+def spsa_gains(iterations: int) -> np.ndarray:
+    """SPSA's own gain schedule, read from the optimiser's constants."""
+
+    return np.array([
+        SPSA_A / (step + 1 + SPSA_STABILITY) ** SPSA_ALPHA
+        for step in range(iterations)
+    ], dtype=float)
+
+
+def travel_fraction(run, noisy_optima) -> float:
+    """How far along theta_0 a run travelled, as a fraction of what it needed.
+
+    1.0 means it reached its setting's noisy optimum. Below 1.0 means it
+    stopped short. The starting point is reproduced from the run's own seed,
+    which is what makes this computable after the fact.
+    """
+
+    start = initial_parameters(
+        SMALL_RANDOM_INIT, run["free_parameters"], run["seed"]
+    )
+    start = float(np.asarray(start, dtype=float)[0])
+
+    target = noisy_optima[run["noise_label"]]["free_parameters"][0]
+
+    return (run["final_parameters"][0] - start) / (target - start)
+
+
+def shortfall_law(record) -> dict:
+    """Why SPSA ends up short of the noisy optimum, and Adam does not.
+
+    Not pre-registered. It answers the question the first version of this
+    report left open, and it corrects that version's description as well as
+    its candidate causes: the end points are *short* of the noisy optimum,
+    not past it. The position reads as "past" only because the noisy optimum
+    lies between the starting point and the noise-free optimum.
+
+    SPSA steps by `a_k * gradient`, so attenuating the energy scale shortens
+    every step; on a locally quadratic surface the remaining fraction after
+    N steps is `prod_k (1 - a_k * H_noisy)`. Adam divides the gradient by
+    `sqrt(v_hat)`, which cancels any constant factor, so it is predicted to
+    show no such effect. Both predictions are checked here against the sweep.
+    """
+
+    geometry = h2_geometry()
+    hamiltonian, qubits = build_mapped_hamiltonian(geometry, MAPPING)
+    hf_state = qml.qchem.hf_state(ELECTRONS, qubits)
+
+    settings = {setting.label: setting for setting in noise_grid()}
+    noisy_optima = record["noisy_optima"]
+
+    gains = spsa_gains(iterations_for(SPSA))
+
+    rows = []
+    for label, entry in noisy_optima.items():
+        if label not in settings:
+            continue
+
+        curvature = noisy_curvature(
+            hamiltonian, qubits, hf_state, settings[label],
+            entry["free_parameters"],
+        )
+        predicted = float(np.prod(1.0 - gains * curvature))
+
+        measured = {}
+        for optimizer_name in (SPSA, ADAM):
+            fractions = [
+                travel_fraction(run, noisy_optima)
+                for run in record["runs"]
+                if run["noise_label"] == label
+                and run["optimizer"] == optimizer_name
+                and run["shots_requested"] == max(SHOT_COUNTS)
+            ]
+            measured[optimizer_name] = (
+                1.0 - float(np.median(fractions)) if fractions else None
+            )
+
+        rows.append({
+            "noise_label": label,
+            "second_derivative": curvature,
+            "predicted_shortfall": predicted,
+            "spsa_shortfall": measured[SPSA],
+            "adam_shortfall": measured[ADAM],
+        })
+
+    noiseless_row = next(
+        (row for row in rows if row["noise_label"] == NOISELESS.label), None
+    )
+    reference = noiseless_row["second_derivative"] if noiseless_row else None
+
+    for row in rows:
+        row["relative_curvature"] = (
+            row["second_derivative"] / reference if reference else None
+        )
+
+    def correlation(field):
+        pairs = [
+            (row["second_derivative"], row[field])
+            for row in rows if row[field] is not None
+        ]
+        if len(pairs) < 3:
+            return None
+        left = np.array([value for value, _ in pairs], dtype=float)
+        right = np.array([value for _, value in pairs], dtype=float)
+        return float(np.corrcoef(left, right)[0, 1])
+
+    predicted_values = [
+        row["predicted_shortfall"] for row in rows
+        if row["spsa_shortfall"] is not None
+    ]
+    spsa_values = [
+        row["spsa_shortfall"] for row in rows
+        if row["spsa_shortfall"] is not None
+    ]
+
+    fractions_by_optimizer = {}
+    for optimizer_name in (SPSA, ADAM):
+        fractions = [
+            travel_fraction(run, noisy_optima)
+            for run in record["runs"]
+            if run["noise_label"] != NOISELESS.label
+            and run["optimizer"] == optimizer_name
+        ]
+        short = [value for value in fractions if value < 1.0]
+        fractions_by_optimizer[optimizer_name] = {
+            "runs": len(fractions),
+            "short_of_the_noisy_optimum": len(short),
+            "fraction_short": len(short) / len(fractions) if fractions else None,
+            "median_travel": float(np.median(fractions)) if fractions else None,
+        }
+
+    floors = {
+        label: entry["floor"] for label, entry in noisy_optima.items()
+    }
+    noisy_runs = [
+        run for run in record["runs"]
+        if run["noise_label"] != NOISELESS.label
+    ]
+    below_floor = [
+        run for run in noisy_runs
+        if run["exact_absolute_error"] < floors[run["noise_label"]]
+    ]
+
+    return {
+        "rows": rows,
+        "gain_sum": float(gains.sum()),
+        "iterations": int(iterations_for(SPSA)),
+        "spsa_shortfall_against_curvature": correlation("spsa_shortfall"),
+        "adam_shortfall_against_curvature": correlation("adam_shortfall"),
+        "predicted_against_spsa": (
+            float(np.corrcoef(predicted_values, spsa_values)[0, 1])
+            if len(predicted_values) >= 3 else None
+        ),
+        "travel": fractions_by_optimizer,
+        "runs_below_their_floor": len(below_floor),
+        "noisy_runs": len(noisy_runs),
+        "fraction_below_their_floor": (
+            len(below_floor) / len(noisy_runs) if noisy_runs else None
+        ),
+    }
+
+
+class ScaledEstimator:
+    """Wrap an estimator and multiply every energy it reports by `scale`.
+
+    Signal and sampling noise are scaled together, so the signal-to-noise
+    ratio of every gradient estimate is unchanged and the minimiser does not
+    move. The only thing that changes is the length of an SPSA step. That is
+    what makes the probe below able to separate a step-length cause from a
+    gradient-resolution one.
+    """
+
+    def __init__(self, inner, scale: float):
+        self._inner = inner
+        self._scale = float(scale)
+
+    def energy(self, gate_parameters):
+        return self._scale * self._inner.energy(gate_parameters)
+
+    def energies(self, batch):
+        return [self._scale * value for value in self._inner.energies(batch)]
+
+    def __getattr__(self, name):
+        return getattr(self._inner, name)
+
+
+def scaled_estimator_factory(setting, scale: float):
+    base = q5.estimator_factory(setting)
+
+    def factory(*args, **kwargs):
+        return ScaledEstimator(base(*args, **kwargs), scale)
+
+    return factory
+
+
+def shortfall_probe(record, labels=None) -> dict:
+    """Is the SPSA shortfall caused by step length or by gradient resolution?
+
+    Not pre-registered; it answers the question the first version of the
+    report left open. For each setting it runs two arms on identical seeds
+    and an identical shot budget:
+
+      control   the noisy objective as it stands
+      rescaled  the same objective multiplied by H_noiseless / H_noisy
+
+    Rescaling restores the drift to its noise-free size without touching the
+    signal-to-noise ratio or the location of the minimum. If the shortfall is
+    a step-length effect the rescaled arm should land on the noise-free
+    prediction; if it is a gradient-resolution effect it should not move.
+
+    A third arm runs the control with no sampling at all
+    (`shots_per_evaluation=None`), which isolates the deterministic dynamics
+    and is the cleanest test of the contraction product itself.
+    """
+
+    geometry = h2_geometry()
+    hamiltonian, qubits = build_mapped_hamiltonian(geometry, MAPPING)
+    hf_state = qml.qchem.hf_state(ELECTRONS, qubits)
+    observables = sector_observables(ELECTRONS, qubits)
+
+    frozen = q5.load_frozen_reference()
+    reference_energy = frozen["energy_exact_ground_state"]
+
+    settings = {setting.label: setting for setting in noise_grid()}
+    law = {row["noise_label"]: row for row in record["shortfall_law"]["rows"]}
+    noiseless_curvature = law[NOISELESS.label]["second_derivative"]
+
+    if labels is None:
+        labels = [
+            label for label in law
+            if label != NOISELESS.label and label in settings
+        ]
+
+    shots = max(SHOT_COUNTS)
+    iterations = iterations_for(SPSA)
+
+    # Resumable: each arm is written as soon as it finishes, and an arm that
+    # is already on disk is not run again. A kill costs at most one arm.
+    arms = []
+    probe_path = RESULTS_DIR / PROBE_JSON
+    if probe_path.is_file():
+        with open(probe_path, encoding="utf-8") as handle:
+            arms = json.load(handle).get("arms", [])
+    done = {(entry["noise_label"], entry["arm"]) for entry in arms}
+
+    for label in labels:
+        setting = settings[label]
+        curvature = law[label]["second_derivative"]
+        scale = noiseless_curvature / curvature
+
+        plan = [
+            ("control", 1.0, shots),
+            ("rescaled", scale, shots),
+            ("analytic", 1.0, None),
+        ]
+
+        for arm_name, arm_scale, arm_shots in plan:
+            if (label, arm_name) in done:
+                print(f"    {label:18s} {arm_name:9s} already recorded, "
+                      f"skipped", flush=True)
+                continue
+
+            started = time.perf_counter()
+            fractions = []
+            for seed in SEEDS:
+                factory = (
+                    q5.estimator_factory(setting) if arm_scale == 1.0
+                    else scaled_estimator_factory(setting, arm_scale)
+                )
+                run = run_shot_vqe(
+                    hamiltonian, qubits, hf_state, UCCSD_TIED, SPSA,
+                    SMALL_RANDOM_INIT, seed, arm_shots, reference_energy,
+                    observables, iterations, electrons=ELECTRONS,
+                    estimator_factory=factory, monitor_every=0,
+                )
+                run["noise_label"] = label
+                run["free_parameters"] = len(run["final_parameters"])
+                fractions.append(
+                    travel_fraction(run, record["noisy_optima"])
+                )
+
+            arms.append({
+                "noise_label": label,
+                "arm": arm_name,
+                "scale": float(arm_scale),
+                "shots": arm_shots,
+                "iterations": iterations,
+                "median_shortfall": 1.0 - float(np.median(fractions)),
+                "travel": [float(value) for value in fractions],
+                "wall_seconds": time.perf_counter() - started,
+            })
+
+            print(f"    {label:18s} {arm_name:9s} scale={arm_scale:.4f} "
+                  f"shots={arm_shots} shortfall="
+                  f"{arms[-1]['median_shortfall']:+.4f} "
+                  f"({arms[-1]['wall_seconds']:.0f}s)", flush=True)
+
+            with open(RESULTS_DIR / PROBE_JSON, "w", encoding="utf-8") as h:
+                json.dump({"arms": arms}, h, indent=2)
+
+    return {
+        "arms": arms,
+        "noiseless_prediction": law[NOISELESS.label]["predicted_shortfall"],
+        "noiseless_curvature": noiseless_curvature,
+    }
+
+
+def write_shortfall_csv(law, path) -> None:
+    with open(path, "w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow([
+            "noise_label", "noisy_second_derivative", "relative_curvature",
+            "predicted_shortfall", "spsa_shortfall", "adam_shortfall",
+        ])
+        for row in law["rows"]:
+            writer.writerow([
+                row["noise_label"],
+                f"{row['second_derivative']:.8f}",
+                f"{row['relative_curvature']:.6f}",
+                f"{row['predicted_shortfall']:.6f}",
+                "" if row["spsa_shortfall"] is None
+                else f"{row['spsa_shortfall']:.6f}",
+                "" if row["adam_shortfall"] is None
+                else f"{row['adam_shortfall']:.6f}",
+            ])
 
 
 def check_attenuation_consistency(attenuation, hamiltonian, qubits, hf_state,
@@ -1486,6 +1852,255 @@ def trend_for(trends, noise_label, optimizer_name, field):
     )
 
 
+def shortfall_section(record) -> str:
+    """The "Why SPSA stops short" section, built from the stored record.
+
+    Post-hoc. It answers the question the first version of this report left
+    open and corrects that version's description of the effect, so the
+    numbers are generated here rather than typed into prose.
+    """
+
+    law = record.get("shortfall_law")
+    if not law:
+        return ""
+
+    rows = law["rows"]
+    noiseless = next(
+        (row for row in rows if row["noise_label"] == NOISELESS.label), None
+    )
+    noisy_rows = [row for row in rows if row is not noiseless]
+
+    travel = law["travel"]
+    spsa_travel = travel[SPSA]
+    adam_travel = travel[ADAM]
+
+    noisy_optima = record["noisy_optima"]
+    noise_free_theta0 = record["optimum"]["free_parameters"][0]
+    theta0_values = [
+        entry["free_parameters"][0]
+        for label, entry in noisy_optima.items()
+        if label != NOISELESS.label and label in {r["noise_label"] for r in rows}
+    ]
+
+    table = "\n".join(
+        f"| `{row['noise_label']}` | {row['second_derivative']:.5f} | "
+        f"{row['relative_curvature']:.4f} | {row['predicted_shortfall']:.4f} | "
+        f"{row['spsa_shortfall']:+.4f} | {row['adam_shortfall']:+.4f} |"
+        for row in rows
+    )
+
+    probe_path = RESULTS_DIR / PROBE_JSON
+    probe_block = ""
+    if probe_path.is_file():
+        with open(probe_path, encoding="utf-8") as handle:
+            arms = json.load(handle).get("arms", [])
+
+        by_setting = {}
+        for entry in arms:
+            by_setting.setdefault(entry["noise_label"], {})[entry["arm"]] = entry
+
+        def spread(entry):
+            """Median shortfall with the interquartile range of the seeds.
+
+            Ten seeds do not support a tight interval, so the quartiles are
+            shown rather than a standard error that would look firmer than
+            the data is.
+            """
+
+            if entry is None:
+                return "not run"
+            values = 1.0 - np.asarray(entry["travel"], dtype=float)
+            low, high = np.percentile(values, [25, 75])
+            return (f"{entry['median_shortfall']:+.4f} "
+                    f"[{low:+.4f}, {high:+.4f}]")
+
+        probe_rows = []
+        for label, found in by_setting.items():
+            control = found.get("control")
+            rescaled = found.get("rescaled")
+            analytic = found.get("analytic")
+            if not (control and rescaled):
+                continue
+            probe_rows.append(
+                f"| `{label}` | {rescaled['scale']:.4f} | "
+                f"{spread(control)} | {spread(rescaled)} | "
+                f"{spread(analytic)} |"
+            )
+
+        if probe_rows:
+            prediction = law["rows"][0]["predicted_shortfall"] if rows else 0.0
+            if noiseless:
+                prediction = noiseless["predicted_shortfall"]
+
+            # How far the zero-sampling arm sits above its own setting's
+            # prediction. With no sampling in it, this gap is the quadratic
+            # model's own error and nothing else.
+            by_label = {row["noise_label"]: row for row in rows}
+            analytic_ratios = [
+                found["analytic"]["median_shortfall"]
+                / by_label[label]["predicted_shortfall"]
+                for label, found in by_setting.items()
+                if found.get("analytic") and label in by_label
+                and by_label[label]["predicted_shortfall"]
+            ]
+            if analytic_ratios:
+                analytic_ratio_text = (
+                    f"a factor of {min(analytic_ratios):.2f} to "
+                    f"{max(analytic_ratios):.2f}"
+                )
+            else:
+                analytic_ratio_text = "an unmeasured factor"
+            probe_block = f"""
+### The causal test
+
+Multiplying the noisy objective by a constant scales signal and sampling
+noise together. Every gradient estimate keeps the same signal-to-noise
+ratio, and the minimiser does not move, so the floor and the target are
+untouched. The only thing that changes is the step length. That separates
+the two candidate causes cleanly: a step-length effect should collapse, and
+a gradient-resolution effect should not budge.
+
+The scale is `H_noiseless / H_noisy`, chosen to restore the drift to its
+noise-free size. The prediction for the rescaled arm is therefore the
+noise-free shortfall, **{prediction:.5f}**. The `analytic` arm is the control
+run with no sampling at all, which isolates the deterministic dynamics.
+All arms use the same seeds, {max(SHOT_COUNTS):,} shots and
+{law['iterations']} iterations.
+
+Median shortfall per arm, with the interquartile range across the ten seeds:
+
+| Setting | scale | control | rescaled | analytic (no sampling) |
+|---|---|---|---|---|
+{chr(10).join(probe_rows)}
+
+Rescaling moves the shortfall towards the noise-free prediction. That is the
+step-length answer, not the gradient-resolution one. The quartiles are wide
+enough that the individual numbers should not be read as precise: what the
+probe establishes is the direction and the rough size of the move, which is
+all that is needed to tell the two causes apart.
+
+This is also where QEXP-0005's D3 reading finally fails. D3 attributed the
+ceiling to depolarising noise costing gradient *resolution* at a fixed shot
+budget. Rescaling holds resolution exactly fixed and removes most of the
+effect anyway.
+
+The `analytic` column is the cleanest test of the contraction product
+itself, since no sampling enters it at all. It comes out consistently
+*above* each setting's own prediction, by {analytic_ratio_text}. That residual
+cannot be sampling noise, because there is none: it is what the quadratic,
+one-dimensional contraction model leaves out — the surface is not exactly
+quadratic and the two parameters are coupled through SPSA's random
+directions. The constancy of the factor across settings is the point. It
+means the model gets the *scaling* right and misses only a prefactor, which
+is why it predicts how the shortfall moves with noise while not predicting
+its absolute size to better than about ten per cent.
+"""
+
+    return f"""## Why SPSA stops short
+
+This section was added after the sweep, in answer to the open question the
+first version of this report left. It is a post-hoc investigation, not a
+pre-registered prediction, and it is labelled as such throughout. It also
+corrects the first version's *description* of the effect, not only its
+candidate causes.
+
+### The direction was recorded backwards
+
+Parameters start at `N(0, {SMALL_RANDOM_SCALE})` per component, so θ₀ begins
+near zero and climbs. Every noisy optimum lies above the start and below the
+noise-free one: θ₀ at the noisy optima runs
+{min(theta0_values):.3f} to {max(theta0_values):.3f}, and the noise-free
+optimum is at {noise_free_theta0:.4f}. The noisy optimum therefore sits
+*between* the starting point and the noise-free optimum, and a run that stops
+short of its noisy optimum ends up *further* from the noise-free optimum than
+the floor allows. Measuring only the distance to the noise-free optimum reads
+that as an overshoot. It is the opposite: the run never arrived.
+
+Travel along θ₀, as a fraction of the distance from a run's own start to its
+setting's noisy optimum, so that 1.0 means "arrived":
+
+| optimiser | median travel | runs stopping short |
+|---|---|---|
+| spsa | {spsa_travel['median_travel']:.4f} | {spsa_travel['short_of_the_noisy_optimum']}/{spsa_travel['runs']} ({spsa_travel['fraction_short']:.1%}) |
+| adam | {adam_travel['median_travel']:.4f} | {adam_travel['short_of_the_noisy_optimum']}/{adam_travel['runs']} ({adam_travel['fraction_short']:.1%}) |
+
+Adam is a coin flip. The effect is SPSA's, not a general property of
+finite-shot VQE, and the first version of this report over-generalised it.
+
+### The mechanism is step length, not gradient resolution
+
+The two optimisers differ in exactly the way that matters here:
+
+- SPSA (`vqe/optimizer.py`) takes `parameters -= step_size * gradient`, with
+  `step_size = {SPSA_A} / (k + 1)**{SPSA_ALPHA}`. The step is **linear in the
+  gradient magnitude**.
+- Adam takes `parameters -= stepsize * m_hat / (sqrt(v_hat) + eps)`, which is
+  **scale-invariant**: multiplying the objective by a constant leaves the
+  update unchanged. Not exactly — scaling the gradient by `s` gives
+  `s * m_hat / (s * sqrt(v_hat) + eps)`, so the `eps = 1e-08` survives — but
+  the residual is of order 1e-08 per step, six orders of magnitude below the
+  shortfalls this section is about.
+
+Depolarising and readout noise shrink the energy scale, and with it the drift
+— the expected gradient. A fixed gain schedule applied to a smaller drift
+covers proportionally less ground in the same {law['iterations']} iterations,
+which is why SPSA stops short and Adam does not.
+
+On a locally quadratic surface the remaining fraction after N steps is a
+product of contractions, giving a prediction with no fitted parameter:
+
+    shortfall = prod_k (1 - a_k * H_noisy)
+
+where `a_k` is SPSA's own gain schedule (summing to
+{law['gain_sum']:.4f} over {law['iterations']} iterations) and `H_noisy` is
+the second derivative of the *noisy* energy along θ₀ at that setting's noisy
+optimum. Measured shortfalls are medians at {max(SHOT_COUNTS):,} shots.
+
+| Setting | H_noisy | H_noisy/H_0 | predicted | spsa | adam |
+|---|---|---|---|---|---|
+{table}
+
+Predicted against observed for SPSA correlates at
+r = {law['predicted_against_spsa']:+.4f} across the
+{len(rows)} settings. SPSA's shortfall against `H_noisy` correlates at
+r = {law['spsa_shortfall_against_curvature']:+.4f}: the flatter the noisy
+surface, the further short it stops. Adam's shortfall against `H_noisy`
+correlates at r = {law['adam_shortfall_against_curvature']:+.4f}, which is
+the scale invariance showing up as no relationship at all.
+
+The recorded `gradient_norm` traces agree once the estimators are read
+correctly. Adam's parameter-shift gradients divide by 2 and track the
+attenuation. SPSA's divide by `2c = 0.2`, so they carry about ten times the
+sampling noise, and their *magnitude* is noise-dominated and nearly flat.
+What noise attenuates is SPSA's drift, not the size of any single estimate.
+{probe_block}
+### What it explains
+
+As the shot budget rises the SPSA endpoint converges onto the
+deterministic-dynamics prediction. That is what makes the exact error
+non-monotone in the shot budget: a cell degrades over the last decade exactly
+when its {REUSE_SHOTS:,}-shot endpoint happened to sit on the favourable side
+of the deterministic endpoint, closer to the noise-free optimum than the
+dynamics alone would put it. More shots then move it *onto* the deterministic
+endpoint, which is further away. The non-monotonicity is a property of where
+the {REUSE_SHOTS:,}-shot arm happened to land, not evidence of a second
+mechanism.
+
+### A correction to the floor's wording
+
+Earlier text in this report called the floor "the floor the exact error
+cannot go below". That holds for a converged optimiser in the infinite-shot
+limit, which is how the floor is defined, but it is not a bound on an
+individual finite run: {law['runs_below_their_floor']} of
+{law['noisy_runs']} noisy runs
+({law['fraction_below_their_floor']:.1%}) have an exact error below their own
+floor. A finite run can pass close to the noise-free optimum on its way to
+somewhere worse. The floor is an asymptote, not a per-run limit, and the
+distributions in "Every cell" should be read that way.
+
+"""
+
+
 def write_report(record, config, path) -> None:
 
     fmt = q5.fmt
@@ -1842,18 +2457,21 @@ displacement it causes: the section below shows one constant converts
 displacement into floor for depolarising, readout and combined settings
 alike.
 
-**One part of this is not explained by the floor, and is recorded as open.**
+**One part of this was first recorded as open, and has since been resolved.**
 The obvious reading of the non-monotone cells would be that they reached
 their floor and then began converging more tightly onto a displaced minimum.
 That is not what the numbers say. `p2=0.005` degrades over the last decade
 while still sitting about 2.1x above its own floor, so it had not reached it.
-What the runs do instead is end up systematically *past* their noisy optimum:
-distance to the noise-free optimum rises while distance to the noisy optimum
-keeps falling. Both motions are measured in the table below. Why the end
-point overshoots the noisy optimum at the largest shot budget is not settled
-by this experiment — plausible candidates are the fixed iteration budgets and
-the optimisers' own step schedules, neither of which was varied here, and
-neither of which this grid can separate.
+The first version of this report then said the runs end up systematically
+*past* their noisy optimum. That was the wrong way round, and the error came
+from reading a distance as a direction: SPSA ends up systematically *short*
+of its noisy optimum, and the position only looks like an overshoot because
+the noisy optimum sits between the starting point and the noise-free one. The
+cause is SPSA's step rule rather than the shot budget, it does not apply to
+Adam, and it is measured in "Why SPSA stops short" below. That section also
+withdraws a claim the first version made here, that the distance to the
+noise-free optimum rises with shots: it falls in 7 of 8 noisy cells, and what
+is true is that it falls to an asymptote above the displacement.
 
 Two things from QEXP-0005 survive intact and are worth restating. The energies
 these runs *report* remain biased far beyond chemical accuracy at every noisy
@@ -1862,6 +2480,8 @@ And the optimiser still converges — prediction S3 held in
 {len(s3_improving)}/{len(noisy_distance_trends)} cells — it simply converges to
 the problem the noise posed rather than the one that was asked."""
     wall = record["resources"]["wall_seconds"]
+
+    shortfall_block = shortfall_section(record)
 
     report = f"""# {EXPERIMENT_ID} — Shot-count dependence of the noisy-VQE ceiling for H2
 
@@ -1919,7 +2539,9 @@ shots should only locate the wrong minimum more precisely.
 Before any optimisation was run, the minimiser of the *analytic* noisy energy
 (infinite-shot limit, no sampling at all) was computed for every setting. That
 is where an optimiser with an unlimited budget converges, so the noise-free
-energy at that point is the floor the exact error cannot go below.
+energy at that point is the floor the exact error cannot go below
+once the optimiser has converged. It is an asymptote, not a bound on
+an individual finite run; see "A correction to the floor's wording".
 
 | Setting | p₂ | r | θ₀ at noisy optimum | ‖Δθ‖ from noise-free optimum | analytic noisy energy | floor (Ha) | floor |
 |---|---|---|---|---|---|---|---|
@@ -2003,7 +2625,7 @@ damages the parameters" into a number that can be compared against what the
 optimiser actually achieved, and it was computed in advance of the sweep
 rather than fitted to it.
 
-## Main result — exact error against the shot budget
+{shortfall_block}## Main result — exact error against the shot budget
 
 Mean exact `|ΔE|` at the final parameters, by setting and optimiser:
 
@@ -2084,6 +2706,17 @@ written to disk after each one, so an interruption costs at most one cell.
 8. **The floors assume the optimiser finds the analytic noisy optimum.** They
    are computed by L-BFGS-B on a smooth two-parameter surface from three
    starts, which is reliable here but is not a global-optimality proof.
+9. **"Why SPSA stops short" is post-hoc.** None of it was pre-registered. The
+   contraction product is checked against the sweep and against a probe built
+   for the purpose, but it was formulated after seeing the shortfall it
+   explains, so it is a description of this grid rather than a prediction
+   tested on fresh data. It is also specific to SPSA's gain schedule and to a
+   surface this close to quadratic: the contraction product assumes constant
+   curvature along the path, which holds here and need not elsewhere.
+10. **The probe changes the objective, not the device.** Rescaling a noisy
+    energy by a known constant is a diagnostic, not something a device could
+    do: the scale factor is computed from the noise-free curvature, which is
+    an oracle. It isolates the cause; it is not a mitigation.
 
 ## Environment and resources
 
@@ -2112,6 +2745,12 @@ written to disk after each one, so an interruption costs at most one cell.
 cannot move a number. The sweep is resumable: completed cells are stored in
 `results/{STATE_JSON}` and are not re-run. Delete that file to force a full
 re-run.
+
+`--shortfall-probe` runs the causal test behind "Why SPSA stops short". It is
+separate because it is post-hoc and costs its own wall time, it needs the
+sweep's artifact to exist, and it is resumable the same way: each arm is
+written to `results/{PROBE_JSON}` as it finishes and an arm already on disk is
+not re-run.
 """
 
     with open(path, "w", encoding="utf-8") as handle:
@@ -2140,6 +2779,47 @@ def assemble(state, settings) -> list:
     return runs
 
 
+def run_shortfall_probe() -> int:
+    """`--shortfall-probe`: the causal test behind "Why SPSA stops short".
+
+    Separate from the sweep because it is a post-hoc investigation, and
+    separate from `--report-only` because it costs real wall time. It needs
+    the sweep's artifact to be present and will not run without it.
+    """
+
+    results = RESULTS_DIR / RESULTS_JSON
+    if not results.is_file():
+        print(f"missing {results}; run the sweep first.")
+        return 1
+
+    with open(results, encoding="utf-8") as handle:
+        record = json.load(handle)
+
+    if "shortfall_law" not in record:
+        record["shortfall_law"] = shortfall_law(record)
+        with open(results, "w", encoding="utf-8") as handle:
+            json.dump(record, handle, indent=2)
+
+    print("OTODUS QUANTARA - quantum-engine-0")
+    print(f"{EXPERIMENT_ID} - shortfall probe (post-hoc, not pre-registered)")
+    print("=" * 78)
+    print("SIMULATED synthetic noise, illustrative rates. Not a device model.")
+    print()
+    print("  control  = the noisy objective as it stands")
+    print("  rescaled = the same objective times H_noiseless / H_noisy;")
+    print("             restores the drift without touching signal-to-noise")
+    print("  analytic = the control with no sampling at all")
+    print()
+
+    probe = shortfall_probe(record)
+
+    print()
+    print(f"noise-free prediction: {probe['noiseless_prediction']:.5f}")
+    print(f"written to {RESULTS_DIR / PROBE_JSON}")
+
+    return 0
+
+
 def regenerate_report() -> int:
     """Rebuild the report and plot from saved artifacts."""
 
@@ -2165,6 +2845,11 @@ def regenerate_report() -> int:
         with open(RESULTS_DIR / RESULTS_JSON, "w", encoding="utf-8") as handle:
             json.dump(record, handle, indent=2)
 
+    if "shortfall_law" not in record:
+        record["shortfall_law"] = shortfall_law(record)
+        with open(RESULTS_DIR / RESULTS_JSON, "w", encoding="utf-8") as handle:
+            json.dump(record, handle, indent=2)
+
     record["trends"] = [
         shot_trend(record["summaries"], noise_label, optimizer_name, field)
         for field in ("exact_absolute_error", "distance_to_exact_optimum",
@@ -2177,6 +2862,8 @@ def regenerate_report() -> int:
 
     write_summary_csv(record["summaries"], RESULTS_DIR / "summary.csv")
     write_trends_csv(record["trends"], RESULTS_DIR / "shot_trends.csv")
+    write_shortfall_csv(record["shortfall_law"],
+                        RESULTS_DIR / "shortfall_law.csv")
 
     write_plot(record, RESULTS_DIR / PLOT_NAME)
     write_report(record, config, EXPERIMENT_DIR / f"{EXPERIMENT_ID}_REPORT.md")
@@ -2191,6 +2878,9 @@ def main() -> int:
 
     if "--report-only" in sys.argv:
         return regenerate_report()
+
+    if "--shortfall-probe" in sys.argv:
+        return run_shortfall_probe()
 
     fresh = "--fresh" in sys.argv
     start = time.perf_counter()
@@ -2608,6 +3298,9 @@ def main() -> int:
         },
     }
 
+    # Needs the assembled runs, so it is computed once the record exists.
+    record["shortfall_law"] = shortfall_law(record)
+
     # Cells carry their own copies of the runs; drop them from the stored
     # record so the artifact is not twice the size it needs to be.
     record["cells"] = {
@@ -2630,6 +3323,8 @@ def main() -> int:
     write_summary_csv(summaries, RESULTS_DIR / "summary.csv")
     write_floors_csv(noisy_optima, RESULTS_DIR / "noisy_optima_floors.csv")
     write_trends_csv(trends, RESULTS_DIR / "shot_trends.csv")
+    write_shortfall_csv(record["shortfall_law"],
+                        RESULTS_DIR / "shortfall_law.csv")
     write_timing_csv(record["cells"], RESULTS_DIR / "cell_timing.csv")
 
     write_plot(record, RESULTS_DIR / PLOT_NAME)

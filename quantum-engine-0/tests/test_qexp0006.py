@@ -34,7 +34,17 @@ import run_qexp0006 as q6  # noqa: E402
 
 import pennylane as qml  # noqa: E402
 
-from ansatz import UCCSD_TIED, gate_level_ansatz  # noqa: E402
+from ansatz import (  # noqa: E402
+    SMALL_RANDOM_INIT,
+    UCCSD_TIED,
+    gate_level_ansatz,
+    gate_shift_rule,
+    initial_parameters,
+)
+from optimizer import (  # noqa: E402
+    run_adam_parameter_shift,
+    run_spsa,
+)
 from molecular_geometry import h2_geometry  # noqa: E402
 from molecular_hamiltonian import build_mapped_hamiltonian  # noqa: E402
 from noise_models import NOISELESS, NoiseSetting  # noqa: E402
@@ -623,6 +633,432 @@ def test_artifact_every_run_is_recorded():
     # Distributions, not best-of-N: every cell keeps all its seeds.
     for entry in record["summaries"]:
         assert entry["runs"] > 1, entry["noise_label"]
+
+
+# ---------------------------------------------------------------------------
+# Why SPSA stops short of the noisy optimum
+#
+# Added after the sweep, in answer to the open question the first version of
+# the report left. That version also described the effect backwards - it
+# called the end points "past" the noisy optimum when SPSA in fact stops
+# short of it - so the direction is pinned down here rather than left to
+# prose that could drift back.
+# ---------------------------------------------------------------------------
+
+
+def _results():
+    """The sweep artifact, or None when it has not been produced yet."""
+
+    path = EXPERIMENT_DIR / "results" / q6.RESULTS_JSON
+
+    if not path.is_file():
+        return None
+
+    record = json.loads(path.read_text(encoding="utf-8"))
+
+    if "shortfall_law" not in record:
+        record["shortfall_law"] = q6.shortfall_law(record)
+
+    return record
+
+
+def test_initial_parameters_start_below_the_noisy_optimum():
+    """Why stopping short can be mistaken for overshooting.
+
+    theta_0 starts near zero and climbs. Every noisy optimum lies above the
+    start and below the noise-free optimum, so a run that stops short of its
+    noisy optimum ends up *further* from the noise-free optimum than the
+    floor allows. Measuring only the distance to the noise-free optimum
+    therefore reads a shortfall as an overshoot.
+    """
+
+    record = _results()
+    if record is None:
+        return
+
+    noise_free = record["optimum"]["free_parameters"][0]
+    starts = [
+        float(np.asarray(
+            initial_parameters(SMALL_RANDOM_INIT, 2, seed), dtype=float
+        )[0])
+        for seed in record["seeds"]
+    ]
+
+    for label, entry in record["noisy_optima"].items():
+        if label == NOISELESS.label:
+            continue
+
+        noisy = entry["free_parameters"][0]
+
+        assert noisy < noise_free, (
+            f"{label}: noisy optimum {noisy} is not below the noise-free "
+            f"optimum {noise_free}; the geometry the section relies on has "
+            f"changed"
+        )
+
+        below = sum(1 for value in starts if value < noisy)
+        assert below >= 9, (
+            f"{label}: only {below}/{len(starts)} seeds start below the "
+            f"noisy optimum, so 'stopping short' is not well defined here"
+        )
+
+
+def test_spsa_stops_short_of_the_noisy_optimum_in_every_cell():
+    """The effect, stated in the direction the data actually supports."""
+
+    record = _results()
+    if record is None:
+        return
+
+    # The auxiliary readout point exists only to give S4 a comparison and is
+    # never optimised, so it has no runs to measure travel on.
+    optimised = {setting.label for setting in q6.noise_grid()}
+
+    for label in record["noisy_optima"]:
+        if label == NOISELESS.label or label not in optimised:
+            continue
+
+        for shots in q6.SHOT_COUNTS:
+            fractions = [
+                q6.travel_fraction(run, record["noisy_optima"])
+                for run in record["runs"]
+                if run["noise_label"] == label
+                and run["optimizer"] == "spsa"
+                and run["shots_requested"] == shots
+            ]
+            assert fractions, f"no spsa runs for {label} at {shots} shots"
+
+            median = float(np.median(fractions))
+            assert median < 1.0, (
+                f"{label} / spsa / {shots}: median travel fraction {median} "
+                f"is not short of the noisy optimum"
+            )
+
+
+def test_adam_shows_no_systematic_shortfall():
+    """Scale invariance, measured in the sweep rather than asserted.
+
+    Adam divides the gradient by sqrt(v_hat), so attenuating the energy scale
+    leaves its update unchanged. Its end points should scatter either side of
+    the noisy optimum instead of falling short of it.
+    """
+
+    record = _results()
+    if record is None:
+        return
+
+    travel = record["shortfall_law"]["travel"]
+
+    spsa_short = travel["spsa"]["fraction_short"]
+    adam_short = travel["adam"]["fraction_short"]
+
+    assert spsa_short > 0.75, (
+        f"spsa falls short in only {spsa_short:.1%} of runs; the finding the "
+        f"section rests on has changed"
+    )
+    assert 0.35 < adam_short < 0.65, (
+        f"adam falls short in {adam_short:.1%} of runs, which is not the "
+        f"coin flip scale invariance predicts"
+    )
+    assert spsa_short - adam_short > 0.25, (
+        "spsa and adam no longer differ in the way their step rules predict"
+    )
+
+
+def test_shortfall_is_monotone_in_the_noisy_curvature():
+    """The flatter the noisy surface, the further short SPSA stops.
+
+    Checked as a rank relationship, which is what ten seeds per cell can
+    support. The underlying prediction, prod_k (1 - a_k * H_noisy), has no
+    fitted parameter.
+    """
+
+    record = _results()
+    if record is None:
+        return
+
+    pairs = sorted(
+        (row["second_derivative"], row["spsa_shortfall"])
+        for row in record["shortfall_law"]["rows"]
+        if row["spsa_shortfall"] is not None
+    )
+
+    shortfalls = [shortfall for _, shortfall in pairs]
+
+    assert shortfalls == sorted(shortfalls, reverse=True), (
+        f"shortfall is not monotone in the noisy curvature: {pairs}"
+    )
+
+    law = record["shortfall_law"]
+    assert law["spsa_shortfall_against_curvature"] < -0.9, law
+    assert law["predicted_against_spsa"] > 0.9, law
+
+    # Adam is the control: scale invariance means no relationship at all.
+    assert abs(law["adam_shortfall_against_curvature"]) < 0.5, law
+
+
+def test_noisy_curvature_is_below_the_noise_free_curvature():
+    """Noise flattens the surface SPSA's step rule sees.
+
+    This is the quantity that makes a fixed gain schedule cover less ground,
+    so it is measured rather than taken on trust.
+    """
+
+    record = _results()
+    if record is None:
+        return
+
+    rows = {
+        row["noise_label"]: row
+        for row in record["shortfall_law"]["rows"]
+    }
+
+    noiseless = rows[NOISELESS.label]["second_derivative"]
+
+    # The noise-free curvature must agree with the one the floor relation
+    # already uses, or the two sections are describing different surfaces.
+    assert abs(
+        noiseless - 2.0 * record["curvature_law"]["half_second_derivative"]
+    ) < 1e-6, (noiseless, record["curvature_law"])
+
+    for label, row in rows.items():
+        if label == NOISELESS.label:
+            continue
+        assert row["second_derivative"] < noiseless, (
+            f"{label}: noisy curvature {row['second_derivative']} is not "
+            f"below the noise-free {noiseless}"
+        )
+
+
+def test_spsa_step_is_linear_in_the_objective_scale():
+    """The mechanism, at the level of the update rule.
+
+    Multiplying the objective by a constant multiplies SPSA's gradient
+    estimate, and so its step, by that constant. On a quadratic the remaining
+    distance after N steps is prod_k (1 - a_k * curvature), so scaling the
+    objective is interchangeable with scaling the curvature. That is what
+    makes an attenuated energy surface cost travel.
+    """
+
+    curvature = 0.8
+    target = np.array([1.0, 0.0])
+    start = np.array([0.0, 0.0])
+
+    class Quadratic:
+        """The smallest estimator run_spsa accepts: exact, no sampling."""
+
+        def __init__(self, scale):
+            self.scale = scale
+            self.total_shots = 0
+            self.evaluations = 0
+
+        def energy(self, gate_parameters):
+            offset = np.asarray(gate_parameters, dtype=float) - target
+            return self.scale * 0.5 * curvature * float(offset @ offset)
+
+        def energies(self, batch):
+            return [self.energy(point) for point in batch]
+
+    gains = q6.spsa_gains(300)
+
+    for scale in (1.0, 2.0):
+        outcome = run_spsa(Quadratic(scale), start, np.eye(2), 300, seed=11)
+
+        shortfall = abs(
+            float(outcome["parameters"][0]) - target[0]
+        ) / abs(start[0] - target[0])
+
+        predicted = float(np.prod(1.0 - gains * scale * curvature))
+
+        assert abs(shortfall - predicted) < 0.3 * predicted, (
+            f"scale {scale}: shortfall {shortfall} is not the contraction "
+            f"product {predicted}; the step is not linear in the objective "
+            f"scale as the report claims"
+        )
+
+
+def test_adam_update_is_invariant_to_the_objective_scale():
+    """The other half of the mechanism.
+
+    Adam divides the gradient by sqrt(v_hat), so a constant factor very
+    nearly cancels, which is why attenuation costs Adam no travel and costs
+    SPSA travel.
+
+    The cancellation is not exact: the update is
+    `m_hat / (sqrt(v_hat) + eps)`, and scaling the gradient by s gives
+    `s * m_hat / (s * sqrt(v_hat) + eps)`. The `eps = 1e-08` survives, so a
+    7x scaling leaves a residual of order 1e-08 per step. That is six orders
+    of magnitude below the shortfalls this section is about, but it is a real
+    difference and the tolerance says so rather than claiming exact
+    invariance.
+    """
+
+    class Scaled:
+        def __init__(self, scale):
+            self.scale = scale
+            self.total_shots = 0
+            self.evaluations = 0
+
+        def energy(self, gate_parameters):
+            values = np.asarray(gate_parameters, dtype=float)
+            return self.scale * float(np.sum(np.cos(values)))
+
+        def energies(self, batch):
+            return [self.energy(point) for point in batch]
+
+    rules = [gate_shift_rule(kind) for kind in _GATE_KINDS]
+    start = np.array([0.05, -0.02])
+
+    plain = run_adam_parameter_shift(
+        Scaled(1.0), start, FREE_TO_GATE, rules, 25
+    )
+    scaled = run_adam_parameter_shift(
+        Scaled(7.0), start, FREE_TO_GATE, rules, 25
+    )
+
+    difference = float(np.max(np.abs(
+        np.asarray(plain["parameters"], dtype=float)
+        - np.asarray(scaled["parameters"], dtype=float)
+    )))
+
+    assert difference < 1e-6, (
+        f"adam moved differently when the objective was scaled 7x (max "
+        f"difference {difference}); that is far larger than the epsilon in "
+        f"its denominator can explain, so the scale invariance behind the "
+        f"spsa/adam split does not hold"
+    )
+
+    # And the residual must stay negligible against the effect being
+    # explained: the smallest shortfall in the grid is about 0.02.
+    assert difference < 1e-3 * 0.02, difference
+
+
+def test_scaled_estimator_preserves_signal_to_noise():
+    """Why the causal test separates step length from gradient resolution.
+
+    Scaling multiplies signal and sampling noise by the same factor, so the
+    ratio is untouched. If scaling changed the ratio, the probe would not
+    distinguish the two causes at all.
+    """
+
+    setting = NoiseSetting(label="probe", p2=1e-2, p1=1e-3)
+
+    estimator = q6.q5.FastNoisyEnergyEstimator(
+        HAMILTONIAN, APPLY_ANSATZ, QUBITS, setting, 2_000, seed=5,
+    )
+    scaled = q6.ScaledEstimator(
+        q6.q5.FastNoisyEnergyEstimator(
+            HAMILTONIAN, APPLY_ANSATZ, QUBITS, setting, 2_000, seed=5,
+        ),
+        3.0,
+    )
+
+    point = FREE_TO_GATE @ np.array(OPTIMUM["free_parameters"], dtype=float)
+
+    plain_values = [estimator.energy(point) for _ in range(40)]
+    scaled_values = [scaled.energy(point) for _ in range(40)]
+
+    plain_ratio = float(np.std(plain_values) / abs(np.mean(plain_values)))
+    scaled_ratio = float(np.std(scaled_values) / abs(np.mean(scaled_values)))
+
+    assert abs(plain_ratio - scaled_ratio) < 1e-9, (
+        f"scaling changed the noise-to-signal ratio from {plain_ratio} to "
+        f"{scaled_ratio}; the probe would not isolate step length"
+    )
+
+
+def test_probe_arms_agree_with_the_prediction_when_present():
+    """The causal test, if it has been run.
+
+    Rescaling restores the drift without touching signal-to-noise, so the
+    rescaled arm should land near the noise-free prediction while the control
+    stays well above it.
+    """
+
+    path = EXPERIMENT_DIR / "results" / q6.PROBE_JSON
+
+    if not path.is_file():
+        return
+
+    record = _results()
+    if record is None:
+        return
+
+    arms = json.loads(path.read_text(encoding="utf-8"))["arms"]
+
+    rows = {
+        row["noise_label"]: row
+        for row in record["shortfall_law"]["rows"]
+    }
+    prediction = rows[NOISELESS.label]["predicted_shortfall"]
+
+    by_setting = {}
+    for entry in arms:
+        by_setting.setdefault(entry["noise_label"], {})[entry["arm"]] = entry
+
+    for label, found in by_setting.items():
+        if "control" not in found or "rescaled" not in found:
+            continue
+
+        control = found["control"]["median_shortfall"]
+        rescaled = found["rescaled"]["median_shortfall"]
+
+        assert rescaled < control, (
+            f"{label}: rescaling did not reduce the shortfall "
+            f"({rescaled} against {control}); the step-length explanation "
+            f"does not hold"
+        )
+        assert abs(rescaled - prediction) < 0.5 * prediction, (
+            f"{label}: rescaled shortfall {rescaled} is not near the "
+            f"noise-free prediction {prediction}"
+        )
+
+
+def test_some_runs_land_below_their_own_floor():
+    """The floor is an asymptote, not a per-run bound.
+
+    Earlier text called it "the floor the exact error cannot go below". A
+    finite run can pass close to the noise-free optimum on its way to
+    somewhere worse, and a quarter of them do, so the wording was corrected.
+    """
+
+    record = _results()
+    if record is None:
+        return
+
+    law = record["shortfall_law"]
+
+    assert law["runs_below_their_floor"] > 0, (
+        "no run is below its floor; if that is now true the correction to "
+        "the floor's wording should be revisited"
+    )
+    assert law["fraction_below_their_floor"] > 0.1, law
+
+
+def test_report_states_the_shortfall_direction_and_its_cause():
+    """The report must not go back to calling the shortfall an overshoot."""
+
+    text = (EXPERIMENT_DIR / "QEXP-0006_REPORT.md").read_text(
+        encoding="utf-8"
+    )
+
+    assert "## Why SPSA stops short" in text, (
+        "the report no longer carries the section explaining the shortfall"
+    )
+
+    for phrase in (
+        "step length",
+        "scale-invariant",
+        "never arrived",
+        "asymptote, not a per-run limit",
+    ):
+        assert phrase in text, f"report no longer states {phrase!r}"
+
+    # The withdrawn claim must stay withdrawn.
+    assert "falls in 7 of 8 noisy cells" in text, (
+        "the report no longer withdraws the claim that the distance to the "
+        "noise-free optimum rises with shots"
+    )
 
 
 def main() -> int:

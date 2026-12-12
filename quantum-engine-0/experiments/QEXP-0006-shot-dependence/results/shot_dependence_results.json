@@ -22681,5 +22681,71 @@
     "second_derivative": 0.8161818554341949,
     "half_second_derivative": 0.40809092771709743,
     "agreement": 7.048904441087078e-05
+  },
+  "shortfall_law": {
+    "rows": [
+      {
+        "noise_label": "noiseless",
+        "second_derivative": 0.8161818332297344,
+        "predicted_shortfall": 0.024526990859411468,
+        "spsa_shortfall": 0.03142251370488536,
+        "adam_shortfall": 0.0361925873181026,
+        "relative_curvature": 1.0
+      },
+      {
+        "noise_label": "p2=0.005",
+        "second_derivative": 0.6535920693551134,
+        "predicted_shortfall": 0.05181820935132607,
+        "spsa_shortfall": 0.06655851130166113,
+        "adam_shortfall": 0.0289528656971465,
+        "relative_curvature": 0.8007922288208342
+      },
+      {
+        "noise_label": "p2=0.01",
+        "second_derivative": 0.5239737199680405,
+        "predicted_shortfall": 0.09374576081231292,
+        "spsa_shortfall": 0.11566367094819019,
+        "adam_shortfall": 0.0025583053884121743,
+        "relative_curvature": 0.6419816009560155
+      },
+      {
+        "noise_label": "r=0.05",
+        "second_derivative": 0.726057480804343,
+        "predicted_shortfall": 0.0371505745508644,
+        "spsa_shortfall": 0.04257309086984584,
+        "adam_shortfall": -0.06918475567865112,
+        "relative_curvature": 0.8895780955222221
+      },
+      {
+        "noise_label": "p2=5e-3, r=2e-2",
+        "second_derivative": 0.624869944676476,
+        "predicted_shortfall": 0.05910820424618537,
+        "spsa_shortfall": 0.07355182362782853,
+        "adam_shortfall": -0.0485405545299451,
+        "relative_curvature": 0.7656013883619376
+      }
+    ],
+    "gain_sum": 4.4747447983679995,
+    "iterations": 300,
+    "spsa_shortfall_against_curvature": -0.9746487577343714,
+    "adam_shortfall_against_curvature": 0.13126268039148303,
+    "predicted_against_spsa": 0.9977854508405194,
+    "travel": {
+      "spsa": {
+        "runs": 120,
+        "short_of_the_noisy_optimum": 99,
+        "fraction_short": 0.825,
+        "median_travel": 0.9258213031938312
+      },
+      "adam": {
+        "runs": 120,
+        "short_of_the_noisy_optimum": 58,
+        "fraction_short": 0.48333333333333334,
+        "median_travel": 1.0047248785650014
+      }
+    },
+    "runs_below_their_floor": 59,
+    "noisy_runs": 240,
+    "fraction_below_their_floor": 0.24583333333333332
   }
 }

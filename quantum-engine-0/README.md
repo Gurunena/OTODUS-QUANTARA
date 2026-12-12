@@ -270,9 +270,34 @@ reported bias, which is why a single shot count could not reveal it.
 Of six pre-registered predictions, A2 / S1 / S3 held and A1 / S2 / S4 did not.
 All six verdicts, and what would have falsified each, are in
 `experiments/QEXP-0006-shot-dependence/PREREGISTRATION.md` and the report.
-One observation is explicitly left open: several cells end systematically
-*past* their noisy optimum at the largest shot budget, which this grid cannot
-explain.
+
+The one observation the report first left open has since been **resolved, and
+the resolution corrected the observation as well as its cause.** The first
+version said several cells end *past* their noisy optimum. They do not: SPSA
+ends up *short* of it, in 99 of 120 runs, and the position only reads as
+"past" because the noisy optimum sits between the starting point and the
+noise-free optimum, so stopping short leaves a run further from the
+noise-free optimum than the floor allows. Adam does not do it at all
+(58/120 — a coin flip).
+
+The cause is the step rule, not the shot budget. SPSA steps by
+`a_k * gradient`, so attenuating the energy scale shortens every step, and
+the remaining shortfall is `prod_k (1 - a_k * H_noisy)` with no fitted
+parameter (predicted against measured, r = +0.998). Adam divides by
+`sqrt(v_hat)` and is unaffected (r = +0.13). The causal test multiplies the
+noisy objective by `H_noiseless / H_noisy`, which scales signal and sampling
+noise together and so holds the signal-to-noise ratio of every gradient
+estimate fixed while restoring the step length:
+
+```
+.venv\Scripts\python.exe quantum-engine-0/experiments/QEXP-0006-shot-dependence/scripts/run_qexp0006.py --shortfall-probe
+```
+
+That is also where QEXP-0005's stated mechanism finally fails. QEXP-0005
+attributed the ceiling to noise costing gradient *resolution* at a fixed shot
+budget; rescaling holds resolution exactly fixed and removes most of the
+effect anyway. Details, and two further corrections to the report's own
+wording, are in its "Why SPSA stops short" section.
 
 ## Known gaps
 

@@ -72,18 +72,21 @@ displacement it causes: the section below shows one constant converts
 displacement into floor for depolarising, readout and combined settings
 alike.
 
-**One part of this is not explained by the floor, and is recorded as open.**
+**One part of this was first recorded as open, and has since been resolved.**
 The obvious reading of the non-monotone cells would be that they reached
 their floor and then began converging more tightly onto a displaced minimum.
 That is not what the numbers say. `p2=0.005` degrades over the last decade
 while still sitting about 2.1x above its own floor, so it had not reached it.
-What the runs do instead is end up systematically *past* their noisy optimum:
-distance to the noise-free optimum rises while distance to the noisy optimum
-keeps falling. Both motions are measured in the table below. Why the end
-point overshoots the noisy optimum at the largest shot budget is not settled
-by this experiment — plausible candidates are the fixed iteration budgets and
-the optimisers' own step schedules, neither of which was varied here, and
-neither of which this grid can separate.
+The first version of this report then said the runs end up systematically
+*past* their noisy optimum. That was the wrong way round, and the error came
+from reading a distance as a direction: SPSA ends up systematically *short*
+of its noisy optimum, and the position only looks like an overshoot because
+the noisy optimum sits between the starting point and the noise-free one. The
+cause is SPSA's step rule rather than the shot budget, it does not apply to
+Adam, and it is measured in "Why SPSA stops short" below. That section also
+withdraws a claim the first version made here, that the distance to the
+noise-free optimum rises with shots: it falls in 7 of 8 noisy cells, and what
+is true is that it falls to an asymptote above the displacement.
 
 Two things from QEXP-0005 survive intact and are worth restating. The energies
 these runs *report* remain biased far beyond chemical accuracy at every noisy
@@ -97,7 +100,9 @@ the problem the noise posed rather than the one that was asked.
 Before any optimisation was run, the minimiser of the *analytic* noisy energy
 (infinite-shot limit, no sampling at all) was computed for every setting. That
 is where an optimiser with an unlimited budget converges, so the noise-free
-energy at that point is the floor the exact error cannot go below.
+energy at that point is the floor the exact error cannot go below
+once the optimiser has converged. It is an asymptote, not a bound on
+an individual finite run; see "A correction to the floor's wording".
 
 | Setting | p₂ | r | θ₀ at noisy optimum | ‖Δθ‖ from noise-free optimum | analytic noisy energy | floor (Ha) | floor |
 |---|---|---|---|---|---|---|---|
@@ -232,6 +237,159 @@ This table is the quantitative core of the experiment. It converts "noise
 damages the parameters" into a number that can be compared against what the
 optimiser actually achieved, and it was computed in advance of the sweep
 rather than fitted to it.
+
+## Why SPSA stops short
+
+This section was added after the sweep, in answer to the open question the
+first version of this report left. It is a post-hoc investigation, not a
+pre-registered prediction, and it is labelled as such throughout. It also
+corrects the first version's *description* of the effect, not only its
+candidate causes.
+
+### The direction was recorded backwards
+
+Parameters start at `N(0, 0.1)` per component, so θ₀ begins
+near zero and climbs. Every noisy optimum lies above the start and below the
+noise-free one: θ₀ at the noisy optima runs
+0.164 to 0.195, and the noise-free
+optimum is at 0.2235. The noisy optimum therefore sits
+*between* the starting point and the noise-free optimum, and a run that stops
+short of its noisy optimum ends up *further* from the noise-free optimum than
+the floor allows. Measuring only the distance to the noise-free optimum reads
+that as an overshoot. It is the opposite: the run never arrived.
+
+Travel along θ₀, as a fraction of the distance from a run's own start to its
+setting's noisy optimum, so that 1.0 means "arrived":
+
+| optimiser | median travel | runs stopping short |
+|---|---|---|
+| spsa | 0.9258 | 99/120 (82.5%) |
+| adam | 1.0047 | 58/120 (48.3%) |
+
+Adam is a coin flip. The effect is SPSA's, not a general property of
+finite-shot VQE, and the first version of this report over-generalised it.
+
+### The mechanism is step length, not gradient resolution
+
+The two optimisers differ in exactly the way that matters here:
+
+- SPSA (`vqe/optimizer.py`) takes `parameters -= step_size * gradient`, with
+  `step_size = 0.2 / (k + 1)**0.602`. The step is **linear in the
+  gradient magnitude**.
+- Adam takes `parameters -= stepsize * m_hat / (sqrt(v_hat) + eps)`, which is
+  **scale-invariant**: multiplying the objective by a constant leaves the
+  update unchanged. Not exactly — scaling the gradient by `s` gives
+  `s * m_hat / (s * sqrt(v_hat) + eps)`, so the `eps = 1e-08` survives — but
+  the residual is of order 1e-08 per step, six orders of magnitude below the
+  shortfalls this section is about.
+
+Depolarising and readout noise shrink the energy scale, and with it the drift
+— the expected gradient. A fixed gain schedule applied to a smaller drift
+covers proportionally less ground in the same 300 iterations,
+which is why SPSA stops short and Adam does not.
+
+On a locally quadratic surface the remaining fraction after N steps is a
+product of contractions, giving a prediction with no fitted parameter:
+
+    shortfall = prod_k (1 - a_k * H_noisy)
+
+where `a_k` is SPSA's own gain schedule (summing to
+4.4747 over 300 iterations) and `H_noisy` is
+the second derivative of the *noisy* energy along θ₀ at that setting's noisy
+optimum. Measured shortfalls are medians at 100,000 shots.
+
+| Setting | H_noisy | H_noisy/H_0 | predicted | spsa | adam |
+|---|---|---|---|---|---|
+| `noiseless` | 0.81618 | 1.0000 | 0.0245 | +0.0314 | +0.0362 |
+| `p2=0.005` | 0.65359 | 0.8008 | 0.0518 | +0.0666 | +0.0290 |
+| `p2=0.01` | 0.52397 | 0.6420 | 0.0937 | +0.1157 | +0.0026 |
+| `r=0.05` | 0.72606 | 0.8896 | 0.0372 | +0.0426 | -0.0692 |
+| `p2=5e-3, r=2e-2` | 0.62487 | 0.7656 | 0.0591 | +0.0736 | -0.0485 |
+
+Predicted against observed for SPSA correlates at
+r = +0.9978 across the
+5 settings. SPSA's shortfall against `H_noisy` correlates at
+r = -0.9746: the flatter the noisy
+surface, the further short it stops. Adam's shortfall against `H_noisy`
+correlates at r = +0.1313, which is
+the scale invariance showing up as no relationship at all.
+
+The recorded `gradient_norm` traces agree once the estimators are read
+correctly. Adam's parameter-shift gradients divide by 2 and track the
+attenuation. SPSA's divide by `2c = 0.2`, so they carry about ten times the
+sampling noise, and their *magnitude* is noise-dominated and nearly flat.
+What noise attenuates is SPSA's drift, not the size of any single estimate.
+
+### The causal test
+
+Multiplying the noisy objective by a constant scales signal and sampling
+noise together. Every gradient estimate keeps the same signal-to-noise
+ratio, and the minimiser does not move, so the floor and the target are
+untouched. The only thing that changes is the step length. That separates
+the two candidate causes cleanly: a step-length effect should collapse, and
+a gradient-resolution effect should not budge.
+
+The scale is `H_noiseless / H_noisy`, chosen to restore the drift to its
+noise-free size. The prediction for the rescaled arm is therefore the
+noise-free shortfall, **0.02453**. The `analytic` arm is the control
+run with no sampling at all, which isolates the deterministic dynamics.
+All arms use the same seeds, 100,000 shots and
+300 iterations.
+
+Median shortfall per arm, with the interquartile range across the ten seeds:
+
+| Setting | scale | control | rescaled | analytic (no sampling) |
+|---|---|---|---|---|
+| `p2=0.005` | 1.2488 | +0.0525 [+0.0374, +0.0553] | +0.0316 [+0.0254, +0.0514] | +0.0584 [+0.0556, +0.0691] |
+| `p2=0.01` | 1.5577 | +0.1231 [+0.0983, +0.1390] | +0.0246 [+0.0092, +0.0407] | +0.1036 [+0.0991, +0.1261] |
+| `r=0.05` | 1.1241 | +0.0465 [+0.0354, +0.0566] | +0.0319 [+0.0264, +0.0377] | +0.0430 [+0.0402, +0.0516] |
+| `p2=5e-3, r=2e-2` | 1.3062 | +0.0800 [+0.0607, +0.0947] | +0.0137 [-0.0018, +0.0217] | +0.0666 [+0.0632, +0.0821] |
+
+Rescaling moves the shortfall towards the noise-free prediction. That is the
+step-length answer, not the gradient-resolution one. The quartiles are wide
+enough that the individual numbers should not be read as precise: what the
+probe establishes is the direction and the rough size of the move, which is
+all that is needed to tell the two causes apart.
+
+This is also where QEXP-0005's D3 reading finally fails. D3 attributed the
+ceiling to depolarising noise costing gradient *resolution* at a fixed shot
+budget. Rescaling holds resolution exactly fixed and removes most of the
+effect anyway.
+
+The `analytic` column is the cleanest test of the contraction product
+itself, since no sampling enters it at all. It comes out consistently
+*above* each setting's own prediction, by a factor of 1.11 to 1.16. That residual
+cannot be sampling noise, because there is none: it is what the quadratic,
+one-dimensional contraction model leaves out — the surface is not exactly
+quadratic and the two parameters are coupled through SPSA's random
+directions. The constancy of the factor across settings is the point. It
+means the model gets the *scaling* right and misses only a prefactor, which
+is why it predicts how the shortfall moves with noise while not predicting
+its absolute size to better than about ten per cent.
+
+### What it explains
+
+As the shot budget rises the SPSA endpoint converges onto the
+deterministic-dynamics prediction. That is what makes the exact error
+non-monotone in the shot budget: a cell degrades over the last decade exactly
+when its 10,000-shot endpoint happened to sit on the favourable side
+of the deterministic endpoint, closer to the noise-free optimum than the
+dynamics alone would put it. More shots then move it *onto* the deterministic
+endpoint, which is further away. The non-monotonicity is a property of where
+the 10,000-shot arm happened to land, not evidence of a second
+mechanism.
+
+### A correction to the floor's wording
+
+Earlier text in this report called the floor "the floor the exact error
+cannot go below". That holds for a converged optimiser in the infinite-shot
+limit, which is how the floor is defined, but it is not a bound on an
+individual finite run: 59 of
+240 noisy runs
+(24.6%) have an exact error below their own
+floor. A finite run can pass close to the noise-free optimum on its way to
+somewhere worse. The floor is an asymptote, not a per-run limit, and the
+distributions in "Every cell" should be read that way.
 
 ## Main result — exact error against the shot budget
 
@@ -370,6 +528,17 @@ written to disk after each one, so an interruption costs at most one cell.
 8. **The floors assume the optimiser finds the analytic noisy optimum.** They
    are computed by L-BFGS-B on a smooth two-parameter surface from three
    starts, which is reliable here but is not a global-optimality proof.
+9. **"Why SPSA stops short" is post-hoc.** None of it was pre-registered. The
+   contraction product is checked against the sweep and against a probe built
+   for the purpose, but it was formulated after seeing the shortfall it
+   explains, so it is a description of this grid rather than a prediction
+   tested on fresh data. It is also specific to SPSA's gain schedule and to a
+   surface this close to quadratic: the contraction product assumes constant
+   curvature along the path, which holds here and need not elsewhere.
+10. **The probe changes the objective, not the device.** Rescaling a noisy
+    energy by a known constant is a diagnostic, not something a device could
+    do: the scale factor is computed from the noise-free curvature, which is
+    an oracle. It isolates the cause; it is not a mitigation.
 
 ## Environment and resources
 
@@ -398,3 +567,9 @@ written to disk after each one, so an interruption costs at most one cell.
 cannot move a number. The sweep is resumable: completed cells are stored in
 `results/_cells_state.json` and are not re-run. Delete that file to force a full
 re-run.
+
+`--shortfall-probe` runs the causal test behind "Why SPSA stops short". It is
+separate because it is post-hoc and costs its own wall time, it needs the
+sweep's artifact to exist, and it is resumable the same way: each arm is
+written to `results/shortfall_probe.json` as it finishes and an arm already on disk is
+not re-run.
