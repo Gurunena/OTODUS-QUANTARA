@@ -1,0 +1,31 @@
+cell,noise_label,optimizer,shots_requested,runs,source,wall_seconds,stalled,median_at_the_time
+noiseless|spsa|1000,noiseless,spsa,1000,10,new,113.2,False,—
+noiseless|spsa|10000,noiseless,spsa,10000,10,QEXP-0005,0.0,False,—
+noiseless|spsa|100000,noiseless,spsa,100000,10,new,113.7,False,113.2
+noiseless|adam|1000,noiseless,adam,1000,10,new,78.1,False,113.4
+noiseless|adam|10000,noiseless,adam,10000,10,QEXP-0005,0.0,False,—
+noiseless|adam|100000,noiseless,adam,100000,10,new,71.6,False,113.2
+p2=0.005|spsa|1000,p2=0.005,spsa,1000,10,new,325.8,False,95.6
+p2=0.005|spsa|10000,p2=0.005,spsa,10000,10,QEXP-0005,0.0,False,—
+p2=0.005|spsa|100000,p2=0.005,spsa,100000,10,new,258.9,False,113.2
+p2=0.005|adam|1000,p2=0.005,adam,1000,10,new,220.1,False,113.4
+p2=0.005|adam|10000,p2=0.005,adam,10000,10,QEXP-0005,0.0,False,—
+p2=0.005|adam|100000,p2=0.005,adam,100000,10,new,213.5,False,113.7
+p2=0.01|spsa|1000,p2=0.01,spsa,1000,10,new,982.6,False,163.6
+p2=0.01|spsa|10000,p2=0.01,spsa,10000,10,QEXP-0005,0.0,False,—
+p2=0.01|spsa|100000,p2=0.01,spsa,100000,10,new,256.5,False,213.5
+p2=0.01|adam|1000,p2=0.01,adam,1000,10,new,172.9,False,216.8
+p2=0.01|adam|10000,p2=0.01,adam,10000,10,QEXP-0005,0.0,False,—
+p2=0.01|adam|100000,p2=0.01,adam,100000,10,new,170.4,False,213.5
+r=0.05|spsa|1000,r=0.05,spsa,1000,10,new,101.3,False,193.2
+r=0.05|spsa|10000,r=0.05,spsa,10000,10,QEXP-0005,0.0,False,—
+r=0.05|spsa|100000,r=0.05,spsa,100000,10,new,119.2,False,172.9
+r=0.05|adam|1000,r=0.05,adam,1000,10,new,335.4,False,171.6
+r=0.05|adam|10000,r=0.05,adam,10000,10,QEXP-0005,0.0,False,—
+r=0.05|adam|100000,r=0.05,adam,100000,10,new,608.1,False,172.9
+"p2=5e-3, r=2e-2|spsa|1000","p2=5e-3, r=2e-2",spsa,1000,10,new,260.4,False,193.2
+"p2=5e-3, r=2e-2|spsa|10000","p2=5e-3, r=2e-2",spsa,10000,10,QEXP-0005,0.0,False,—
+"p2=5e-3, r=2e-2|spsa|100000","p2=5e-3, r=2e-2",spsa,100000,10,new,275.7,False,213.5
+"p2=5e-3, r=2e-2|adam|1000","p2=5e-3, r=2e-2",adam,1000,10,new,186.8,False,216.8
+"p2=5e-3, r=2e-2|adam|10000","p2=5e-3, r=2e-2",adam,10000,10,QEXP-0005,0.0,False,—
+"p2=5e-3, r=2e-2|adam|100000","p2=5e-3, r=2e-2",adam,100000,10,new,186.3,False,213.5

@@ -1,0 +1,31 @@
+noise_label,optimizer,metric,shots_1000,shots_10000,shots_100000,ratio_1k_over_10k,ratio_10k_over_100k,ratio_1k_over_100k,monotone_improving
+noiseless,spsa,exact_absolute_error,8.554e-05,4.410e-05,2.530e-05,1.940,1.743,3.381,True
+noiseless,adam,exact_absolute_error,7.941e-04,2.298e-04,1.804e-04,3.455,1.274,4.402,True
+p2=0.005,spsa,exact_absolute_error,2.314e-03,6.491e-04,7.069e-04,3.564,0.918,3.273,False
+p2=0.005,adam,exact_absolute_error,1.393e-03,4.856e-04,6.864e-04,2.868,0.708,2.029,False
+p2=0.01,spsa,exact_absolute_error,5.151e-03,2.537e-03,2.127e-03,2.030,1.193,2.421,True
+p2=0.01,adam,exact_absolute_error,3.122e-03,2.296e-03,1.261e-03,1.360,1.821,2.475,True
+r=0.05,spsa,exact_absolute_error,2.794e-03,1.679e-03,1.771e-03,1.664,0.948,1.577,False
+r=0.05,adam,exact_absolute_error,2.546e-03,1.502e-03,1.418e-03,1.695,1.059,1.795,True
+"p2=5e-3, r=2e-2",spsa,exact_absolute_error,3.666e-03,1.835e-03,1.580e-03,1.998,1.161,2.320,True
+"p2=5e-3, r=2e-2",adam,exact_absolute_error,4.421e-03,1.351e-03,1.323e-03,3.272,1.021,3.341,True
+noiseless,spsa,distance_to_exact_optimum,1.220e-02,9.210e-03,7.018e-03,1.324,1.312,1.738,True
+noiseless,adam,distance_to_exact_optimum,3.664e-02,1.921e-02,1.785e-02,1.908,1.076,2.052,True
+p2=0.005,spsa,distance_to_exact_optimum,6.444e-02,3.624e-02,4.108e-02,1.778,0.882,1.569,False
+p2=0.005,adam,distance_to_exact_optimum,4.710e-02,3.025e-02,3.843e-02,1.557,0.787,1.226,False
+p2=0.01,spsa,distance_to_exact_optimum,1.014e-01,7.738e-02,7.082e-02,1.310,1.093,1.432,True
+p2=0.01,adam,distance_to_exact_optimum,7.456e-02,6.824e-02,5.308e-02,1.093,1.286,1.405,True
+r=0.05,spsa,distance_to_exact_optimum,7.875e-02,6.360e-02,6.569e-02,1.238,0.968,1.199,False
+r=0.05,adam,distance_to_exact_optimum,7.123e-02,5.743e-02,5.641e-02,1.240,1.018,1.263,True
+"p2=5e-3, r=2e-2",spsa,distance_to_exact_optimum,8.532e-02,6.575e-02,6.162e-02,1.298,1.067,1.385,True
+"p2=5e-3, r=2e-2",adam,distance_to_exact_optimum,9.530e-02,5.202e-02,5.373e-02,1.832,0.968,1.774,False
+noiseless,spsa,distance_to_noisy_optimum,1.220e-02,9.210e-03,7.018e-03,1.324,1.312,1.738,True
+noiseless,adam,distance_to_noisy_optimum,3.664e-02,1.921e-02,1.785e-02,1.908,1.076,2.052,True
+p2=0.005,spsa,distance_to_noisy_optimum,4.615e-02,1.764e-02,1.344e-02,2.617,1.312,3.433,True
+p2=0.005,adam,distance_to_noisy_optimum,4.165e-02,1.735e-02,1.762e-02,2.400,0.985,2.364,False
+p2=0.01,spsa,distance_to_noisy_optimum,5.794e-02,2.597e-02,2.008e-02,2.231,1.293,2.885,True
+p2=0.01,adam,distance_to_noisy_optimum,5.499e-02,3.561e-02,1.670e-02,1.544,2.133,3.293,True
+r=0.05,spsa,distance_to_noisy_optimum,2.868e-02,8.471e-03,7.548e-03,3.385,1.122,3.799,True
+r=0.05,adam,distance_to_noisy_optimum,3.943e-02,2.301e-02,1.722e-02,1.714,1.336,2.290,True
+"p2=5e-3, r=2e-2",spsa,distance_to_noisy_optimum,4.736e-02,1.796e-02,1.352e-02,2.637,1.329,3.504,True
+"p2=5e-3, r=2e-2",adam,distance_to_noisy_optimum,6.119e-02,2.596e-02,1.871e-02,2.357,1.388,3.271,True

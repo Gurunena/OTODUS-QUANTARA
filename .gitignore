@@ -31,3 +31,8 @@ datasets/raw/
 # OS files
 .DS_Store
 Thumbs.db
+
+# QEXP-0006 sweep resume state: internal checkpoint so an interrupted run
+# loses at most one cell. Every run it holds is also in
+# results/shot_dependence_results.json, so it is not a deliverable.
+quantum-engine-0/experiments/*/results/_cells_state.json

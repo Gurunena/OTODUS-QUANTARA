@@ -1,0 +1,132 @@
+{
+  "experiment": "QEXP-0006",
+  "title": "Shot-count dependence of the noisy-VQE ceiling for H2",
+  "generated_utc": "2026-12-12T00:54:11.826370+00:00",
+  "disclaimer": "SIMULATED synthetic noise model with illustrative error rates. Not a calibrated model of any real device. No quantum-advantage or hardware-performance claim.",
+  "molecule": "H2",
+  "basis": "sto-3g",
+  "mapping": "jordan_wigner",
+  "electrons": 2,
+  "qubits": 4,
+  "ansatz": "uccsd_tied",
+  "frozen_reference": {
+    "source": "experiments\\QEXP-0001-h2-reference\\results\\reference_energies.json",
+    "generated_utc": "2026-12-10T22:40:13.532824+00:00",
+    "energy_hartree_fock": -1.1169989968863736,
+    "energy_exact_ground_state": -1.137306035961688,
+    "correlation_energy": -0.020307039075314393,
+    "qubits": 4,
+    "geometry": {
+      "label": "H2 (d=0.735 angstrom)",
+      "symbols": [
+        "H",
+        "H"
+      ],
+      "coordinates": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.735
+        ]
+      ],
+      "unit": "angstrom",
+      "charge": 0,
+      "multiplicity": 1,
+      "n_atoms": 2,
+      "n_electrons": 2,
+      "bond_length": 0.735,
+      "angstrom_to_bohr": 1.8897261254578281
+    },
+    "basis": "sto-3g",
+    "method": "dhf",
+    "mapping": "jordan_wigner"
+  },
+  "noise_grid": [
+    {
+      "label": "noiseless",
+      "p1": 0.0,
+      "p2": 0.0,
+      "readout": 0.0,
+      "damping": 0.0,
+      "noiseless": true
+    },
+    {
+      "label": "p2=0.005",
+      "p1": 0.0005,
+      "p2": 0.005,
+      "readout": 0.0,
+      "damping": 0.0,
+      "noiseless": false
+    },
+    {
+      "label": "p2=0.01",
+      "p1": 0.001,
+      "p2": 0.01,
+      "readout": 0.0,
+      "damping": 0.0,
+      "noiseless": false
+    },
+    {
+      "label": "r=0.05",
+      "p1": 0.0,
+      "p2": 0.0,
+      "readout": 0.05,
+      "damping": 0.0,
+      "noiseless": false
+    },
+    {
+      "label": "p2=5e-3, r=2e-2",
+      "p1": 0.0005,
+      "p2": 0.005,
+      "readout": 0.02,
+      "damping": 0.0,
+      "noiseless": false
+    }
+  ],
+  "shot_counts": [
+    1000,
+    10000,
+    100000
+  ],
+  "reused_shot_count": 10000,
+  "seeds": [
+    42,
+    7,
+    21,
+    123,
+    2024,
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "optimizers": [
+    "spsa",
+    "adam"
+  ],
+  "spsa_iterations": 300,
+  "adam_iterations": 40,
+  "monitor_every": 10,
+  "chemical_accuracy": 0.0016,
+  "floor_tolerance": 1e-06,
+  "stall_factor": 10.0,
+  "budget_seconds": 7200.0,
+  "verification_cell": [
+    "p2=0.005",
+    "spsa"
+  ],
+  "reuse_source": "experiments\\QEXP-0005-noisy-vqe\\results\\noisy_vqe_results.json",
+  "environment": {
+    "python": "3.12.10",
+    "pennylane": "0.45.1",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+  }
+}
