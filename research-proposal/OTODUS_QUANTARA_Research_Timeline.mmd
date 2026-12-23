@@ -1,0 +1,73 @@
+%% OTODUS QUANTARA — Proposed research timeline
+%% Researcher: Kaveesa Gayashan Dayananda, BSc (Honours) Computer Science, SLIIT City Uni (SCU)
+%% Date: 2026-12-20
+%%
+%% THIS IS A PROPOSAL, NOT A SCHEDULE. Nothing below is approved or booked.
+%% Durations are estimates for part-time undergraduate effort on one laptop
+%% (7.71 GB RAM, no GPU, no quantum hardware access).
+%%
+%% "done" sections record work already completed and committed.
+%% "active"/"crit" sections are the COMMITTED initial scope (O1, O2, O5).
+%% Later sections are PROPOSED FUTURE WORK, contingent on earlier results
+%% and on supervisor agreement.
+%%
+%% Start date is indicative only and should be reset on approval.
+
+gantt
+    title OTODUS QUANTARA — completed work and proposed research plan
+    dateFormat YYYY-MM-DD
+    axisFormat %b %Y
+
+    section Completed — classical
+    EXP-0001 to 0007 data integrity and scaffold split :done, c1, 2026-10-01, 30d
+    EXP-0008 to 0010 descriptor and fingerprint baselines :done, c2, after c1, 21d
+    EXP-0011 to 0013 graph batching, dataset, dataloader :done, c3, after c2, 14d
+    EXP-0014 GNN training baseline (selection bias noted) :done, c4, after c3, 10d
+    EXP-0015 grouped CV — Ridge outperformed GNN :done, c5, after c4, 10d
+
+    section Completed — quantum
+    QEXP-0001 H2 reference energies (6/6 checks) :done, q1, 2026-12-10, 2d
+    QEXP-0002 mapping and tapering invariance :done, q2, after q1, 2d
+    QEXP-0003 statevector VQE (1 check FAILED, open) :done, q3, after q2, 3d
+    QEXP-0004 finite-shot VQE (same check FAILED) :done, q4, after q3, 3d
+    QEXP-0005 noisy VQE, 280 runs, 5.82 h :done, q5, after q4, 4d
+    QEXP-0006 shot dependence, 300 runs, falsified A1 :done, q6, after q5, 3d
+    QEXP-0006 follow-up — SPSA shortfall resolved :done, q7, after q6, 7d
+
+    section Phase 1 — reference validation (O1, COMMITTED)
+    Separate venv and PySCF installation :crit, p1a, 2027-01-05, 7d
+    Independent HF and FCI calculation :crit, p1b, after p1a, 5d
+    Multi-geometry comparison and report :crit, p1c, after p1b, 7d
+    MILESTONE reference independently validated :milestone, m1, after p1c, 0d
+
+    section Phase 5a — classical evidence standard (O5, COMMITTED)
+    Test suite for graph, features, dataset, GNN :active, p5a, 2027-01-05, 21d
+    Documentation and engine README :active, p5b, after p5a, 7d
+    Pre-registration of held-out test protocol :active, p5c, after p5b, 5d
+    MILESTONE single test-split evaluation :milestone, m5, after p5c, 0d
+
+    section Phase 2 — symmetry-preserving VQE (O2, COMMITTED)
+    Characterise the out-of-sector failure :crit, p2a, after m1, 14d
+    Implement symmetry-preserving ansatz :crit, p2b, after p2a, 21d
+    Multi-restart convergence analysis :crit, p2c, after p2b, 14d
+    MILESTONE sector check green at 100 percent :milestone, m2, after p2c, 0d
+
+    section Phase 3 — noise extension (O3, PROPOSED)
+    Repeat noise findings on new ansatz :p3a, after m2, 21d
+    Resolve or record the 1.11-1.16x prefactor :p3b, after p3a, 7d
+
+    section Phase 4 — benchmarking protocol (O4, PROPOSED)
+    Define fair comparison conditions :p4a, after p3b, 14d
+    Resource and reliability measurement :p4b, after p4a, 21d
+
+    section Phase 5b — integration interface (O6, PROPOSED)
+    Specification only, no implementation :p5d, after m5, 21d
+
+    section Phase 6 and 7 — FUTURE, NOT SCHEDULED
+    Biological integration (no code exists) :p6, after p4b, 1d
+    Integrated platform and MolLM-0 build :p7, after p6, 1d
+
+    section Supervisor checkpoints
+    Proposal review and scope revision :milestone, s1, 2027-01-05, 0d
+    Mid-period progress review :milestone, s2, after m2, 0d
+    Final review :milestone, s3, after p5d, 0d

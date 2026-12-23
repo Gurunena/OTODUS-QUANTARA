@@ -1,0 +1,105 @@
+%% OTODUS QUANTARA — Conceptual architecture
+%% Researcher: Kaveesa Gayashan Dayananda, BSc (Honours) Computer Science, SLIIT City Uni (SCU)
+%% Date: 2026-12-20  |  Repository state: commit 4364ef6
+%%
+%% IMPORTANT: this diagram distinguishes what exists from what does not.
+%%   Solid border  + green  = Implemented and experimentally exercised
+%%   Solid border  + amber  = Partially implemented
+%%   Dashed border + grey   = Proposed / future research (NO CODE EXISTS)
+%%
+%% Verified at audit: mollm-0/, protein-analysis/, molecular-research/ and
+%% scientific-evaluation/ contain ZERO files. The drug-discovery engine has
+%% no directory at all. They appear here as intended architecture only.
+
+graph TB
+
+    subgraph DATA["Data Layer"]
+        ESOL["Delaney ESOL dataset<br/>1,128 molecules<br/>IMPLEMENTED"]
+        SPLIT["Frozen scaffold split<br/>902 / 113 / 113<br/>test split UNOPENED<br/>IMPLEMENTED"]
+        GEOM["Molecular geometry<br/>H2, STO-3G, 0.735 A<br/>IMPLEMENTED"]
+    end
+
+    subgraph CLASSICAL["A. Classical AI Engine-0 — PARTIALLY IMPLEMENTED"]
+        GRAPH["Molecular graph construction<br/>atom + bond features<br/>IMPLEMENTED"]
+        DESC["Descriptors + Morgan<br/>fingerprints<br/>IMPLEMENTED"]
+        GNN["Message-passing GNN<br/>64 hidden, 2 layers<br/>mean pooling<br/>IMPLEMENTED"]
+        RIDGE["Ridge baselines<br/>IMPLEMENTED"]
+        CEVAL["Grouped CV evaluation<br/>EXP-0015<br/>IMPLEMENTED"]
+        CTEST["Test suite<br/>DOES NOT EXIST"]
+    end
+
+    subgraph QUANTUM["B. Quantum Engine-0 — IMPLEMENTED"]
+        HAM["Hamiltonian construction<br/>15 Pauli terms<br/>IMPLEMENTED"]
+        MAP["Fermion-to-qubit mappings<br/>JW / parity / BK<br/>+ tapering<br/>IMPLEMENTED"]
+        REF["Frozen reference energies<br/>E_HF, E0, correlation<br/>IMPLEMENTED"]
+        ANSATZ["Ansatze<br/>UCCSD-style + hardware-efficient<br/>IMPLEMENTED"]
+        SIM["Statevector / density-matrix<br/>+ shot-based estimator<br/>IMPLEMENTED"]
+        NOISE["Noise channels<br/>depolarising + readout<br/>IMPLEMENTED"]
+        VQE["VQE optimisation<br/>SPSA / Adam / L-BFGS-B<br/>IMPLEMENTED"]
+        MIT["Error mitigation<br/>readout inversion + ZNE<br/>IMPLEMENTED"]
+        QTEST["Test suite<br/>203 tests, all passing<br/>IMPLEMENTED"]
+    end
+
+    subgraph GAPS["Open validation gaps"]
+        GAP1["NO independent cross-validation<br/>of the reference energies<br/>single code path"]
+        GAP2["Symmetry-sector check FAILS<br/>QEXP-0003 and QEXP-0004<br/>80 runs out of sector"]
+    end
+
+    subgraph MOLLM["C. MolLM-0 — PROPOSED, NO CODE"]
+        REP["Unified molecular representation<br/>PROPOSED"]
+        COORD["Engine coordination layer<br/>PROPOSED"]
+        IFACE["Classical / quantum interface<br/>SPECIFICATION ONLY"]
+    end
+
+    subgraph BIO["D. Biological Engine-0 — FUTURE RESEARCH, NO CODE"]
+        PROT["Protein target analysis<br/>FUTURE"]
+        PLI["Protein-ligand interaction<br/>FUTURE"]
+    end
+
+    subgraph DRUG["E. Drug Discovery Engine-0 — FUTURE RESEARCH, NO DIRECTORY"]
+        CAND["Candidate evaluation<br/>FUTURE"]
+        WORKFLOW["Discovery workflow<br/>FUTURE"]
+    end
+
+    ESOL --> SPLIT
+    SPLIT --> GRAPH
+    SPLIT --> DESC
+    GRAPH --> GNN
+    DESC --> RIDGE
+    GNN --> CEVAL
+    RIDGE --> CEVAL
+    CTEST -.->|missing| CEVAL
+
+    GEOM --> HAM
+    HAM --> MAP
+    MAP --> REF
+    REF --> ANSATZ
+    ANSATZ --> SIM
+    SIM --> NOISE
+    NOISE --> VQE
+    VQE --> MIT
+    QTEST --> VQE
+
+    REF -.->|blocks stronger claims| GAP1
+    ANSATZ -.->|unresolved| GAP2
+
+    CEVAL -.->|proposed| REP
+    MIT -.->|proposed| REP
+    REP -.-> COORD
+    COORD -.-> IFACE
+    IFACE -.-> PROT
+    PROT -.-> PLI
+    PLI -.-> CAND
+    CAND -.-> WORKFLOW
+
+    classDef implemented fill:#d4edda,stroke:#28a745,stroke-width:2px,color:#0b2e13
+    classDef partial fill:#fff3cd,stroke:#d39e00,stroke-width:2px,color:#3d2f00
+    classDef proposed fill:#e9ecef,stroke:#868e96,stroke-width:1px,stroke-dasharray:5 5,color:#343a40
+    classDef gap fill:#f8d7da,stroke:#dc3545,stroke-width:2px,color:#491217
+    classDef missing fill:#f8d7da,stroke:#dc3545,stroke-width:1px,stroke-dasharray:5 5,color:#491217
+
+    class ESOL,SPLIT,GEOM,GRAPH,DESC,GNN,RIDGE,CEVAL implemented
+    class HAM,MAP,REF,ANSATZ,SIM,NOISE,VQE,MIT,QTEST implemented
+    class CTEST missing
+    class GAP1,GAP2 gap
+    class REP,COORD,IFACE,PROT,PLI,CAND,WORKFLOW proposed
